@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://knackhound.vercel.app"><b>Website</b></a> ·
+  <a href="https://www.npmjs.com/package/knackhound"><b>npm</b></a> ·
   <a href="#connect-your-agent"><b>Connect</b></a> ·
   <a href="https://knackhound.vercel.app/playbook"><b>Motion Playbook</b></a> ·
   <a href="docs/BENCHMARKS.md"><b>Benchmarks</b></a> ·
@@ -28,7 +29,8 @@
   <img alt="192 curated skills" src="https://img.shields.io/badge/curated%20skills-192-14130F?style=flat-square">
   <img alt="1,567 verified community skills" src="https://img.shields.io/badge/verified%20community%20skills-1%2C567-14130F?style=flat-square">
   <img alt="237 Motion Playbook entries" src="https://img.shields.io/badge/Motion%20Playbook-237-14130F?style=flat-square">
-  <img alt="Node 18+" src="https://img.shields.io/badge/node-%E2%89%A518-14130F?style=flat-square">
+  <a href="https://www.npmjs.com/package/knackhound"><img alt="npm version" src="https://img.shields.io/npm/v/knackhound?style=flat-square&color=FF5B1F"></a>
+  <img alt="Node 20+ recommended" src="https://img.shields.io/badge/node-20%2B%20recommended-14130F?style=flat-square">
 </p>
 
 <p align="center">
@@ -51,9 +53,7 @@ Discovery and reading write **zero files** to your project.
 ## 30-second demo
 
 ```bash
-git clone https://github.com/abrar225/KnackHound && cd KnackHound
-npm ci
-node bin/knackhound.js find "Redesign my portfolio website in React"
+npx --yes knackhound@0.0.1 find "Redesign my portfolio website in React"
 ```
 
 ```text
@@ -78,6 +78,31 @@ Status NO_MATCH
 - No verified kit for "Add Stripe subscription billing to my Next.js app" (stripe).
 ```
 
+## Install from npm
+
+Use Node.js 20 or newer. Node 22 or 24 is recommended for a new installation.
+
+Run a command without a permanent global installation:
+
+```bash
+npx --yes knackhound@0.0.1 stats
+npx --yes knackhound@0.0.1 search "React"
+npx --yes knackhound@0.0.1 find-motion "magnetic button hover"
+```
+
+For regular use, install the CLI globally:
+
+```bash
+npm install --global knackhound@0.0.1
+knackhound find "Redesign my portfolio website in React"
+knackhound get frontend/frontend-design
+knackhound mcp-check
+```
+
+The npm package includes catalog metadata for all 192 curated skills and the verified instructions and supporting files for 135 deliverable skills. The other 57 entries remain metadata-only under the current delivery policy. Verified community content is retrieved from pinned upstream sources when it is not cached, so those reads need network access. The Motion Playbook catalog is included; interactive previews are hosted on the website.
+
+`find`, `search`, and `get` print results without writing to the current project. `get --out` and `export` write only when requested. Repository validation, upstream imports, tests, and website development require a Git checkout.
+
 ## Connect your agent
 
 One endpoint for every client that speaks remote MCP, one pasted prompt for browser chats, and a local stdio server for everything else.
@@ -91,19 +116,19 @@ https://knackhound.vercel.app/api/mcp
 | <img src="https://cdn.simpleicons.org/claude/D97757" width="16"> [**Claude**](https://claude.ai) (web and desktop) | Remote MCP connector | Settings → Connectors → *Add custom connector* → paste the endpoint. |
 | <img src="https://cdn.simpleicons.org/claude/D97757" width="16"> [**Claude Code**](https://claude.com/product/claude-code) | Remote MCP | `claude mcp add --transport http knackhound https://knackhound.vercel.app/api/mcp` |
 | [**ChatGPT**](https://chatgpt.com) | Connector where your plan allows it, or the task prompt | Add the endpoint as a custom connector, or paste the [task prompt](#browser-chats). |
-| [**Codex**](https://developers.openai.com/codex) | Local MCP (TOML) | `node bin/knackhound.js mcp-config --target codex` and merge into your Codex config. |
+| [**Codex**](https://developers.openai.com/codex) | Local MCP (TOML) | `knackhound mcp-config --target codex` and merge into your Codex config. |
 | <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16"> [**Gemini**](https://gemini.google.com) | Task prompt | Paste the [task prompt](#browser-chats); Gemini reads `llms.txt` and the selected skill. |
 | <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16"> [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | Remote MCP | `~/.gemini/settings.json` → `{"mcpServers":{"knackhound":{"httpUrl":"https://knackhound.vercel.app/api/mcp"}}}` |
-| [**Antigravity**](https://antigravity.google) | Local MCP (JSON) | `node bin/knackhound.js mcp-config --target antigravity` and add it to MCP settings. |
+| [**Antigravity**](https://antigravity.google) | Local MCP (JSON) | `knackhound mcp-config --target antigravity` and add it to MCP settings. |
 | <img src="https://cdn.simpleicons.org/cursor/000000" width="16"> [**Cursor**](https://cursor.com) | Remote MCP | `.cursor/mcp.json` → `{"mcpServers":{"knackhound":{"url":"https://knackhound.vercel.app/api/mcp"}}}` |
 | <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="16"> [**GitHub Copilot**](https://github.com/features/copilot) (VS Code) | Remote MCP | `.vscode/mcp.json` → `{"servers":{"knackhound":{"type":"http","url":"https://knackhound.vercel.app/api/mcp"}}}` |
 | <img src="https://cdn.simpleicons.org/windsurf/0B100F" width="16"> [**Windsurf**](https://windsurf.com) | Remote MCP | `mcp_config.json` → `{"mcpServers":{"knackhound":{"serverUrl":"https://knackhound.vercel.app/api/mcp"}}}` |
-| <img src="https://cdn.simpleicons.org/cline/18181B" width="16"> [**Cline**](https://cline.bot), <img src="https://cdn.simpleicons.org/zedindustries/084CCF" width="16"> [**Zed**](https://zed.dev) and any MCP client | Remote or local MCP | Use the endpoint, or `node bin/knackhound.js mcp-config` for a stdio entry. |
+| <img src="https://cdn.simpleicons.org/cline/18181B" width="16"> [**Cline**](https://cline.bot), <img src="https://cdn.simpleicons.org/zedindustries/084CCF" width="16"> [**Zed**](https://zed.dev) and any MCP client | Remote or local MCP | Use the endpoint, or `knackhound mcp-config` for a stdio entry. |
 
 Then ask your agent to call `find_kit` with your task. To make it automatic, add the agent rule to your project’s `AGENTS.md`, `CLAUDE.md` or Cursor rules:
 
 ```bash
-node bin/knackhound.js agent-rule
+knackhound agent-rule
 ```
 
 <a id="browser-chats"></a>
@@ -122,8 +147,8 @@ Full setup, local stdio and HTTP options: [docs/WORKFLOWS.md](docs/WORKFLOWS.md)
 A separate library inside KnackHound: **237 award-level web animations and components** (221 runnable demos and 16 concepts), each with a live preview, a default prompt for your coding agent and its source credit.
 
 ```bash
-node bin/knackhound.js find-motion "magnetic button hover"
-node bin/knackhound.js get-motion classic-magnetic-button
+npx --yes knackhound@0.0.1 find-motion "magnetic button hover"
+npx --yes knackhound@0.0.1 get-motion classic-magnetic-button
 ```
 
 Agents use `find_motion` and `get_motion` over MCP. On the website, opening the Playbook changes the weather: the hound’s nose dot rises like a sun and night turns to day.
@@ -173,7 +198,7 @@ How the community atlas is built and filtered: [docs/FEDERATION.md](docs/FEDERAT
 Install one skill into an agent’s native layout:
 
 ```bash
-node bin/knackhound.js export --target claude --ids frontend/frontend-design --out ~/code/my-portfolio
+npx --yes knackhound@0.0.1 export --target claude --ids frontend/frontend-design --out ~/code/my-portfolio
 ```
 
 Use `--target cursor`, `antigravity` or `agents` for other layouts. [CLI guide](docs/GETTING-STARTED.md)
@@ -187,6 +212,8 @@ Use `--target cursor`, `antigravity` or `agents` for other layouts. [CLI guide](
 ## Develop
 
 ```bash
+git clone https://github.com/abrar225/KnackHound
+cd KnackHound
 npm ci
 npm test                      # validation, 130 Node tests and 19 Python tests
 npm run bench:adversarial     # open-world routing check

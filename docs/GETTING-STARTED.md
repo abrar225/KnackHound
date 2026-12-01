@@ -2,7 +2,17 @@
 
 The repository is a catalog plus a CLI. Skills live in `skills/<domain>/<skill>/`, the generated index is `registry/skills.json`, and `bin/knackhound.js` browses, searches, scans, validates, and exports them.
 
-Nothing here needs a build step or install to read. The CLI runs on Node 18 or newer and has no dependencies.
+Install the published CLI with Node.js 20 or newer (Node 22 or 24 recommended):
+
+```bash
+npm install --global knackhound@0.0.1
+knackhound stats
+knackhound find "Redesign my portfolio website in React"
+```
+
+For a single command, use `npx --yes knackhound@0.0.1 stats`. The package includes its runtime dependencies; no separate build is needed. All CLI examples below also work by replacing `node bin/knackhound.js` with `knackhound` after global installation.
+
+The npm archive includes 135 deliverable curated skills and metadata for the other 57. Community skill reads may fetch pinned upstream files. The website hosts interactive Motion Playbook previews. Clone the repository for full catalog maintenance, tests, imports, and site development.
 
 ## Start with a task
 
@@ -57,7 +67,7 @@ Skills are plain directories with a `SKILL.md`, so installing means placing the 
 Export copies into the current directory unless you pass `--out`:
 
 ```bash
-node bin/knackhound.js export --target claude --ids orchestrator/gravitas,engineering-ops/tdd --out ~/code/my-app
+node bin/knackhound.js export --target claude --ids orchestrator/gravitas,engineering-ops/test-driven-development --out ~/code/my-app
 ```
 
 Existing directories are compared with the catalog. Exact copies are retained and verified; differing directories are skipped without being counted as verified installs. Pass `--force` to replace a selected directory completely, including removing obsolete files. Unrelated skill directories are preserved. Exports reject symlink destinations and source/destination overlap.
@@ -67,7 +77,7 @@ Every export writes a version 2 `knackhound.export.json`. Its `skills` array lis
 You can also copy a single skill by hand:
 
 ```bash
-cp -R skills/engineering-ops/tdd ~/code/my-app/.claude/skills/
+cp -R skills/engineering-ops/test-driven-development ~/code/my-app/.claude/skills/
 ```
 
 ## Verify the catalog

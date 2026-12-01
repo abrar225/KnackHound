@@ -27,12 +27,18 @@ node bin/knackhound.js get frontend/frontend-design --out ./selected-assets
 node bin/knackhound.js handoff "Draft a newsletter from my notes"
 ```
 
-With a service available, a consumer needs only the tiny client package. The client has zero npm runtime dependencies. Point `npx` at an existing client directory or a tarball built using `npm pack ./client`. Until publication the package path is required. Running the unqualified public `npx knackhound` resolves another project.
+The public `knackhound@0.0.1` package is the full local CLI and stdio MCP server:
+
+```sh
+npx --yes knackhound@0.0.1 find "Redesign my portfolio website"
+npx --yes knackhound@0.0.1 get frontend/frontend-design --out ./assets
+```
+
+The separate `client/` directory contains a smaller HTTP client for operators who already run a service. It is not the published root package. Use its local path or a tarball built with `npm pack ./client`:
 
 ```sh
 export KNACKHOUND_URL=http://127.0.0.1:3737
 npx --package=/absolute/path/to/client -- knackhound use "Redesign my portfolio website"
-npx --package=/absolute/path/to/client -- knackhound get frontend/frontend-design --out ./assets
 ```
 
 Fresh archives and locks use exclusive writes. Files previously owned by the user are retained. A lock verifies local instruction and asset bytes, federated pins and notices, and the selected resource catalog metadata. Public linked resources can change independently of the metadata pin.

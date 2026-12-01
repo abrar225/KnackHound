@@ -33,12 +33,12 @@ Use JSON POST to `/api/kit` for long briefs or structured intent. Supply the tas
 
 ## Local stdio setup
 
-Clone KnackHound and run these commands inside its checkout. Use Node.js 20 or newer for the MCP server.
+Install the public CLI with Node.js 20 or newer. A global installation gives generated MCP settings stable local paths.
 
 ```bash
-npm ci
-node bin/knackhound.js mcp-config
-node bin/knackhound.js mcp-check
+npm install --global knackhound@0.0.1
+knackhound mcp-config
+knackhound mcp-check
 ```
 
 The generated configuration uses the absolute Node executable and server paths. Merge its `knackhound` entry into your existing settings. The command prints settings to stdout.
