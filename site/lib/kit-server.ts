@@ -15,6 +15,7 @@ export function serveKit(request: Request) {
     if (authority !== allowed.host) return new Response("Unknown host.", { status: 403 });
     url.protocol = allowed.protocol;
     url.host = allowed.host;
+    url.port = allowed.port;
   } else if (/^(?:localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/.test(authority)) {
     url.host = authority;
   } else if (authority !== url.host) {
