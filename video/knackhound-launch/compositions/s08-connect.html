@@ -1,0 +1,191 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    @font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0d0c0a;
+      color: #f3eee4;
+      font-family: "Geist", sans-serif;
+    }
+    #s8-cam { position: absolute; inset: 0; transform-origin: 960px 560px; }
+    #s8-rings { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #s8-glow {
+      position: absolute;
+      left: 960px;
+      top: 560px;
+      width: 200px;
+      height: 200px;
+      margin: -100px 0 0 -100px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff2e8 0%, #ff8a4c 28%, #ff5b1f 50%, rgba(255, 91, 31, 0) 72%);
+    }
+    #s8-halo {
+      position: absolute;
+      left: 960px;
+      top: 560px;
+      width: 760px;
+      height: 760px;
+      margin: -380px 0 0 -380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 91, 31, 0.28) 0%, rgba(255, 91, 31, 0.08) 40%, rgba(255, 91, 31, 0) 70%);
+    }
+    #s8-tile {
+      position: absolute;
+      left: 900px;
+      top: 540px;
+      width: 120px;
+      height: 120px;
+      border-radius: 30px;
+      background: #ff5b1f;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 60px rgba(255, 91, 31, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+    #s8-tile svg { width: 74px; height: 74px; }
+    #s8-white { position: absolute; inset: 0; background: #ffffff; opacity: 0; }
+    .s8-chip { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+    .s8-pill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      transform: translate(-50%, -50%);
+      height: 66px;
+      padding: 0 26px;
+      border-radius: 33px;
+      display: flex;
+      align-items: center;
+      font-size: 34px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      background: rgba(32, 29, 25, 0.96);
+      border: 1px solid rgba(255, 91, 31, 0.45);
+      box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.14), 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    .s8-pop { position: absolute; left: 0; top: 0; }
+    .s8-copy {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 104px;
+      text-align: center;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 104px;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .s8-copy span { color: #ff5b1f; }
+    #s8-term {
+      position: absolute;
+      left: 233px;
+      top: 902px;
+      width: 1454px;
+      height: 76px;
+      border-radius: 38px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 34px;
+      font-family: "Geist Mono", monospace;
+      font-size: 28px;
+      white-space: nowrap;
+      background: rgba(13, 12, 10, 0.92);
+      border: 1px solid rgba(243, 238, 228, 0.18);
+      box-shadow: 0 0 50px rgba(255, 91, 31, 0.18);
+    }
+    #s8-term b { color: #ff5b1f; font-weight: 600; }
+    #s8-term em { font-style: normal; color: #ffc56b; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+    <div id="s8-cam" data-layout-allow-overflow>
+      <div id="s8-halo"></div>
+      <svg id="s8-rings" viewBox="0 0 1920 1080" fill="none" data-layout-ignore>
+        <ellipse cx="960" cy="560" rx="260" ry="130" stroke="#ff5b1f" stroke-opacity="0.5" stroke-width="1.5" />
+        <ellipse cx="960" cy="560" rx="420" ry="210" stroke="#ff5b1f" stroke-opacity="0.4" stroke-width="1.5" />
+        <ellipse cx="960" cy="560" rx="580" ry="290" stroke="#ff5b1f" stroke-opacity="0.3" stroke-width="1.5" />
+        <ellipse id="s8-d1" cx="960" cy="560" rx="260" ry="130" stroke="#ffc56b" stroke-opacity="0.8" stroke-width="2.5" pathLength="100" stroke-dasharray="6 94" />
+        <ellipse id="s8-d2" cx="960" cy="560" rx="420" ry="210" stroke="#ffc56b" stroke-opacity="0.7" stroke-width="2.5" pathLength="100" stroke-dasharray="5 95" />
+        <ellipse id="s8-d3" cx="960" cy="560" rx="580" ry="290" stroke="#ffc56b" stroke-opacity="0.6" stroke-width="2.5" pathLength="100" stroke-dasharray="4 96" />
+      </svg>
+      <div id="s8-glow"></div>
+      <div id="s8-tile">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <mask id="s8-eye" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff" /><circle cx="29.2" cy="27.6" r="2.3" fill="#000" /></mask>
+          <g mask="url(#s8-eye)" fill="none" stroke="#0D0C0A" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8.5v47" /><path d="M14 37.5 44.5 18.5" /><path d="M23.5 32.5c9 4.5 15.5 10.5 19 20" /></g>
+          <circle cx="51.5" cy="15" r="5.6" fill="#FFF2E8" />
+        </svg>
+      </div>
+      <!-- 12 agents, in the site's order; names only, no logos -->
+      <div class="s8-chip" id="s8-c0"><div class="s8-pop" id="s8-p0"><div class="s8-pill">Claude</div></div></div>
+      <div class="s8-chip" id="s8-c1"><div class="s8-pop" id="s8-p1"><div class="s8-pill">Claude Code</div></div></div>
+      <div class="s8-chip" id="s8-c2"><div class="s8-pop" id="s8-p2"><div class="s8-pill">ChatGPT</div></div></div>
+      <div class="s8-chip" id="s8-c3"><div class="s8-pop" id="s8-p3"><div class="s8-pill">Codex</div></div></div>
+      <div class="s8-chip" id="s8-c4"><div class="s8-pop" id="s8-p4"><div class="s8-pill">Gemini</div></div></div>
+      <div class="s8-chip" id="s8-c5"><div class="s8-pop" id="s8-p5"><div class="s8-pill">Gemini CLI</div></div></div>
+      <div class="s8-chip" id="s8-c6"><div class="s8-pop" id="s8-p6"><div class="s8-pill">Antigravity</div></div></div>
+      <div class="s8-chip" id="s8-c7"><div class="s8-pop" id="s8-p7"><div class="s8-pill">Cursor</div></div></div>
+      <div class="s8-chip" id="s8-c8"><div class="s8-pop" id="s8-p8"><div class="s8-pill">GitHub Copilot</div></div></div>
+      <div class="s8-chip" id="s8-c9"><div class="s8-pop" id="s8-p9"><div class="s8-pill">Windsurf</div></div></div>
+      <div class="s8-chip" id="s8-c10"><div class="s8-pop" id="s8-p10"><div class="s8-pill">Cline</div></div></div>
+      <div class="s8-chip" id="s8-c11"><div class="s8-pop" id="s8-p11"><div class="s8-pill">Zed</div></div></div>
+      <div id="s8-white"></div>
+    </div>
+    <div class="s8-copy" id="s8-t1">Connect <span>once.</span></div>
+    <div class="s8-copy" id="s8-t2">Skills on <span>demand.</span></div>
+    <div id="s8-term"><b>$</b>claude mcp add --transport http knackhound <em>https://knackhound.vercel.app/api/mcp</em></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const rings = [
+        { r: 260, w: 12, o: 80 },
+        { r: 420, w: -8, o: 0 },
+        { r: 580, w: 5, o: 20 },
+      ];
+      const TILT = 0.5; // radii, tilt and phases chosen offline so no two chips touch (tools/orbit-clearance.py)
+      const chips = [...Array(12).keys()].map((k) => ({ el: document.getElementById("s8-c" + k), ring: Math.floor(k / 4), a0: (k % 4) * 90 + rings[Math.floor(k / 4)].o }));
+      const place = (t) => {
+        chips.forEach((c) => {
+          const R = rings[c.ring];
+          const a = ((c.a0 + R.w * t) * Math.PI) / 180;
+          const x = 960 + R.r * Math.cos(a);
+          const y = 560 + R.r * TILT * Math.sin(a);
+          const d = (Math.sin(a) + 1) / 2; // 0 back, 1 front
+          gsap.set(c.el, { x: x, y: y, scale: 0.84 + 0.16 * d, opacity: 0.7 + 0.3 * d, zIndex: Math.round(y) });
+        });
+      };
+      const clock = { t: 0 };
+      place(0);
+      tl.fromTo(clock, { t: 0 }, { t: 4, duration: 4, ease: "none", onUpdate: () => place(clock.t) }, 0);
+      tl.fromTo("#s8-d1", { strokeDashoffset: 0 }, { strokeDashoffset: -13.3, duration: 4, ease: "none" }, 0);
+      tl.fromTo("#s8-d2", { strokeDashoffset: 0 }, { strokeDashoffset: 8.9, duration: 4, ease: "none" }, 0);
+      tl.fromTo("#s8-d3", { strokeDashoffset: 0 }, { strokeDashoffset: -5.6, duration: 4, ease: "none" }, 0);
+
+      // chips land one every 0.25 s from 0.00 (last at 2.75)
+      for (let k = 0; k < 12; k++) {
+        tl.fromTo("#s8-p" + k, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, k * 0.25);
+      }
+      tl.fromTo("#s8-tile", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.7)" }, 0);
+      tl.fromTo("#s8-rings", { opacity: 0, scale: 0.6, transformOrigin: "960px 560px" }, { opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, 0);
+
+      // copy: blur swap on 2.00
+      tl.fromTo("#s8-t1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, 0);
+      tl.to("#s8-t1", { opacity: 0, filter: "blur(8px)", duration: 0.13, ease: "power2.in" }, 1.87);
+      tl.fromTo("#s8-t2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, 2.0);
+      tl.fromTo("#s8-term", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 2.5);
+      tl.to(["#s8-term", "#s8-t2"], { opacity: 0, duration: 0.15, ease: "power2.in" }, 3.5);
+
+      // camera: orbit push 1.00 -> 1.25, then zoom-through into the core and white-out
+      tl.fromTo("#s8-cam", { scale: 1 }, { scale: 1.25, duration: 3.5, ease: "power1.inOut" }, 0);
+      tl.to("#s8-cam", { scale: 9, duration: 0.5, ease: "power3.in" }, 3.5);
+      tl.fromTo("#s8-white", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.in" }, 3.68);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

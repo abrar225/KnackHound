@@ -1,0 +1,174 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    @font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0d0c0a;
+      color: #f3eee4;
+      font-family: "Geist", sans-serif;
+    }
+    #s3-cam {
+      position: absolute;
+      inset: 0;
+    }
+    /* lockup: mark + wordmark, 1223 px wide at full size, centred */
+    #s3-lockup {
+      position: absolute;
+      left: 349px;
+      top: 445px;
+      width: 1223px;
+      height: 190px;
+      transform-origin: 611.5px 95px;
+    }
+    #s3-mark {
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 171px;
+      height: 171px;
+    }
+    #s3-word {
+      position: absolute;
+      left: 201px;
+      top: 0;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 190px;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    #s3-word .h {
+      color: #ff5b1f;
+    }
+    #s3-word span {
+      display: inline-block;
+    }
+    #s3-kicker {
+      position: absolute;
+      left: 556px;
+      top: 386px;
+      font-size: 40px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: rgba(243, 238, 228, 0.78);
+    }
+    /* speech-bubble tag, as on the together.ai title card */
+    #s3-tag {
+      position: absolute;
+      left: 1520px;
+      top: 296px;
+      width: 220px;
+      height: 112px;
+    }
+    #s3-tag-body {
+      position: absolute;
+      inset: 0;
+      border-radius: 56px;
+      background: rgba(255, 91, 31, 0.16);
+      border: 1px solid rgba(255, 91, 31, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 56px;
+      letter-spacing: 0.02em;
+      color: #ff7a45;
+    }
+    #s3-tag-tail {
+      position: absolute;
+      left: 22px;
+      bottom: -22px;
+      width: 0;
+      height: 0;
+      border-left: 18px solid transparent;
+      border-right: 26px solid transparent;
+      border-top: 30px solid rgba(255, 91, 31, 0.16);
+      transform: rotate(18deg);
+    }
+    #s3-ring {
+      position: absolute;
+      left: 160px;
+      top: 290px;
+      width: 1600px;
+      height: 500px;
+    }
+    .s3-tag-line {
+      position: absolute;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 100px;
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+      white-space: nowrap;
+    }
+    #s3-left {
+      right: 1275px;
+      top: 445px;
+      text-align: right;
+    }
+    #s3-right {
+      left: 1275px;
+      top: 445px;
+    }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <div id="s3-cam">
+      <svg id="s3-ring" viewBox="0 0 1600 500" fill="none" data-layout-ignore>
+        <defs>
+          <linearGradient id="s3-rg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="0.85" />
+            <stop offset="0.5" stop-color="#ffc56b" stop-opacity="0.5" />
+            <stop offset="1" stop-color="#ff5b1f" stop-opacity="0.2" />
+          </linearGradient>
+        </defs>
+        <ellipse id="s3-ring-arc" cx="800" cy="250" rx="780" ry="230" stroke="url(#s3-rg)" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="22 78" stroke-dashoffset="0" />
+      </svg>
+      <div id="s3-kicker">Introducing</div>
+      <div id="s3-lockup">
+        <svg id="s3-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <mask id="s3-eye" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff" /><circle cx="29.2" cy="27.6" r="2.3" fill="#000" /></mask>
+          <g mask="url(#s3-eye)" fill="none" stroke="#F3EEE4" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round">
+            <path id="s3-m1" d="M14 8.5v47" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+            <path id="s3-m2" d="M14 37.5 44.5 18.5" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+            <path id="s3-m3" d="M23.5 32.5c9 4.5 15.5 10.5 19 20" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+          </g>
+          <circle id="s3-nose" cx="51.5" cy="15" r="5.6" fill="#FF5B1F" />
+        </svg>
+        <div id="s3-word"><span>K</span><span>n</span><span>a</span><span>c</span><span>k</span><span class="h">H</span><span class="h">o</span><span class="h">u</span><span class="h">n</span><span class="h">d</span></div>
+      </div>
+      <div id="s3-tag"><div id="s3-tag-tail"></div><div id="s3-tag-body">MCP</div></div>
+      <div class="s3-tag-line" id="s3-left">The right<br />skills</div>
+      <div class="s3-tag-line" id="s3-right">for every<br />agent task.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // camera: dolly-in with a half-degree roll settle
+      tl.fromTo("#s3-cam", { scale: 1.0, rotation: 0.5 }, { scale: 1.06, rotation: 0, duration: 2.0, ease: "power2.out" }, 0);
+
+      // kicker, then the mark draws and the letters land a frame or two apart
+      tl.fromTo("#s3-kicker", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power3.out" }, 0);
+      ["#s3-m1", "#s3-m2", "#s3-m3"].forEach((m, i) => tl.fromTo(m, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.28, ease: "power3.out" }, 0.02 + i * 0.07));
+      tl.fromTo("#s3-nose", { scale: 0, transformOrigin: "51.5px 15px" }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 0.3);
+      tl.fromTo("#s3-word span", { opacity: 0.25, y: 18, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.03 }, 0.04);
+      tl.fromTo("#s3-tag", { scale: 0.4, opacity: 0, transformOrigin: "20% 100%" }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(1.6)" }, 0.36);
+
+      // glass ring sweeps once around the lockup, 0.00-0.60
+      tl.fromTo("#s3-ring", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 0);
+      tl.fromTo("#s3-ring-arc", { strokeDashoffset: 0 }, { strokeDashoffset: -100, duration: 0.6, ease: "none" }, 0);
+      tl.to("#s3-ring", { opacity: 0, duration: 0.15 }, 0.5);
+
+      // 1.00: the lockup steps back and the tagline splits either side
+      tl.to(["#s3-kicker", "#s3-tag"], { opacity: 0, filter: "blur(8px)", duration: 0.16, ease: "power2.in" }, 0.94);
+      tl.to("#s3-lockup", { scale: 0.42, duration: 0.42, ease: "expo.out" }, 0.96);
+      tl.fromTo("#s3-left", { opacity: 0, x: 60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.0);
+      tl.fromTo("#s3-right", { opacity: 0, x: -60, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.25);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

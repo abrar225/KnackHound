@@ -1,0 +1,66 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    @font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0d0c0a;
+      color: #f3eee4;
+      font-family: "Geist", sans-serif;
+    }
+    #s10-ped { position: absolute; left: 0; right: 0; top: 96px; display: flex; justify-content: center; gap: 54px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 740; font-size: 64px; letter-spacing: -0.035em; line-height: 1; white-space: nowrap; }
+    #s10-ped span:nth-child(odd) { color: #f3eee4; }
+    #s10-ped span:nth-child(even) { color: #ffc56b; }
+    #s10-kick { position: absolute; left: 0; right: 0; top: 206px; text-align: center; font-family: "Geist Mono", monospace; font-size: 28px; letter-spacing: 0.1em; color: rgba(243, 238, 228, 0.5); white-space: nowrap; }
+    #s10-chart { position: absolute; inset: 0; transform-origin: 960px 620px; }
+    .s10-bar { position: absolute; bottom: 280px; width: 260px; border-radius: 16px 16px 4px 4px; transform-origin: 50% 100%; }
+    #s10-b1 { left: 470px; height: 300px; background: linear-gradient(180deg, #ff8a4c, #ff5b1f); box-shadow: 0 0 80px rgba(255, 91, 31, 0.45); }
+    #s10-b2 { left: 1190px; height: 61px; background: rgba(243, 238, 228, 0.22); }
+    .s10-num { position: absolute; width: 600px; text-align: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 780; font-size: 170px; letter-spacing: -0.045em; line-height: 1; white-space: nowrap; }
+    #s10-n1 { left: 300px; top: 312px; color: #ff5b1f; }
+    #s10-n2 { left: 1020px; top: 548px; color: rgba(243, 238, 228, 0.55); }
+    #s10-base { position: absolute; left: 380px; top: 800px; width: 1160px; height: 2px; background: rgba(243, 238, 228, 0.18); }
+    .s10-lab { position: absolute; top: 822px; width: 640px; text-align: center; font-size: 32px; line-height: 1.25; color: rgba(243, 238, 228, 0.82); }
+    #s10-l1 { left: 280px; }
+    #s10-l2 { left: 1000px; color: rgba(243, 238, 228, 0.6); }
+    #s10-q { position: absolute; left: 0; right: 0; top: 936px; text-align: center; font-family: "Geist Mono", monospace; font-size: 30px; letter-spacing: 0.02em; color: rgba(243, 238, 228, 0.6); white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+    <div id="s10-ped"><span id="s10-w1">Pinned.</span><span id="s10-w2">Licensed.</span><span id="s10-w3">Scripts never run.</span><span id="s10-w4">Open.</span></div>
+    <div id="s10-kick">MOST COMPLETE MATCHES IN THE RECORDED PEER TEST</div>
+    <div id="s10-chart">
+      <div class="s10-bar" id="s10-b1"></div>
+      <div class="s10-bar" id="s10-b2"></div>
+      <div class="s10-num" id="s10-n1">10/12</div>
+      <div class="s10-num" id="s10-n2">2/12</div>
+    </div>
+    <div id="s10-base"></div>
+    <div class="s10-lab" id="s10-l1">KnackHound’s first three skill results<br />covered every required component</div>
+    <div class="s10-lab" id="s10-l2">The next measured platform</div>
+    <div id="s10-q">Recorded peer test · 12 briefs · method on GitHub.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const $ = (s) => document.querySelector(s);
+      tl.fromTo("#s10-chart", { scale: 1.0 }, { scale: 1.05, duration: 1.9, ease: "power2.out" }, 0);
+      tl.fromTo("#s10-kick", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.05);
+      // count-up in 16ths, 0.00-0.75
+      tl.fromTo("#s10-b1", { scaleY: 0 }, { scaleY: 1, duration: 0.75, ease: "steps(10)" }, 0);
+      tl.fromTo("#s10-b2", { scaleY: 0 }, { scaleY: 1, duration: 0.25, ease: "steps(2)" }, 0);
+      tl.fromTo("#s10-n1", { y: 300 }, { y: 0, duration: 0.75, ease: "steps(10)" }, 0);
+      tl.fromTo("#s10-n2", { y: 61 }, { y: 0, duration: 0.25, ease: "steps(2)" }, 0);
+      for (let i = 0; i <= 10; i++) tl.set("#s10-n1", { textContent: i + "/12" }, (0.75 * i) / 10);
+      for (let i = 0; i <= 2; i++) tl.set("#s10-n2", { textContent: i + "/12" }, (0.25 * i) / 2);
+      tl.fromTo(["#s10-l1", "#s10-l2"], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out", stagger: 0.1 }, 0.3);
+      tl.fromTo("#s10-q", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.3);
+      ["#s10-w1", "#s10-w2", "#s10-w3", "#s10-w4"].forEach((w, i) => {
+        tl.fromTo(w, { opacity: 0, filter: "blur(8px)", y: 10 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.16, ease: "power3.out" }, 1.0 + i * 0.25);
+      });
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

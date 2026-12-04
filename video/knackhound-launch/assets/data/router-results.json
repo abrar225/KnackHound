@@ -1,0 +1,755 @@
+{
+ "note": "Raw responses from the live KnackHound router, fetched through a headless browser on 2026-12-04. Base URL https://knackhound.vercel.app",
+ "responses": [
+  {
+   "request": "/api/kit?task=Landing%20page%20for%20my%20app%20%E2%80%94%20design%20only%2C%20free%20resources%20only.",
+   "retrieved": "2026-12-04T10:05:47.328Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [
+     "design"
+    ],
+    "constraints": [
+     "design-only",
+     "no-implementation",
+     "no-deployment",
+     "free-resources-only"
+    ],
+    "stages": [
+     {
+      "id": "design/design",
+      "skills": [
+       "frontend/frontend-design"
+      ],
+      "resources": [
+       "lucide"
+      ],
+      "check": "Inspect hierarchy and layout with representative content, including narrow screens.",
+      "when": "After the purpose and constraints are known."
+     },
+     {
+      "id": "design/verify",
+      "skills": [
+       "ui-ux/fixing-accessibility"
+      ],
+      "resources": [
+       "mdn"
+      ],
+      "check": "Test keyboard navigation and responsive behavior. Check reduced motion when animation is present.",
+      "when": "Once there is an artifact or reproducible case to check."
+     }
+    ],
+    "skills": [
+     {
+      "id": "frontend/frontend-design",
+      "reason": "Set a direction from content and constraints.",
+      "license": "Apache-2.0",
+      "role": "design"
+     },
+     {
+      "id": "ui-ux/fixing-accessibility",
+      "reason": "Verify the output with relevant checks.",
+      "license": "MIT",
+      "role": "test"
+     }
+    ],
+    "resources": [
+     {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://lucide.dev/",
+      "why": "A safe default icon system for agent-generated interfaces.",
+      "pricing": "free"
+     },
+     {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "why": "When an agent is unsure about a platform API, this is the source to check.",
+      "pricing": "free"
+     }
+    ],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?task=Launch%20video%20for%20my%20side%20project",
+   "retrieved": "2026-12-04T10:05:57.898Z",
+   "status": 200,
+   "body": {
+    "status": "no_match",
+    "outcome": "no_verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [],
+    "skills": [],
+    "resources": [],
+    "gaps": [
+     "No verified kit for \"Launch video for my side project\"."
+    ],
+    "next": "No confident kit. Read the candidates and choose one only if it fits the brief; otherwise report the gap.",
+    "candidates": [
+     {
+      "id": "federated/charlie947/motion-graphics-skills/launch-video",
+      "reason": "Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies\u2026",
+      "license": "MIT",
+      "role": "build",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/abubakrchan/product-launch-motion/product-launch-motion",
+      "reason": "Use when asked to make a launch video, product film, motion design piece, UI motion reel,\u2026",
+      "license": "MIT",
+      "why": "Matches launch, video; related in meaning (0.53).",
+      "role": "design",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/appeeky/aso-skills/app-launch",
+      "reason": "When the user wants to plan a launch strategy for a new app or major update. Also use when\u2026",
+      "license": "MIT",
+      "why": "Matches launch; close in meaning (0.65).",
+      "role": "plan",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/charlie947/motion-graphics-skills/apple-launch-film",
+      "reason": "Rebuild an Apple-style Mac launch film entirely in code with Claude Code. A thin menu bar,\u2026",
+      "license": "MIT",
+      "why": "Matches launch, video; related in meaning (0.53).",
+      "role": "design",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/leonxlnx/cinetic/cinetic",
+      "reason": "Direct, build and render premium motion films from code - launch films, update films (\"vX is\u2026",
+      "license": "MIT",
+      "why": "Matches launch, video; related in meaning (0.55).",
+      "role": "build",
+      "covers": [],
+      "missing": []
+     }
+    ]
+   }
+  },
+  {
+   "request": "/api/kit?task=Make%20my%20site%20not%20look%20AI-made",
+   "retrieved": "2026-12-04T10:05:58.005Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [
+     "new-web-project"
+    ],
+    "constraints": [],
+    "stages": [
+     {
+      "id": "new-web-project/scope",
+      "skills": [
+       "planning/spec-driven-development"
+      ],
+      "resources": [],
+      "check": "The brief covers the requested content and states any material assumption.",
+      "when": "When the brief and project context are available."
+     },
+     {
+      "id": "new-web-project/design",
+      "skills": [
+       "frontend/frontend-design"
+      ],
+      "resources": [
+       "mdn",
+       "lucide"
+      ],
+      "check": "Review a representative screen for hierarchy, readability, responsive layout, and consistency.",
+      "when": "After the purpose and constraints are known."
+     },
+     {
+      "id": "new-web-project/implement",
+      "skills": [
+       "engineering-ops/incremental-implementation"
+      ],
+      "resources": [],
+      "check": "Run the project build and verify the primary flow with realistic content.",
+      "when": "After confirming the artifact and its constraints."
+     },
+     {
+      "id": "new-web-project/verify",
+      "skills": [
+       "automations/webapp-testing"
+      ],
+      "resources": [
+       "playwright"
+      ],
+      "check": "Verify navigation, keyboard use, visible focus, and any forms. Record what was observed.",
+      "when": "Once there is an artifact or reproducible case to check."
+     }
+    ],
+    "skills": [
+     {
+      "id": "planning/spec-driven-development",
+      "reason": "Define scope and acceptance criteria.",
+      "license": "MIT",
+      "role": "plan"
+     },
+     {
+      "id": "frontend/frontend-design",
+      "reason": "Set a direction from content and constraints.",
+      "license": "Apache-2.0",
+      "role": "design"
+     },
+     {
+      "id": "engineering-ops/incremental-implementation",
+      "reason": "Implement a focused, stack-native change.",
+      "license": "MIT",
+      "role": "build"
+     },
+     {
+      "id": "automations/webapp-testing",
+      "reason": "Verify the output with relevant checks.",
+      "license": "Apache-2.0",
+      "role": "test"
+     }
+    ],
+    "resources": [
+     {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "why": "When an agent is unsure about a platform API, this is the source to check.",
+      "pricing": "free"
+     },
+     {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://lucide.dev/",
+      "why": "A safe default icon system for agent-generated interfaces.",
+      "pricing": "free"
+     },
+     {
+      "id": "playwright",
+      "name": "Playwright",
+      "url": "https://playwright.dev/",
+      "why": "The most dependable base for agent browser testing and scraping.",
+      "pricing": "free"
+     }
+    ],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?task=Fix%20this%20bug%20without%20breaking%20anything",
+   "retrieved": "2026-12-04T10:05:58.098Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [
+     "debug"
+    ],
+    "constraints": [],
+    "stages": [
+     {
+      "id": "debug/diagnose",
+      "skills": [
+       "engineering-ops/systematic-debugging"
+      ],
+      "resources": [],
+      "check": "Capture a failing reproduction or give the exact reason reproduction is unavailable.",
+      "when": "When evidence or a diff is available."
+     },
+     {
+      "id": "debug/verify",
+      "skills": [
+       "engineering-ops/verification-before-completion"
+      ],
+      "resources": [],
+      "check": "Show that the original failure now passes and report any remaining uncertainty.",
+      "when": "Once there is an artifact or reproducible case to check."
+     }
+    ],
+    "skills": [
+     {
+      "id": "engineering-ops/systematic-debugging",
+      "reason": "Reproduce the failure. Trace evidence to the root cause before making changes.",
+      "license": "MIT",
+      "role": "review"
+     },
+     {
+      "id": "engineering-ops/verification-before-completion",
+      "reason": "Verify the output with relevant checks.",
+      "license": "MIT",
+      "role": "test"
+     }
+    ],
+    "resources": [],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?task=Knit%20a%20sweater%20pattern%20for%20my%20dog",
+   "retrieved": "2026-12-04T10:05:58.223Z",
+   "status": 200,
+   "body": {
+    "status": "no_match",
+    "outcome": "no_verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [],
+    "skills": [],
+    "resources": [],
+    "gaps": [
+     "No verified kit for \"Knit a sweater pattern for my dog\"."
+    ],
+    "next": "Use verified stages where applicable and find a licensed specialist for the listed gaps."
+   }
+  },
+  {
+   "request": "/api/kit?task=Tune%20the%20carburetor%20on%20my%201972%20motorcycle",
+   "retrieved": "2026-12-04T10:05:58.344Z",
+   "status": 200,
+   "body": {
+    "status": "no_match",
+    "outcome": "no_verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [],
+    "skills": [],
+    "resources": [],
+    "gaps": [
+     "No verified kit for \"Tune the carburetor on my 1972 motorcycle\"."
+    ],
+    "next": "Use verified stages where applicable and find a licensed specialist for the listed gaps."
+   }
+  },
+  {
+   "request": "/api/kit?task=Write%20a%20sonnet%20in%20Klingon",
+   "retrieved": "2026-12-04T10:05:58.460Z",
+   "status": 200,
+   "body": {
+    "status": "no_match",
+    "outcome": "no_verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [],
+    "skills": [],
+    "resources": [],
+    "gaps": [
+     "No verified kit for \"Write a sonnet in Klingon\"."
+    ],
+    "next": "Use verified stages where applicable and find a licensed specialist for the listed gaps."
+   }
+  },
+  {
+   "request": "/api/kit?task=40-second%20motion%20graphic%20launch%20video%2C%20HTML%20to%20video%2C%20sound%20design",
+   "retrieved": "2026-12-04T10:06:09.349Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [
+     "motion-video"
+    ],
+    "constraints": [],
+    "stages": [
+     {
+      "id": "motion-video/compose",
+      "skills": [],
+      "resources": [
+       "hyperframes"
+      ],
+      "check": "Review key frames and play the export to test timing, text, and audio.",
+      "when": "When dimensions, runtime, and source assets are known."
+     }
+    ],
+    "skills": [],
+    "resources": [
+     {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "why": "A modern agent-first video pipeline; the repository also ships a large skill set.",
+      "pricing": "free"
+     }
+    ],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?task=Animate%20a%20product%20launch%20video%20in%20HTML",
+   "retrieved": "2026-12-04T10:06:09.464Z",
+   "status": 200,
+   "body": {
+    "status": "no_match",
+    "outcome": "no_verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [],
+    "skills": [],
+    "resources": [],
+    "gaps": [
+     "No verified kit for \"Animate a product launch video in HTML\" (html)."
+    ],
+    "next": "No confident kit. Read the candidates and choose one only if it fits the brief; otherwise report the gap.",
+    "candidates": [
+     {
+      "id": "federated/leonxlnx/cinetic/cinetic",
+      "reason": "Direct, build and render premium motion films from code - launch films, update films (\"vX is\u2026",
+      "license": "MIT",
+      "role": "build",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/abubakrchan/product-launch-motion/product-launch-motion",
+      "reason": "Use when asked to make a launch video, product film, motion design piece, UI motion reel,\u2026",
+      "license": "MIT",
+      "why": "Matches product, launch, video; related in meaning (0.55).",
+      "role": "design",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/charlie947/motion-graphics-skills/motion-effects",
+      "reason": "Build any of 16 premium motion effects from scratch in your own brand, as one 8-second\u2026",
+      "license": "MIT",
+      "why": "Matches animate, product, video; related in meaning (0.55).",
+      "role": "build",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/ibelick/ui-skills/device-frames",
+      "reason": "Create device-framed screenshots, product images, videos, or live UI mockups. Use when\u2026",
+      "license": "MIT",
+      "why": "Matches product, launch, video; related in meaning (0.51).",
+      "role": "build",
+      "covers": [],
+      "missing": []
+     },
+     {
+      "id": "federated/frankxai/awesome-motion-design-agent-skills/web-motion-auditor",
+      "reason": "Use when reviewing web animations, UI transitions, scroll effects, hover states, loading\u2026",
+      "license": "CC0-1.0",
+      "why": "Matches video, html; close in meaning (0.64).",
+      "role": "review",
+      "covers": [],
+      "missing": []
+     }
+    ]
+   }
+  },
+  {
+   "request": "/api/kit?task=Write%20a%20launch%20thread%20for%20X%20about%20my%20app",
+   "retrieved": "2026-12-04T10:06:09.572Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [],
+    "constraints": [],
+    "stages": [
+     {
+      "id": "social-copy/plan",
+      "skills": [
+       "federated/publora/skills/x-post"
+      ],
+      "resources": [],
+      "check": "Check factual claims against source notes, verify links, subject/CTA clarity, and formatting, and read the draft aloud for tone and continuity. Verify x behavior and constraints.",
+      "when": "When the brief and project context are available."
+     }
+    ],
+    "skills": [
+     {
+      "id": "federated/publora/skills/x-post",
+      "reason": "Use when the user wants to post or schedule to X (Twitter) through Publora, including threads\u2026",
+      "license": "MIT",
+      "role": "plan"
+     }
+    ],
+    "resources": [],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?task=Plan%20a%20PRD%20for%20a%20habit%20tracker%20app",
+   "retrieved": "2026-12-04T10:06:09.665Z",
+   "status": 200,
+   "body": {
+    "status": "ready",
+    "outcome": "verified_fit",
+    "workflows": [
+     "plan"
+    ],
+    "constraints": [],
+    "stages": [
+     {
+      "id": "plan/scope",
+      "skills": [
+       "planning/spec-driven-development"
+      ],
+      "resources": [],
+      "check": "Resolve decisions that would materially alter the plan. Record the rest as assumptions.",
+      "when": "When the brief and project context are available."
+     },
+     {
+      "id": "plan/plan",
+      "skills": [
+       "planning/planning-and-task-breakdown"
+      ],
+      "resources": [],
+      "check": "Each slice has a testable result and a clear dependency order.",
+      "when": "When the brief and project context are available."
+     }
+    ],
+    "skills": [
+     {
+      "id": "planning/spec-driven-development",
+      "reason": "Define scope and acceptance criteria.",
+      "license": "MIT",
+      "role": "plan"
+     },
+     {
+      "id": "planning/planning-and-task-breakdown",
+      "reason": "Order testable implementation slices.",
+      "license": "MIT",
+      "role": "plan"
+     }
+    ],
+    "resources": [],
+    "next": "Load only the references for the applicable stage."
+   }
+  },
+  {
+   "request": "/api/kit?motionQuery=oversized%20kinetic%20type%20flood",
+   "retrieved": "2026-12-04T10:06:09.771Z",
+   "status": 200,
+   "body": {
+    "version": 1,
+    "matches": [
+     {
+      "id": "kinetic-type",
+      "title": "Kinetic, Oversized & Stretched Type",
+      "summary": "Words fitted to the full width, with letters that wave, stretch or swing and react to the pointer.",
+      "group": "type",
+      "render": "dom",
+      "technology": [
+       "CSS transforms",
+       "requestAnimationFrame"
+      ],
+      "interaction": [
+       "auto",
+       "pointer"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/kinetic-type",
+      "matched": [
+       "kinetic type",
+       "oversized"
+      ]
+     }
+    ],
+    "next": "Use get_motion with an exact ID to read the default implementation prompt, dependencies and source credit."
+   }
+  },
+  {
+   "request": "/api/kit?motionQuery=dithered%20globe",
+   "retrieved": "2026-12-04T10:06:09.845Z",
+   "status": 200,
+   "body": {
+    "version": 1,
+    "matches": [
+     {
+      "id": "dc-dither-globe",
+      "title": "Dither globe",
+      "summary": "A rotating dithered globe with a lit terminator, pulsing markers and arcs, for global sections of a landing page.",
+      "group": "dither",
+      "render": "react",
+      "technology": [
+       "dithercn",
+       "React 19",
+       "Tailwind CSS v4",
+       "shadcn/ui",
+       "WebGL2 / GLSL"
+      ],
+      "interaction": [
+       "auto",
+       "pointer"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/dc-dither-globe",
+      "matched": [
+       "dithered",
+       "globe"
+      ]
+     }
+    ],
+    "next": "Use get_motion with an exact ID to read the default implementation prompt, dependencies and source credit."
+   }
+  },
+  {
+   "request": "/api/kit?motionQuery=3D%20glass%20cards%20in%20perspective",
+   "retrieved": "2026-12-04T10:06:09.926Z",
+   "status": 200,
+   "body": {
+    "version": 1,
+    "matches": [
+     {
+      "id": "card-flip",
+      "title": "3D Card Flip, Perspective Tilt & Staggered Entrance",
+      "summary": "Cards rise in one by one, tilt toward the pointer with a moving glare, and flip over on click or hover to show a second face.",
+      "group": "ui",
+      "render": "dom",
+      "technology": [
+       "CSS 3D transforms",
+       "backface-visibility",
+       "CSS animation"
+      ],
+      "interaction": [
+       "pointer",
+       "click",
+       "keyboard"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/card-flip",
+      "matched": [
+       "3d",
+       "card",
+       "perspective"
+      ]
+     },
+     {
+      "id": "classic-3d-card-tilt",
+      "title": "3D card tilt",
+      "summary": "A card tilts toward the pointer.",
+      "group": "3d",
+      "render": "dom",
+      "technology": [
+       "CSS perspective"
+      ],
+      "interaction": [
+       "pointer"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/classic-3d-card-tilt",
+      "matched": [
+       "3d",
+       "card",
+       "perspective"
+      ]
+     },
+     {
+      "id": "classic-3d-flip-card",
+      "title": "3D flip card",
+      "summary": "Tap the card to flip it.",
+      "group": "3d",
+      "render": "dom",
+      "technology": [
+       "backface-visibility"
+      ],
+      "interaction": [
+       "click"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/classic-3d-flip-card",
+      "matched": [
+       "3d",
+       "card"
+      ]
+     },
+     {
+      "id": "perspective-grid-gallery",
+      "title": "3D Perspective Grid & Depth Wall",
+      "summary": "A wall of image tiles that tilts with the pointer, lifts toward you under it, and focuses on click.",
+      "group": "gallery",
+      "render": "dom",
+      "technology": [
+       "CSS 3D transforms",
+       "perspective",
+       "Canvas thumbnails"
+      ],
+      "interaction": [
+       "auto",
+       "pointer",
+       "click",
+       "keyboard"
+      ],
+      "difficulty": "intermediate",
+      "previewAvailable": true,
+      "path": "/playbook/perspective-grid-gallery",
+      "matched": [
+       "3d",
+       "perspective"
+      ]
+     },
+     {
+      "id": "classic-3d-ring-carousel",
+      "title": "3D ring carousel",
+      "summary": "Cards orbit in a rotating 3D ring.",
+      "group": "3d",
+      "render": "dom",
+      "technology": [
+       "CSS 3D transforms"
+      ],
+      "interaction": [
+       "auto"
+      ],
+      "difficulty": "beginner",
+      "previewAvailable": true,
+      "path": "/playbook/classic-3d-ring-carousel",
+      "matched": [
+       "3d",
+       "card"
+      ]
+     }
+    ],
+    "next": "Use get_motion with an exact ID to read the default implementation prompt, dependencies and source credit."
+   }
+  },
+  {
+   "request": "/api/kit?motionQuery=boot%20sequence%20terminal",
+   "retrieved": "2026-12-04T10:06:10.002Z",
+   "status": 200,
+   "body": {
+    "version": 1,
+    "matches": [
+     {
+      "id": "crt-showcase",
+      "title": "Retro CRT Computer Showcase & Screen-in-Screen Push",
+      "summary": "A beige CRT boots and types, then the view pushes into the glass until its screen fills the frame and a modern interface takes over.",
+      "group": "ui",
+      "render": "canvas",
+      "technology": [
+       "Canvas 2D",
+       "CSS transforms",
+       "Pixel-art scaling"
+      ],
+      "interaction": [
+       "auto"
+      ],
+      "difficulty": "intermediate",
+      "previewAvailable": true,
+      "path": "/playbook/crt-showcase",
+      "matched": [
+       "boot",
+       "terminal"
+      ]
+     }
+    ],
+    "next": "Use get_motion with an exact ID to read the default implementation prompt, dependencies and source credit."
+   }
+  }
+ ]
+}

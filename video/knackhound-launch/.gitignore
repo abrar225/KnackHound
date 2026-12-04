@@ -1,0 +1,6 @@
+out/
+renders/
+.hyperframes/
+node_modules/
+# rebuilt byte-for-byte by `python3 audio/synth.py` (seed 20261204); see README.md
+*.wav

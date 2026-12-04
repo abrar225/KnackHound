@@ -1,0 +1,529 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    @font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0d0c0a;
+      color: #f3eee4;
+      font-family: "Geist", sans-serif;
+    }
+    #s4-bgglow {
+      position: absolute;
+      left: 260px;
+      top: -260px;
+      width: 1400px;
+      height: 760px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at 50% 50%, rgba(255, 91, 31, 0.13), rgba(255, 91, 31, 0) 68%);
+    }
+    /* ---- carried over from S3 ---- */
+    #s4-tagcam {
+      position: absolute;
+      inset: 0;
+      transform: scale(1.06);
+    }
+    .s4-tag-line {
+      position: absolute;
+      top: 445px;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 100px;
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+      white-space: nowrap;
+    }
+    #s4-left { right: 1275px; text-align: right; }
+    #s4-right { left: 1275px; }
+    #s4-lockup {
+      position: absolute;
+      left: 349px;
+      top: 445px;
+      width: 1223px;
+      height: 190px;
+      transform-origin: 611.5px 95px;
+    }
+    #s4-mark { position: absolute; left: 0; top: 8px; width: 171px; height: 171px; }
+    #s4-word {
+      position: absolute;
+      left: 201px;
+      top: 0;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 190px;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    #s4-word b { font-weight: inherit; color: #ff5b1f; }
+    /* ---- console card (the homepage task bar, rebuilt at ~1.8x) ---- */
+    #s4-console {
+      position: absolute;
+      left: 210px;
+      top: 176px;
+      width: 1500px;
+      height: 300px;
+      border-radius: 34px;
+      background: linear-gradient(180deg, rgba(32, 29, 25, 0.96), rgba(23, 21, 18, 0.98));
+      border: 2px solid rgba(255, 91, 31, 0.35);
+      box-shadow: 0 0 0 1px rgba(243, 238, 228, 0.04), 0 0 90px rgba(255, 91, 31, 0.16), 0 40px 90px rgba(0, 0, 0, 0.5);
+    }
+    #s4-label {
+      position: absolute;
+      left: 44px;
+      top: 30px;
+      font-family: "Geist Mono", monospace;
+      font-size: 28px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(243, 238, 228, 0.55);
+    }
+    #s4-radar { position: absolute; left: 40px; top: 86px; width: 48px; height: 48px; }
+    #s4-field {
+      position: absolute;
+      left: 110px;
+      top: 84px;
+      width: 1350px;
+      height: 56px;
+      font-size: 42px;
+      letter-spacing: -0.01em;
+      line-height: 56px;
+      white-space: nowrap;
+      color: #f3eee4;
+    }
+    #s4-placeholder {
+      position: absolute;
+      left: 110px;
+      top: 84px;
+      font-size: 42px;
+      line-height: 56px;
+      color: rgba(243, 238, 228, 0.3);
+    }
+    #s4-caret {
+      display: inline-block;
+      width: 3px;
+      height: 46px;
+      margin-left: 3px;
+      vertical-align: -8px;
+      background: #ff5b1f;
+    }
+    .s4-u { position: relative; }
+    .s4-u::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 4px;
+      border-radius: 2px;
+      background: #ff5b1f;
+      transform: scaleX(var(--u, 0));
+      transform-origin: 0 50%;
+    }
+    #s4-rule {
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      top: 170px;
+      height: 1px;
+      background: rgba(243, 238, 228, 0.1);
+    }
+    .s4-badge {
+      position: absolute;
+      left: 44px;
+      top: 206px;
+      height: 64px;
+      padding: 0 24px;
+      border-radius: 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: "Geist Mono", monospace;
+      font-size: 28px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      background: rgba(13, 12, 10, 0.6);
+      border: 1px solid rgba(243, 238, 228, 0.14);
+      color: rgba(243, 238, 228, 0.82);
+    }
+    .s4-badge i { width: 14px; height: 14px; border-radius: 50%; background: #ffc56b; }
+    #s4-ready i { background: #4ade80; box-shadow: 0 0 12px rgba(74, 222, 128, 0.8); }
+    #s4-ready { color: #bbf7d0; border-color: rgba(74, 222, 128, 0.35); }
+    #s4-btn {
+      position: absolute;
+      left: 1166px;
+      top: 196px;
+      width: 290px;
+      height: 84px;
+      border-radius: 42px;
+      background: #ff5b1f;
+      color: #14130f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-weight: 600;
+      font-size: 38px;
+      box-shadow: 0 0 40px rgba(255, 91, 31, 0.45);
+    }
+    #s4-btn em {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(20, 19, 15, 0.16);
+      display: grid;
+      place-items: center;
+      font-style: normal;
+      font-size: 30px;
+    }
+    /* ---- station rail ---- */
+    #s4-rail { position: absolute; left: 210px; top: 516px; width: 1500px; height: 96px; }
+    .s4-st { position: absolute; top: 0; width: 360px; }
+    .s4-st .n { font-family: "Geist Mono", monospace; font-size: 28px; color: #ff5b1f; margin-right: 12px; }
+    .s4-st .v { font-family: "Bricolage Grotesque", sans-serif; font-weight: 740; font-size: 44px; letter-spacing: -0.03em; }
+    .s4-st .s { display: block; margin-top: 2px; font-family: "Geist Mono", monospace; font-size: 28px; letter-spacing: 0.06em; color: rgba(243, 238, 228, 0.55); }
+    #s4-track { position: absolute; left: 0; top: 104px; width: 1500px; height: 3px; background: rgba(243, 238, 228, 0.1); }
+    #s4-trackfill { position: absolute; left: 0; top: 0; width: 1500px; height: 3px; background: #ff5b1f; transform-origin: 0 50%; }
+    /* ---- world: four stations side by side ---- */
+    #s4-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; perspective: 1600px; perspective-origin: 50% 70%; }
+    #s4-world { position: absolute; left: 0; top: 0; width: 7680px; height: 1080px; }
+    .s4-panel { position: absolute; top: 640px; width: 1500px; height: 340px; }
+    .s4-chip {
+      position: absolute;
+      height: 84px;
+      padding: 0 30px 0 24px;
+      border-radius: 42px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 40px;
+      font-weight: 600;
+      background: rgba(255, 91, 31, 0.12);
+      border: 2px solid rgba(255, 91, 31, 0.55);
+      color: #ffd8c7;
+      white-space: nowrap;
+    }
+    .s4-caption { position: absolute; font-size: 38px; color: rgba(243, 238, 228, 0.72); white-space: nowrap; }
+    .s4-mono { position: absolute; font-family: "Geist Mono", monospace; font-size: 28px; color: rgba(243, 238, 228, 0.55); white-space: nowrap; }
+    .s4-count { position: absolute; font-family: "Bricolage Grotesque", sans-serif; font-weight: 760; letter-spacing: -0.04em; font-size: 128px; line-height: 1; }
+    .s4-count-l { position: absolute; font-size: 36px; color: rgba(243, 238, 228, 0.72); white-space: nowrap; }
+    #s4-stream { position: absolute; left: 760px; top: 0; width: 900px; height: 180px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+    #s4-belt { position: absolute; left: 0; top: 0; height: 180px; width: 2400px; }
+    .s4-mini {
+      position: absolute;
+      width: 370px;
+      height: 172px;
+      padding: 20px 24px;
+      border-radius: 22px;
+      background: rgba(32, 29, 25, 0.95);
+      border: 1px solid rgba(243, 238, 228, 0.1);
+      box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    .s4-mini b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-weight: 720; font-size: 34px; letter-spacing: -0.03em; white-space: nowrap; }
+    .s4-mini span { display: block; margin-top: 4px; font-family: "Geist Mono", monospace; font-size: 28px; color: rgba(243, 238, 228, 0.55); white-space: nowrap; }
+    .s4-pin {
+      position: absolute;
+      left: 24px;
+      bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: "Geist Mono", monospace;
+      font-size: 28px;
+      color: #ffc56b;
+    }
+    .s4-check { position: absolute; left: 0; display: flex; align-items: center; gap: 22px; font-size: 36px; font-weight: 500; white-space: nowrap; }
+    .s4-tick { width: 56px; height: 56px; border-radius: 50%; border: 3px solid rgba(243, 238, 228, 0.25); display: grid; place-items: center; }
+    .s4-tick svg { width: 30px; height: 30px; }
+    /* ---- matched card (screen space) ---- */
+    #s4-match {
+      position: absolute;
+      left: 1070px;
+      top: 616px;
+      width: 640px;
+      height: 316px;
+      padding: 28px 32px;
+      border-radius: 28px;
+      background: linear-gradient(160deg, rgba(40, 36, 31, 0.98), rgba(23, 21, 18, 0.98));
+      border: 2px solid rgba(28, 192, 149, 0.4);
+      box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.2), 0 0 80px rgba(28, 192, 149, 0.3), 0 30px 70px rgba(0, 0, 0, 0.55);
+    }
+    #s4-match .chip { display: inline-flex; height: 42px; padding: 0 18px; align-items: center; border-radius: 21px; background: #1cc095; color: #14130f; font-size: 26px; font-weight: 600; }
+    #s4-match .lic { display: inline-flex; vertical-align: top; height: 42px; align-items: center; margin-left: 12px; font-family: "Geist Mono", monospace; font-size: 26px; padding: 0 12px; box-sizing: border-box; border-radius: 10px; border: 1px solid rgba(243, 238, 228, 0.25); color: rgba(243, 238, 228, 0.85); }
+    #s4-match .t { margin-top: 18px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 740; font-size: 56px; letter-spacing: -0.035em; line-height: 1; }
+    #s4-match .id { margin-top: 10px; font-family: "Geist Mono", monospace; font-size: 26px; color: rgba(243, 238, 228, 0.5); }
+    #s4-match .r { margin-top: 14px; font-size: 30px; color: rgba(243, 238, 228, 0.78); }
+    #s4-stamp {
+      position: absolute;
+      right: -26px;
+      top: -40px;
+      padding: 8px 26px;
+      border-radius: 16px;
+      border: 5px solid #ff5b1f;
+      color: #ff5b1f;
+      background: rgba(13, 12, 10, 0.85);
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 800;
+      font-size: 64px;
+      letter-spacing: 0.02em;
+      transform: rotate(-8deg);
+      box-shadow: 0 0 40px rgba(255, 91, 31, 0.5);
+    }
+    .s4-stage {
+      position: absolute;
+      top: 632px;
+      width: 730px;
+      height: 300px;
+      padding: 24px 28px;
+      border-radius: 26px;
+      background: rgba(32, 29, 25, 0.97);
+      border: 1px solid rgba(243, 238, 228, 0.12);
+      box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.14), 0 26px 60px rgba(0, 0, 0, 0.5);
+    }
+    .s4-stage .h { font-family: "Geist Mono", monospace; font-size: 28px; letter-spacing: 0.06em; color: #ff5b1f; white-space: nowrap; }
+    .s4-stage .k { margin-top: 10px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 720; font-size: 40px; letter-spacing: -0.03em; white-space: nowrap; }
+    .s4-stage .c { margin-top: 14px; max-width: 610px; font-size: 30px; line-height: 1.3; color: rgba(243, 238, 228, 0.7); }
+    .s4-stage .ok { position: absolute; right: 22px; top: 20px; width: 50px; height: 50px; border-radius: 50%; background: #22c55e; display: grid; place-items: center; box-shadow: 0 0 24px rgba(34, 197, 94, 0.6); }
+    .s4-stage .ok svg { width: 28px; height: 28px; }
+    #s4-fetchcap { position: absolute; left: 210px; top: 948px; font-size: 32px; color: rgba(243, 238, 228, 0.72); white-space: nowrap; }
+    #s4-cursor { position: absolute; left: 0; top: 0; width: 59px; height: 84px; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+    <div id="s4-bgglow" data-layout-allow-overflow></div>
+
+    <!-- world: stations 01-04, one per 1920 px, camera dollies left to right -->
+    <div id="s4-stage" data-layout-allow-overflow>
+      <div id="s4-world">
+        <!-- 01 SNIFF -->
+        <div class="s4-panel" id="s4-p1" style="left: 210px">
+          <div class="s4-chip" id="s4-chipA" style="left: 0; top: 0">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ff8a5b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>design only
+          </div>
+          <div class="s4-chip" id="s4-chipB" style="left: 380px; top: 0">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ff8a5b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>free resources only
+          </div>
+          <div class="s4-caption" id="s4-limits" style="left: 0; top: 130px">Limits are never traded away.</div>
+          <div class="s4-mono" id="s4-constraints" style="left: 0; top: 210px">router constraints: design-only · no-implementation · no-deployment · free-resources-only</div>
+        </div>
+        <!-- 02 TRACK -->
+        <div class="s4-panel" id="s4-p2" style="left: 2130px">
+          <div class="s4-count" id="s4-n1" style="left: 0; top: -6px">0</div>
+          <div class="s4-count-l" style="left: 0; top: 126px">curated skills</div>
+          <div class="s4-count" id="s4-n2" style="left: 300px; top: -6px; color: #ffc56b">0</div>
+          <div class="s4-count-l" style="left: 300px; top: 126px">verified community skills</div>
+          <div class="s4-mono" style="left: 0; top: 200px">curated first · then license-checked, pinned to exact commits</div>
+          <div id="s4-stream" data-layout-allow-overflow>
+            <div id="s4-belt">
+              <div class="s4-mini" style="left: 0; top: 0"><b>Frontend Design</b><span>anthropics/skills</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned e4bb5d9</div></div>
+              <div class="s4-mini" style="left: 400px; top: 0"><b>Design Taste Frontend</b><span>leonxlnx/taste-skill</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned f6b7657</div></div>
+              <div class="s4-mini" style="left: 800px; top: 0"><b>Fixing Accessibility</b><span>ibelick/ui-skills</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned 65cc0ed</div></div>
+              <div class="s4-mini" style="left: 1200px; top: 0"><b>Systematic Debugging</b><span>obra/superpowers</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned 22f0b46</div></div>
+              <div class="s4-mini" style="left: 1600px; top: 0"><b>Spec Driven Development</b><span>addyosmani/agent-skills</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned 39b723c</div></div>
+              <div class="s4-mini" style="left: 2000px; top: 0"><b>Webapp Testing</b><span>anthropics/skills</span><div class="s4-pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffc56b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>pinned e4bb5d9</div></div>
+            </div>
+          </div>
+        </div>
+        <!-- 03 POINT -->
+        <div class="s4-panel" id="s4-p3" style="left: 4050px">
+          <div class="s4-mono" style="left: 0; top: 0; font-size: 28px; color: rgba(243, 238, 228, 0.6)">Claims READY only with evidence:</div>
+          <div class="s4-check" id="s4-ck1" style="top: 70px">
+            <div class="s4-tick" id="s4-tk1"><svg viewBox="0 0 24 24" fill="none" stroke="#14130f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7" /></svg></div>
+            the right kind of task
+          </div>
+          <div class="s4-check" id="s4-ck2" style="top: 170px">
+            <div class="s4-tick" id="s4-tk2"><svg viewBox="0 0 24 24" fill="none" stroke="#14130f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7" /></svg></div>
+            verified coverage for every named technology
+          </div>
+        </div>
+        <!-- 04 FETCH (stage cards live in screen space below) -->
+        <div class="s4-panel" id="s4-p4" style="left: 5970px"></div>
+      </div>
+    </div>
+
+    <!-- station rail -->
+    <div id="s4-rail">
+      <div class="s4-st" id="s4-r1" style="left: 0"><span class="n">01</span><span class="v">Sniff</span><span class="s">PARSE CONSTRAINTS</span></div>
+      <div class="s4-st" id="s4-r2" style="left: 390px"><span class="n">02</span><span class="v">Track</span><span class="s">CURATED + VERIFIED</span></div>
+      <div class="s4-st" id="s4-r3" style="left: 780px"><span class="n">03</span><span class="v">Point</span><span class="s">EVIDENCE GATE</span></div>
+      <div class="s4-st" id="s4-r4" style="left: 1170px"><span class="n">04</span><span class="v">Fetch</span><span class="s">STAGE BY STAGE</span></div>
+      <div id="s4-track"><div id="s4-trackfill"></div></div>
+    </div>
+
+    <!-- matched result: frontend/frontend-design, from the live router -->
+    <div id="s4-match">
+      <span class="chip">Frontend</span><span class="lic">Apache-2.0</span>
+      <div class="t">Frontend Design</div>
+      <div class="id">frontend/frontend-design · design</div>
+      <div class="r">Set a direction from content and constraints.</div>
+      <div id="s4-stamp">READY</div>
+    </div>
+    <div class="s4-stage" id="s4-sg1" style="left: 210px">
+      <div class="ok" id="s4-ok1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7" /></svg></div>
+      <div class="h">STAGE 1 · design/design</div>
+      <div class="k">Frontend Design</div>
+      <div class="c">Check: Inspect hierarchy and layout with representative content, including narrow screens.</div>
+    </div>
+    <div class="s4-stage" id="s4-sg2" style="left: 980px">
+      <div class="ok" id="s4-ok2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7" /></svg></div>
+      <div class="h">STAGE 2 · design/verify</div>
+      <div class="k">Fixing Accessibility</div>
+      <div class="c">Check: Test keyboard navigation and responsive behavior. Check reduced motion when animation is present.</div>
+    </div>
+    <div id="s4-fetchcap">Hands over one stage at a time with its verification check.</div>
+
+    <!-- console -->
+    <div id="s4-console">
+      <div id="s4-label">Describe your task</div>
+      <svg id="s4-radar" viewBox="0 0 24 24" fill="none" stroke="#ff5b1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /><path d="M4 6h.01" /><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" /><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" /><path d="M12 18h.01" /><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" /><circle cx="12" cy="12" r="2" /><path d="m13.41 10.59 5.66-5.66" /></svg>
+      <div id="s4-placeholder">Describe your task</div>
+      <div id="s4-field"><span id="s4-typed">Landing page for my app — <span class="s4-u" id="s4-u1">design only</span>, <span class="s4-u" id="s4-u2">free resources only</span>.</span><span id="s4-caret"></span></div>
+      <div id="s4-rule"></div>
+      <div class="s4-badge" id="s4-sniff"><i></i>SNIFFING · ui-ux · frontend</div>
+      <div class="s4-badge" id="s4-ready"><i></i>READY · 2 stages</div>
+      <div id="s4-btn">Track it <em>→</em></div>
+    </div>
+
+    <!-- carried lockup and tagline from S3, then the shared-element move -->
+    <div id="s4-tagcam">
+      <div class="s4-tag-line" id="s4-left">The right<br />skills</div>
+      <div class="s4-tag-line" id="s4-right">for every<br />agent task.</div>
+    </div>
+    <div id="s4-lockup">
+      <svg id="s4-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <mask id="s4-eye" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff" /><circle cx="29.2" cy="27.6" r="2.3" fill="#000" /></mask>
+        <g mask="url(#s4-eye)" fill="none" stroke="#F3EEE4" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8.5v47" /><path d="M14 37.5 44.5 18.5" /><path d="M23.5 32.5c9 4.5 15.5 10.5 19 20" /></g>
+        <circle cx="51.5" cy="15" r="5.6" fill="#FF5B1F" />
+      </svg>
+      <div id="s4-word">Knack<b>Hound</b></div>
+    </div>
+
+    <img id="s4-cursor" src="assets/img/cursor.svg" alt="" />
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const $ = (s) => document.querySelector(s);
+
+      // split the typed brief into characters (keeps the underline wrappers)
+      const chars = [];
+      const split = (node) => {
+        [...node.childNodes].forEach((n) => {
+          if (n.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            [...n.textContent].forEach((ch) => {
+              const s = document.createElement("span");
+              s.textContent = ch;
+              s.className = "s4-ch";
+              frag.appendChild(s);
+              chars.push(s);
+            });
+            node.replaceChild(frag, n);
+          } else split(n);
+        });
+      };
+      split($("#s4-typed"));
+
+      // ---- 0.00-0.60: tagline leaves, wordmark docks top-left, console rises
+      tl.fromTo("#s4-tagcam", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 0);
+      tl.fromTo("#s4-lockup", { scale: 0.4452, x: 0, y: 0 }, { scale: 0.26, x: -681.5, y: -415, duration: 0.6, ease: "expo.inOut" }, 0);
+      tl.fromTo("#s4-console", { y: 140, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, 0.08);
+      tl.fromTo("#s4-rail", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.2);
+      tl.fromTo("#s4-p1", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.25);
+
+      // ---- typing 0.10-1.45, placeholder clears, caret follows
+      chars.forEach((c) => tl.set(c, { display: "none" }, 0));
+      tl.set("#s4-placeholder", { autoAlpha: 1 }, 0);
+      tl.set("#s4-placeholder", { autoAlpha: 0 }, 0.1);
+      const t0 = 0.1, t1 = 1.45;
+      chars.forEach((c, i) => tl.set(c, { display: "inline" }, t0 + ((t1 - t0) * i) / (chars.length - 1)));
+      tl.fromTo("#s4-caret", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "steps(1)", repeat: 25, yoyo: true }, 1.5);
+
+      // ---- 1.00 status; 1.50 constraint chips lift out
+      tl.set("#s4-sniff", { autoAlpha: 0 }, 0);
+      tl.set("#s4-ready", { autoAlpha: 0 }, 0);
+      tl.fromTo("#s4-sniff", { autoAlpha: 0, x: -20 }, { autoAlpha: 1, x: 0, duration: 0.2, ease: "expo.out", immediateRender: false }, 1.0);
+      tl.fromTo("#s4-u1", { "--u": 0 }, { "--u": 1, duration: 0.25, ease: "power3.out" }, 1.5);
+      tl.fromTo("#s4-u2", { "--u": 0 }, { "--u": 1, duration: 0.25, ease: "power3.out" }, 1.583);
+      tl.fromTo("#s4-chipA", { opacity: 0, x: 656, y: -360, scale: 0.6 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.6)" }, 1.5);
+      tl.fromTo("#s4-chipB", { opacity: 0, x: 700, y: -360, scale: 0.6 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.6)" }, 1.583);
+      tl.fromTo("#s4-limits", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 1.55);
+      tl.fromTo("#s4-constraints", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.6);
+
+      // ---- camera: lateral dolly across the stations, gentle rotateY -6 -> +6
+      tl.fromTo("#s4-world", { x: 0, rotationY: -6 }, { x: -40, rotationY: -2, duration: 2.0, ease: "sine.inOut" }, 0);
+      [1, 2, 3].forEach((k) => {
+        const t = 2 * k;
+        tl.to("#s4-world", { x: -1920 * k, duration: 0.6, ease: "power3.inOut" }, t);
+        tl.fromTo("#s4-world", { filter: "blur(0px)" }, { filter: "blur(7px)", duration: 0.3, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, t);
+        tl.to("#s4-world", { x: -1920 * k - 40, rotationY: -6 + 4 * (k + 1) * 0.75, duration: 1.4, ease: "sine.inOut" }, t + 0.6);
+      });
+
+      // rail: active station and progress hairline
+      const rails = ["#s4-r1", "#s4-r2", "#s4-r3", "#s4-r4"];
+      rails.forEach((r, i) => tl.set(r, { opacity: i === 0 ? 1 : 0.32 }, 0));
+      [2, 4, 6].forEach((t, i) => {
+        tl.to(rails[i], { opacity: 0.32, duration: 0.2 }, t);
+        tl.to(rails[i + 1], { opacity: 1, duration: 0.2 }, t + 0.1);
+      });
+      tl.fromTo("#s4-trackfill", { scaleX: 0.06 }, { scaleX: 0.3, duration: 1.6, ease: "power2.out" }, 0.3);
+      [2, 4, 6].forEach((t, i) => tl.to("#s4-trackfill", { scaleX: [0.56, 0.82, 1][i], duration: 0.6, ease: "power3.inOut" }, t));
+
+      // ---- cursor: enters at 1.50, clicks Track it exactly on 2.00
+      tl.fromTo("#s4-cursor", { x: 1940, y: 1100, scale: 1, opacity: 1 }, { x: 1527, y: 414, duration: 0.42, ease: "power3.out" }, 1.5);
+      tl.set("#s4-cursor", { x: 1940, y: 1100 }, 0);
+      tl.to("#s4-cursor", { scale: 0.86, duration: 0.05, ease: "power2.in", transformOrigin: "4px 4px" }, 1.95);
+      tl.to("#s4-cursor", { scale: 1, duration: 0.12, ease: "back.out(2)" }, 2.0);
+      tl.fromTo("#s4-btn", { scale: 1 }, { scale: 0.94, duration: 0.05, ease: "power2.in", yoyo: true, repeat: 1 }, 1.96);
+      tl.fromTo("#s4-btn", { boxShadow: "0 0 40px rgba(255,91,31,0.45)" }, { boxShadow: "0 0 90px rgba(255,140,80,0.95)", duration: 0.12, yoyo: true, repeat: 1 }, 2.0);
+      tl.to("#s4-cursor", { x: 1660, y: 560, duration: 0.6, ease: "power3.inOut" }, 2.25);
+
+      // ---- 02 TRACK: counters, then the pinned skill belt
+      tl.fromTo("#s4-p2", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
+      const counter = (sel, from, to, a, b) => {
+        const o = { v: from };
+        tl.fromTo(o, { v: from }, { v: to, duration: b - a, ease: "power2.in", onUpdate: () => { $(sel).textContent = Math.round(o.v).toLocaleString("en-US"); } }, a);
+      };
+      tl.set("#s4-n1", { textContent: "0" }, 0);
+      tl.set("#s4-n2", { textContent: "0" }, 0);
+      counter("#s4-n1", 0, 192, 2.25, 2.75);
+      counter("#s4-n2", 0, 1567, 3.0, 3.75);
+      tl.fromTo("#s4-belt", { x: 700 }, { x: -1700, duration: 2.6, ease: "none" }, 1.9);
+
+      // ---- 03 POINT: evidence rows tick, READY stamp on 5.50
+      ["#s4-tk1", "#s4-tk2"].forEach((s, i) => {
+        const t = 4.5 + i * 0.5;
+        tl.fromTo(s, { backgroundColor: "rgba(34,197,94,0)", borderColor: "rgba(243,238,228,0.25)", scale: 1 }, { backgroundColor: "#22c55e", borderColor: "#22c55e", scale: 1.12, duration: 0.12, ease: "power2.out" }, t);
+        tl.to(s, { scale: 1, duration: 0.2, ease: "back.out(2)" }, t + 0.12);
+      });
+      tl.fromTo(["#s4-ck1", "#s4-ck2"], { opacity: 0.45 }, { opacity: 1, duration: 0.15, stagger: 0.5 }, 4.5);
+      tl.set("#s4-match", { autoAlpha: 0 }, 0);
+      tl.fromTo("#s4-match", { autoAlpha: 0, x: 900 }, { autoAlpha: 1, x: 0, duration: 0.6, ease: "power3.out", immediateRender: false }, 4.05);
+      tl.set("#s4-stamp", { autoAlpha: 0 }, 0);
+      tl.fromTo("#s4-stamp", { autoAlpha: 0, scale: 1.9, rotation: -2 }, { autoAlpha: 1, scale: 1, rotation: -8, duration: 0.22, ease: "back.out(2.4)", immediateRender: false }, 5.5);
+      tl.fromTo("#s4-match", { boxShadow: "inset 1px 1px 0 rgba(255,255,255,0.2), 0 0 80px rgba(28,192,149,0.3), 0 30px 70px rgba(0,0,0,0.55)" }, { boxShadow: "inset 1px 1px 0 rgba(255,255,255,0.3), 0 0 160px rgba(255,91,31,0.85), 0 30px 70px rgba(0,0,0,0.55)", duration: 0.12, yoyo: true, repeat: 1, immediateRender: false }, 5.5);
+      tl.set("#s4-sniff", { autoAlpha: 0 }, 5.5);
+      tl.set("#s4-ready", { autoAlpha: 1 }, 5.5);
+      // cursor points at the matched card, like a hound on point
+      tl.to("#s4-cursor", { x: 1300, y: 780, duration: 0.6, ease: "power3.inOut" }, 4.7);
+      tl.to("#s4-cursor", { x: 1318, y: 768, duration: 0.18, ease: "power2.out" }, 5.4);
+      tl.to("#s4-cursor", { x: 1940, y: 1120, duration: 0.45, ease: "power3.in" }, 6.0);
+
+      // ---- 04 FETCH: card moves aside, stages slide out one at a time
+      // the matched card travels left and becomes stage 1
+      tl.to("#s4-match", { x: -860, y: 16, duration: 0.5, ease: "power3.inOut" }, 6.0);
+      tl.to("#s4-match", { autoAlpha: 0, duration: 0.15, ease: "power1.in" }, 6.4);
+      ["#s4-sg1", "#s4-sg2"].forEach((s) => tl.set(s, { autoAlpha: 0 }, 0));
+      [["#s4-sg1", "#s4-ok1", 6.25], ["#s4-sg2", "#s4-ok2", 6.5]].forEach(([s, ok, t]) => {
+        if (s === "#s4-sg1") tl.fromTo(s, { autoAlpha: 0, scale: 0.94 }, { autoAlpha: 1, scale: 1, duration: 0.3, ease: "expo.out", immediateRender: false }, 6.4);
+        else tl.fromTo(s, { autoAlpha: 0, x: -420, scale: 0.9 }, { autoAlpha: 1, x: 0, scale: 1, duration: 0.45, ease: "expo.out", immediateRender: false }, t + 0.1);
+        tl.fromTo(ok, { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2.2)" }, t + 0.3);
+      });
+      tl.set("#s4-fetchcap", { autoAlpha: 0 }, 0);
+      tl.fromTo("#s4-fetchcap", { autoAlpha: 0, filter: "blur(6px)" }, { autoAlpha: 1, filter: "blur(0px)", duration: 0.2, immediateRender: false }, 7.0);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

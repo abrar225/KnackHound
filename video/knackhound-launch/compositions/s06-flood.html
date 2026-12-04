@@ -1,0 +1,81 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #df9034;
+      font-family: "Bricolage Grotesque", sans-serif;
+    }
+    .s6-card { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .s6-in {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform-origin: 50% 50%;
+    }
+    .s6-w {
+      font-weight: 780;
+      letter-spacing: -0.04em;
+      line-height: 0.86;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+    .s6-ghost {
+      position: absolute;
+      left: 50%;
+      font-weight: 780;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      white-space: nowrap;
+      color: var(--ink);
+      opacity: 0.08;
+      filter: blur(5px);
+    }
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <!-- one card per half beat; word sizes fitted so each line just bleeds past the frame -->
+    <div class="s6-card clip" id="s6-k0" data-start="0" data-duration="0.5" data-track-index="0" style="background: #df9034; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i0"><div class="s6-ghost" style="top: -520px; font-size: 745px; transform: translateX(-46%)">Plan it.</div><div class="s6-w" style="font-size: 745px">Plan it.</div><div class="s6-ghost" style="top: 880px; font-size: 745px; transform: translateX(-54%)">Plan it.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k1" data-start="0.5" data-duration="0.5" data-track-index="0" style="background: #6cbb68; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i1"><div class="s6-ghost" style="top: -420px; font-size: 567px; transform: translateX(-56%)">Design it.</div><div class="s6-w" style="font-size: 567px">Design it.</div><div class="s6-ghost" style="top: 840px; font-size: 567px; transform: translateX(-44%)">Design it.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k2" data-start="1" data-duration="0.5" data-track-index="0" style="background: #1cc095; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i2"><div class="s6-ghost" style="top: -470px; font-size: 661px; transform: translateX(-44%)">Build it.</div><div class="s6-w" style="font-size: 661px">Build it.</div><div class="s6-ghost" style="top: 860px; font-size: 661px; transform: translateX(-56%)">Build it.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k3" data-start="1.5" data-duration="0.5" data-track-index="0" style="background: #9faf3c; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i3"><div class="s6-ghost" style="top: -520px; font-size: 745px; transform: translateX(-55%)">Ship it.</div><div class="s6-w" style="font-size: 745px">Ship it.</div><div class="s6-ghost" style="top: 880px; font-size: 745px; transform: translateX(-45%)">Ship it.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k4" data-start="2" data-duration="0.5" data-track-index="0" style="background: #0d0c0a; --ink: #9faf3c" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i4"><div class="s6-ghost" style="top: -330px; font-size: 467px; transform: translateX(-47%)">developers.</div><div class="s6-w" style="font-size: 467px">For</div><div class="s6-w" style="font-size: 467px">developers.</div><div class="s6-ghost" style="top: 980px; font-size: 467px; transform: translateX(-53%)">developers.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k5" data-start="2.5" data-duration="0.5" data-track-index="0" style="background: #6cbb68; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i5"><div class="s6-ghost" style="top: -370px; font-size: 530px; transform: translateX(-54%)">designers.</div><div class="s6-w" style="font-size: 530px">For</div><div class="s6-w" style="font-size: 530px">designers.</div><div class="s6-ghost" style="top: 1000px; font-size: 530px; transform: translateX(-46%)">designers.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k6" data-start="3" data-duration="0.5" data-track-index="0" style="background: #ed835e; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i6"><div class="s6-ghost" style="top: -390px; font-size: 556px; transform: translateX(-46%)">founders.</div><div class="s6-w" style="font-size: 556px">For</div><div class="s6-w" style="font-size: 556px">founders.</div><div class="s6-ghost" style="top: 1010px; font-size: 556px; transform: translateX(-54%)">founders.</div></div>
+    </div>
+    <div class="s6-card clip" id="s6-k7" data-start="3.5" data-duration="0.5" data-track-index="0" style="background: #faf8f3; --ink: #14130f" data-layout-bleed="true">
+      <div class="s6-in" id="s6-i7"><div class="s6-ghost" style="top: -390px; font-size: 548px; transform: translateX(-53%)">everyone.</div><div class="s6-w" style="font-size: 548px">For</div><div class="s6-w" style="font-size: 548px">everyone.</div><div class="s6-ghost" style="top: 1010px; font-size: 548px; transform: translateX(-47%)">everyone.</div></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      for (let k = 0; k < 8; k++) {
+        const t = k * 0.5;
+        const sel = "#s6-i" + k;
+        // incoming: lands slightly small and settles
+        tl.fromTo(sel, { scale: 0.7, filter: "blur(6px)" }, { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, t);
+        // outgoing: accelerates through the lens over its last 4 frames
+        tl.to(sel, { scale: 1.6, duration: 4 / 60, ease: "power3.in" }, t + 0.5 - 4 / 60);
+      }
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

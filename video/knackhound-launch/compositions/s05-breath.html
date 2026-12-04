@@ -1,0 +1,78 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0d0c0a;
+      color: #f3eee4;
+      font-family: "Bricolage Grotesque", sans-serif;
+    }
+    #s5-cam { position: absolute; inset: 0; transform-origin: 960px 470px; }
+    #s5-iris {
+      position: absolute;
+      inset: 0;
+      background: #0d0c0a url("assets/img/s4-final.jpg") center / 1920px 1080px no-repeat;
+      clip-path: circle(1200px at 960px 470px);
+    }
+    #s5-ringwrap { position: absolute; left: 700px; top: 210px; width: 520px; height: 520px; transform-origin: 260px 260px; }
+    #s5-fill { position: absolute; left: 6px; top: 6px; width: 508px; height: 508px; border-radius: 50%; background: #df9034; opacity: 0; }
+    #s5-ring { position: absolute; inset: 0; width: 520px; height: 520px; overflow: visible; }
+    #s5-spin { transform-origin: 260px 260px; }
+    .s5-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-weight: 760;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    #s5-q { top: 434px; font-size: 68px; }
+    #s5-a { top: 800px; font-size: 104px; }
+    #s5-a span { color: #ff5b1f; }
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s5-cam">
+      <!-- a still of S4's last frame (rendered from this project), so the console itself collapses into the ring -->
+      <div id="s5-iris" data-layout-ignore></div>
+      <div id="s5-ringwrap">
+        <div id="s5-fill"></div>
+        <svg id="s5-ring" viewBox="0 0 520 520" fill="none" data-layout-ignore>
+          <defs>
+            <filter id="s5-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" /></filter>
+          </defs>
+          <circle cx="260" cy="260" r="254" stroke="#ff5b1f" stroke-opacity="0.55" stroke-width="10" filter="url(#s5-glow)" />
+          <circle cx="260" cy="260" r="254" stroke="#f3eee4" stroke-opacity="0.85" stroke-width="2.5" />
+          <g id="s5-spin">
+            <circle cx="260" cy="260" r="254" stroke="#ffc56b" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" />
+          </g>
+        </svg>
+      </div>
+      <div class="s5-line" id="s5-q">Nothing fits?</div>
+      <div class="s5-line" id="s5-a">It says <span>so.</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // iris: the console collapses into the ring
+      tl.fromTo("#s5-iris", { clipPath: "circle(1200px at 960px 470px)", opacity: 1 }, { clipPath: "circle(262px at 960px 470px)", duration: 0.25, ease: "power3.in" }, 0);
+      tl.to("#s5-iris", { opacity: 0, duration: 0.2, ease: "power2.out" }, 0.25);
+      tl.fromTo("#s5-ring", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 0.2);
+      tl.fromTo("#s5-spin", { rotation: 0 }, { rotation: 90, duration: 2.0, ease: "none" }, 0);
+      // camera: slow push, focus pull on 1.00
+      tl.fromTo("#s5-cam", { scale: 1.0 }, { scale: 1.04, duration: 1.8, ease: "power1.inOut" }, 0);
+      tl.fromTo("#s5-q", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, 0.25);
+      tl.to("#s5-q", { opacity: 0.55, filter: "blur(2.5px)", duration: 0.25, ease: "power2.out" }, 1.0);
+      tl.fromTo("#s5-a", { opacity: 0, filter: "blur(14px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, 1.0);
+      // zoom-through: the ring flies through the lens and its fill becomes the first flood
+      tl.to(["#s5-q", "#s5-a"], { opacity: 0, filter: "blur(10px)", duration: 0.12, ease: "power2.in" }, 1.74);
+      tl.to("#s5-fill", { opacity: 1, duration: 0.1, ease: "power2.in" }, 1.8);
+      tl.fromTo("#s5-ringwrap", { scale: 1 }, { scale: 6.5, duration: 0.2, ease: "power3.in", immediateRender: false }, 1.8);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

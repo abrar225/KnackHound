@@ -1,0 +1,118 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; }
+    @font-face { font-family: "Geist"; src: url("assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    @font-face { font-family: "Geist Mono"; src: url("assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: linear-gradient(180deg, #f4f4f4, #e6e6e6);
+      color: #14130f;
+      font-family: "Geist", sans-serif;
+    }
+    #s9-ground { position: absolute; inset: 0; background: linear-gradient(180deg, #f4f4f4, #e6e6e6); }
+    #s9-key { position: absolute; left: -300px; top: -400px; width: 1400px; height: 1100px; border-radius: 50%; background: radial-gradient(ellipse, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 65%); }
+    #s9-cam { position: absolute; inset: 0; transform-origin: 960px 540px; }
+    .s9-h {
+      position: absolute;
+      left: 120px;
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 760;
+      font-size: 132px;
+      letter-spacing: -0.045em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    #s9-h1 { top: 236px; }
+    #s9-h2 { top: 364px; }
+    #s9-h2 span { color: #c2410c; }
+    #s9-sub { position: absolute; left: 124px; top: 530px; font-size: 42px; font-weight: 500; letter-spacing: -0.01em; color: #5b564d; white-space: nowrap; }
+    .s9-pill {
+      position: absolute;
+      left: 120px;
+      height: 74px;
+      padding: 0 30px 0 22px;
+      border-radius: 37px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 34px;
+      font-weight: 600;
+      white-space: nowrap;
+      background: #ffffff;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.14), inset 0 0 0 1px rgba(20, 19, 15, 0.06);
+    }
+    .s9-pill i { width: 16px; height: 16px; border-radius: 50%; background: #ff5b1f; }
+    #s9-stage { position: absolute; inset: 0; perspective: 1800px; perspective-origin: 70% 50%; }
+    #s9-plane { position: absolute; left: 790px; top: 262px; width: 1028px; height: 704px; transform-style: preserve-3d; transform-origin: 50% 50%; }
+    .s9-card {
+      position: absolute;
+      width: 500px;
+      height: 338px;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18), inset 0 0 0 1px rgba(20, 19, 15, 0.06);
+    }
+    .s9-card video { position: absolute; left: 0; top: 0; width: 500px; height: 278px; object-fit: cover; }
+    .s9-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(20, 19, 15, 0.08); background: #faf8f3; }
+    .s9-bar b { font-size: 32px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+    .s9-bar span { font-family: "Geist Mono", monospace; font-size: 28px; color: #8c8577; white-space: nowrap; }
+    #s9-flash { position: absolute; inset: 0; background: #ffffff; }
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
+    <div id="s9-ground"></div>
+    <div id="s9-key"></div>
+    <div id="s9-cam">
+      <div class="s9-h" id="s9-h1">Motion</div>
+      <div class="s9-h" id="s9-h2">Playbook<span>.</span></div>
+      <div id="s9-sub">237 animations. Running live.</div>
+      <div class="s9-pill" id="s9-f1" style="top: 640px"><i></i>Parameter controls</div>
+      <div class="s9-pill" id="s9-f2" style="top: 736px"><i></i>Reusable agent prompts</div>
+      <div class="s9-pill" id="s9-f3" style="top: 832px"><i></i>Recorded source attribution</div>
+      <div id="s9-stage" data-layout-allow-overflow>
+        <div id="s9-plane">
+          <!-- recorded from the live Motion Playbook, 2026-12-04 (see docs/launch-video/playbook-attribution.md) -->
+          <div class="s9-card" id="s9-k0" style="left: 0; top: 0">
+            <video id="s9-v0" class="clip" src="assets/clips/dc-aurora.mp4" data-start="1" data-duration="3" data-track-index="1" muted playsinline></video>
+            <div class="s9-bar"><b>Aurora</b><span>DITHER · REACT</span></div>
+          </div>
+          <div class="s9-card" id="s9-k1" style="left: 528px; top: 0">
+            <video id="s9-v1" class="clip" src="assets/clips/dc-dither-globe.mp4" data-start="1.5" data-duration="2.5" data-track-index="2" muted playsinline></video>
+            <div class="s9-bar"><b>Dither globe</b><span>DITHER · REACT</span></div>
+          </div>
+          <div class="s9-card" id="s9-k2" style="left: 0; top: 366px">
+            <video id="s9-v2" class="clip" src="assets/clips/character-sphere.mp4" data-start="2" data-duration="2" data-track-index="3" muted playsinline></video>
+            <div class="s9-bar"><b>Character sphere</b><span>3D · CANVAS</span></div>
+          </div>
+          <div class="s9-card" id="s9-k3" style="left: 528px; top: 366px">
+            <video id="s9-v3" class="clip" src="assets/clips/kinetic-type.mp4" data-start="2.5" data-duration="1.5" data-track-index="4" muted playsinline></video>
+            <div class="s9-bar"><b>Kinetic type</b><span>TYPE · DOM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="s9-flash"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // flash-through-white: the S8 white-out clears onto daylight
+      tl.fromTo("#s9-flash", { opacity: 1 }, { opacity: 0, duration: 0.35, ease: "power2.out" }, 0);
+      tl.fromTo("#s9-cam", { scale: 1.0, rotation: 0 }, { scale: 1.06, rotation: 0.6, duration: 4.0, ease: "power1.inOut" }, 0);
+      tl.fromTo("#s9-plane", { rotationX: 8, rotationY: -10 }, { rotationX: 8, rotationY: -7, duration: 4.0, ease: "sine.inOut" }, 0);
+      tl.fromTo(["#s9-h1", "#s9-h2"], { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out", stagger: 0.08 }, 0.05);
+      tl.fromTo("#s9-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.35);
+      // the grid builds on a half-beat stagger, each card with its live clip
+      ["#s9-k0", "#s9-k1", "#s9-k2", "#s9-k3"].forEach((k, i) => {
+        tl.set(k, { autoAlpha: 0 }, 0);
+        tl.fromTo(k, { autoAlpha: 0, y: 60, scale: 0.92 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out", immediateRender: false }, 1 + i * 0.5);
+      });
+      ["#s9-f1", "#s9-f2", "#s9-f3"].forEach((p, i) => {
+        tl.fromTo(p, { opacity: 0, scale: 0.6, x: -20 }, { opacity: 1, scale: 1, x: 0, duration: 0.4, ease: "back.out(1.6)" }, 3 + i * 0.25);
+      });
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>
