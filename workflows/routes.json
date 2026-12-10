@@ -175,7 +175,7 @@
           "resources": [
             "packetlark"
           ],
-          "outcome": "Use the project's contract, integration, and migration checks. For an authorized staging HTTP check, use hosted PacketLark when its MCP tools are available.",
+          "outcome": "Use the project's contract, integration, and migration checks. For an authorized HTTP check or a Postman collection, run PacketLark from a checkout with its local MCP command, or use its hosted tools when they are connected.",
           "check": "Exercise success, rejected input, and compatibility cases relevant to the change.",
           "effect": "read-only"
         }
