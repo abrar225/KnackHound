@@ -1,6 +1,6 @@
 # Plan: bring the MetalForge free animations into the Motion Playbook
 
-Status: draft for approval. No implementation has started. Blocked at Gate 2 (rights) as of 2026-12-11.
+Status: draft for approval. No implementation has started. As of 2026-12-11 Gate 1 is measured (372 items) and Gate 2 rests on an unwritten owner statement. Gate 3 decisions are open.
 Source: https://metalforge.xyz/?category=free (the request says 371 free animations).
 
 ## 0. What is verified and what is not
@@ -26,12 +26,12 @@ Nothing below may be treated as settled until Gates 1 and 2 pass.
 
 Only the public pages were read (home, `/effects`, `/terms`, `/pricing`, `/privacy`, `robots.txt`, `sitemap.xml`). No effect code was downloaded, copied or stored in the repository.
 
-**Inventory (Gate 1): not confirmed.**
+**Inventory (Gate 1): measured, and it differs from the request.**
 
-- The number 371 appears nowhere on the pages read.
-- The sitemap lists 381 URLs: 4 are site pages (`/`, `/effects`, `/privacy`, `/terms`), leaving 377 effect pages across all tiers. That is not 371, and the sitemap does not mark which are free.
-- The home page's first render shows 139 distinct links, 61 badged "Free". The `?category=free` filter is applied in the browser, so the complete free list was not captured.
-- The product is described as "Shaders for SwiftUI, React Native & Web" with three platform tabs. Many items are SwiftUI or React Native shaders, which cannot run in a web-only Playbook. The share that is web-runnable is unknown.
+- Loading `?category=free` in a browser and scrolling to the end shows **372 tiles, all distinct**, not 371. The unfiltered home page shows 235 tiles, 127 of them free, so the free category is a different, larger list. The 372 are committed as `docs/plans/metalforge-free-listing-2026-12-11.json` (tile metadata only: title, link, family; no effect code, prompts or media). Either one item was added after the 371 count was taken, or one tile is not an animation. Reconcile before building.
+- The sitemap lists 381 URLs (4 are site pages), so it does not match the tile count and cannot serve as the denominator.
+- The 372 fall into 65 families. Five families hold most of them: `pixel` 108, `effect` 66, `style` 38, `loaders` 37, `interactions` 25. About three quarters of the list are small variants of a few designs (for example LED-matrix loader patterns and "thinking orb" styles). One parametric entry with presets may serve them better than 372 separate entries. That is a Gate 3 decision.
+- The product is described as "Shaders for SwiftUI, React Native & Web" with three platform tabs, and item pages render in the browser. Platform support per item has NOT been read yet. Items that exist only for SwiftUI or React Native cannot run in a web-only Playbook. Reading it needs one browser load per item (372 loads) and is a separate step that needs approval.
 
 **Rights (Gate 2): the published terms forbid this.** The Terms of Use (marked "Draft", last updated 2026-11-19) say the shader templates remain MetalForge's property, and grant a licence to ship generated code inside the user's own applications. They then say the user may not:
 
@@ -40,6 +40,8 @@ Only the public pages were read (home, `/effects`, `/terms`, `/pricing`, `/priva
 - "re-host, scrape, or rebrand the MetalForge site itself without permission".
 
 `robots.txt` allows crawling outside `/api` and account pages, but the Terms still prohibit bulk export. The site credits a named author on its home page.
+
+**Owner statement.** In this session the repository owner stated that they are an owner or co-owner of MetalForge. That statement is recorded here as made. It was not independently verified, and it does not yet name a person, date or scope. The site credits a different named author, so before any code is copied the statement should be turned into a short written permission that covers publication in this public repository, and it should be added to `THIRD_PARTY_NOTICES.md`.
 
 **Consequence.** Mirroring effects into this public MIT repository, which is Path A, needs written permission from MetalForge's owner that covers publishing in an open-source repository. The permission statement must name who granted it, the date and the scope. Until it is recorded, no effect code, prompt or listing data is copied, and no bulk enumeration is run. Path B needs separate care, because the Terms also forbid bulk export of the listing.
 
