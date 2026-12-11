@@ -1,6 +1,6 @@
 # Plan: bring the MetalForge free animations into the Motion Playbook
 
-Status: draft for approval. No implementation has started.
+Status: draft for approval. No implementation has started. Blocked at Gate 2 (rights) as of 2026-12-11.
 Source: https://metalforge.xyz/?category=free (the request says 371 free animations).
 
 ## 0. What is verified and what is not
@@ -21,6 +21,27 @@ NOT verified, because metalforge.xyz could not be reached from this session (the
 - How many of the 371 duplicate something already in the 237.
 
 Nothing below may be treated as settled until Gates 1 and 2 pass.
+
+## 0a. Gate results from reading the public pages (2026-12-11)
+
+Only the public pages were read (home, `/effects`, `/terms`, `/pricing`, `/privacy`, `robots.txt`, `sitemap.xml`). No effect code was downloaded, copied or stored in the repository.
+
+**Inventory (Gate 1): not confirmed.**
+
+- The number 371 appears nowhere on the pages read.
+- The sitemap lists 381 URLs: 4 are site pages (`/`, `/effects`, `/privacy`, `/terms`), leaving 377 effect pages across all tiers. That is not 371, and the sitemap does not mark which are free.
+- The home page's first render shows 139 distinct links, 61 badged "Free". The `?category=free` filter is applied in the browser, so the complete free list was not captured.
+- The product is described as "Shaders for SwiftUI, React Native & Web" with three platform tabs. Many items are SwiftUI or React Native shaders, which cannot run in a web-only Playbook. The share that is web-runnable is unknown.
+
+**Rights (Gate 2): the published terms forbid this.** The Terms of Use (marked "Draft", last updated 2026-11-19) say the shader templates remain MetalForge's property, and grant a licence to ship generated code inside the user's own applications. They then say the user may not:
+
+- "publish, post, share, or open-source the generated shader source code, or otherwise make it available to anyone outside your own project", including "a public or open-source repository ... or a shader or asset library";
+- "scrape or bulk-export MetalForge's effects";
+- "re-host, scrape, or rebrand the MetalForge site itself without permission".
+
+`robots.txt` allows crawling outside `/api` and account pages, but the Terms still prohibit bulk export. The site credits a named author on its home page.
+
+**Consequence.** Mirroring effects into this public MIT repository, which is Path A, needs written permission from MetalForge's owner that covers publishing in an open-source repository. The permission statement must name who granted it, the date and the scope. Until it is recorded, no effect code, prompt or listing data is copied, and no bulk enumeration is run. Path B needs separate care, because the Terms also forbid bulk export of the listing.
 
 ## 1. Gates that come before any code
 
