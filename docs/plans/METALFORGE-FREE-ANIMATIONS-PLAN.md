@@ -57,6 +57,13 @@ So up to 354 of 372 can become web entries, and 18 need a decision (17 native-on
 
 **Consequence.** Mirroring effects into this public MIT repository, which is Path A, needs written permission from MetalForge's owner that covers publishing in an open-source repository. The permission statement must name who granted it, the date and the scope. Until it is recorded, no effect code, prompt or listing data is copied, and no bulk enumeration is run. Path B needs separate care, because the Terms also forbid bulk export of the listing.
 
+## 0b. Decisions recorded (2026-12-11)
+
+- Granularity: parametric entries with presets, grouped by design family. All 372 items stay tracked one by one in the coverage ledger.
+- Non-web items (17 native-only, 1 image-output): documented as blockers in the ledger with a reason. They get no Playbook entry. The 3 unverified full-page sites are decided once their source is read.
+- Code source: the MetalForge source repository, once the owner names it and grants access. It was not found among the repositories this account can reach. Until then no effect code is written or copied.
+- Still open: written permission naming the grantor, date and scope; placement of each family in the existing nine groups (proposed in the Phase 1 ledger for review).
+
 ## 1. Gates that come before any code
 
 ### Gate 1: inventory access
