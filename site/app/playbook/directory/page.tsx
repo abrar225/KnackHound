@@ -23,7 +23,7 @@ function ItemLink({ item }: { item: Item }) {
 
 export default function MotionDirectoryPage() {
   return (
-    <article className="page-wrap catalog-directory motion-example">
+    <article className="page-wrap catalog-directory motion-directory">
       <nav aria-label="Breadcrumb"><a href="/playbook#directory">Motion Playbook</a></nav>
       <header>
         <h1>Animations from other creators</h1>
@@ -37,7 +37,7 @@ export default function MotionDirectoryPage() {
         <p>
           Their <a href={source.termsUrl} rel="noopener">terms of use</a> apply to anything you take from them.
           The list was read from <a href={source.listingUrl} rel="noopener">their free category</a> on {source.capturedOn}
-          and may differ from what the site shows today. These entries are not Motion Playbook demos and have no
+          {" "}and may differ from what the site shows today. These entries are not Motion Playbook demos and have no
           KnackHound prompt.
         </p>
       </section>
