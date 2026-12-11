@@ -1,6 +1,6 @@
 # Plan: bring the MetalForge free animations into the Motion Playbook
 
-Status: draft for approval. No implementation has started. As of 2026-12-11 Gate 1 is measured (372 items, platform status read for all), granularity is decided (parametric entries with presets), and Gate 2 rests on an unwritten owner statement. Source access and the 18 non-web items are open.
+Status: draft for approval. No implementation has started. 2026-12-11: the requester clarified that KnackHound would list MetalForge's work as a third party, with credit and links, and does not own or co-own it. That removes the owner-permission basis. Copying code is not permitted by MetalForge's published terms. A link-only listing (Path D) is the proposed route, subject to MetalForge's written agreement.
 Source: https://metalforge.xyz/?category=free (the request says 371 free animations).
 
 ## 0. What is verified and what is not
@@ -53,7 +53,7 @@ So up to 354 of 372 can become web entries, and 18 need a decision (17 native-on
 
 `robots.txt` allows crawling outside `/api` and account pages, but the Terms still prohibit bulk export. The site credits a named author on its home page.
 
-**Owner statement.** In this session the repository owner stated that they are an owner or co-owner of MetalForge. That statement is recorded here as made. It was not independently verified, and it does not yet name a person, date or scope. The site credits a different named author, so before any code is copied the statement should be turned into a short written permission that covers publication in this public repository, and it should be added to `THIRD_PARTY_NOTICES.md`.
+**Owner statement (superseded).** Earlier in the session the requester selected "owner or co-owner". They then described the intent as attaching MetalForge "as a third party" with credit and a link back, which is a different position. The later description is treated as accurate. KnackHound is not the rights holder, so no owner permission exists. Credit and a link back are courtesy. The Terms do not treat attribution as permission to publish the code.
 
 **Consequence.** Mirroring effects into this public MIT repository, which is Path A, needs written permission from MetalForge's owner that covers publishing in an open-source repository. The permission statement must name who granted it, the date and the scope. Until it is recorded, no effect code, prompt or listing data is copied, and no bulk enumeration is run. Path B needs separate care, because the Terms also forbid bulk export of the listing.
 
@@ -61,8 +61,8 @@ So up to 354 of 372 can become web entries, and 18 need a decision (17 native-on
 
 - Granularity: parametric entries with presets, grouped by design family. All 372 items stay tracked one by one in the coverage ledger.
 - Non-web items (17 native-only, 1 image-output): documented as blockers in the ledger with a reason. They get no Playbook entry. The 3 unverified full-page sites are decided once their source is read.
-- Code source: the MetalForge source repository, once the owner names it and grants access. It was not found among the repositories this account can reach. Until then no effect code is written or copied.
-- Still open: written permission naming the grantor, date and scope; placement of each family in the existing nine groups (proposed in the Phase 1 ledger for review).
+- Code source: none. KnackHound does not hold the rights to copy MetalForge's code (see section 0a). Path D lists items and links out instead.
+- Still open: MetalForge's written agreement to the listing (recommended even for a link-only directory, since the Terms bar bulk export of their effects); placement of each family in the existing nine groups (proposed in the Phase 1 ledger for review).
 
 ## 1. Gates that come before any code
 
@@ -79,6 +79,7 @@ Allow metalforge.xyz in the environment's network settings, or supply an export 
 | A. Vendor with attribution | Terms (or written permission from the owner) allow redistribution of code and prompts | The effect source, MetalForge credit, link, licence text, `origin: "metalforge"` |
 | B. Clean-room recreation | No usable licence, but the visual behaviour can be described | Original implementations in the existing style of `src/effects/video`. Attribution states the reference code and assets were not inspected. Whoever writes an effect works from the title, category and a recorded behaviour note, never from the site's code |
 | C. Link only | Terms forbid both | A resource entry pointing to MetalForge. No Playbook entries |
+| D. Attributed directory listing | A third party that is not the rights holder, with MetalForge's written agreement ideally | One Playbook entry per item or family with the title, family, platform status, credit to MetalForge and a link to the item's page. No code, prompts, previews or media are hosted by KnackHound. Users go to MetalForge to get the effect. MetalForge's own MCP is listed as a resource |
 
 If the user owns MetalForge, or holds written permission, record that in the repo (a dated statement in `THIRD_PARTY_NOTICES.md`) and use path A. Without that, path B is the repository's own precedent, but it is a large engineering effort (see section 6), and "integrate all 371" then means 371 recreations, not 371 imports.
 
