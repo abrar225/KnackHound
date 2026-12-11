@@ -28,6 +28,10 @@ Read a skill's `SOURCE.json` and notices before reusing it. Unresolved licenses 
 - Host features such as Antigravity `/boost` are linked to official documentation unless an actual reusable skill and suitable source terms are verified.
 - Do not infer a skill's license from this repository's top-level license or from an unrelated directory.
 
+## Link-only listings
+
+The Motion Playbook directory (`docs/MOTION-DIRECTORY.md`) lists other creators' animations by name with a link to their page. It copies no code, prompts, previews or images. A listing credits the creator and links to their terms on every response. It does not grant any right to the linked work, and it is not a statement that the creator has agreed to the listing. Where a creator's terms bar bulk export of their catalog, ask them before listing it, and remove a source on request.
+
 ## Resources
 
 Resources are links and original catalog descriptions, not copies of the linked product or article. Their license and pricing fields describe the destination and may need periodic rechecking. A successful HTTP request establishes reachability, not the correctness of every product claim.

@@ -188,6 +188,17 @@ noticeLines.push(
   '- Shipped in `models/potion-base-8M/` as int8-quantized rows derived by `scripts/build-embedding-model.py`. The license text is in `models/potion-base-8M/LICENSE`.',
   ''
 );
+const motionDirectory = JSON.parse(fs.readFileSync(path.join(repoRoot, 'catalog', 'motion-directory.json'), 'utf8'));
+noticeLines.push('## Link-only listings', '');
+noticeLines.push(
+  'The Motion Playbook directory lists work by other creators by name, with a link to the creator\'s own page. Nothing is copied from them: no code, prompts, previews or images. The effects, names and assets belong to their creators, and each creator\'s terms apply to anything taken from their site. See `docs/MOTION-DIRECTORY.md`.',
+  ''
+);
+for (const listed of motionDirectory.sources) {
+  const count = motionDirectory.items.length;
+  noticeLines.push(`- [${listed.name}](${listed.url}): ${count} effects, read from [its free category](${listed.listingUrl}) on ${listed.capturedOn}. [Terms of use](${listed.termsUrl}).`);
+}
+noticeLines.push('');
 noticeLines.push('## Not vendored', '');
 noticeLines.push(
   'Paid products, unlicensed repositories, and system-prompt collections with unclear terms are linked from `registry/resources.json` rather than copied. See `docs/LICENSING.md` for the inclusion rules.'

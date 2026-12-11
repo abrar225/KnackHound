@@ -13,6 +13,7 @@
     "workflows/",
     "catalog/local-assets.json",
     "catalog/motion-playbook.json",
+    "catalog/motion-directory.json",
     "catalog/federated/snapshot.json",
     "catalog/federated/sources.json",
     "catalog/search-index/",

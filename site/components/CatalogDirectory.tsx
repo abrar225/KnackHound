@@ -10,7 +10,7 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 type DirectoryEntry = { id: string; title: string; href: string; description?: string };
 type DirectoryGroup = { id: string; name: string; entries: DirectoryEntry[] };
 
-export function CatalogDirectory({ title, description, path, groups }: {
+export function CatalogDirectory({ title, description, path, groups, children }: {
   title: string;
   description: string;
   path: string;
@@ -21,6 +21,7 @@ export function CatalogDirectory({ title, description, path, groups }: {
   const all = groups.flatMap((group) => group.entries);
   return (
     <>
+      {children ? <aside className="page-wrap catalog-directory">{children}</aside> : null}
       <section id="directory" hidden aria-hidden="true">
         {groups.map((group) => (
           <ul key={group.id} id={group.id}>

@@ -1,0 +1,3689 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "metalforge",
+      "name": "MetalForge",
+      "url": "https://metalforge.xyz/",
+      "termsUrl": "https://metalforge.xyz/terms",
+      "listingUrl": "https://metalforge.xyz/?category=free",
+      "capturedOn": "2026-12-11",
+      "credit": "Effects, names and assets belong to MetalForge. KnackHound lists them for discovery only and hosts none of their code, prompts, previews or images. Open the effect on MetalForge to preview it and get it under MetalForge's terms."
+    }
+  ],
+  "families": [
+    {
+      "id": "metalforge-pixel",
+      "source": "metalforge",
+      "title": "Pixel-grid loading animations",
+      "itemCount": 108
+    },
+    {
+      "id": "metalforge-effect",
+      "source": "metalforge",
+      "title": "Shader effects, glass and orb backgrounds",
+      "itemCount": 66
+    },
+    {
+      "id": "metalforge-style",
+      "source": "metalforge",
+      "title": "Thinking-orb styles",
+      "itemCount": 38
+    },
+    {
+      "id": "metalforge-loaders",
+      "source": "metalforge",
+      "title": "Loading animations",
+      "itemCount": 37
+    },
+    {
+      "id": "metalforge-interactions",
+      "source": "metalforge",
+      "title": "Interactive UI components",
+      "itemCount": 25
+    },
+    {
+      "id": "metalforge-hearts",
+      "source": "metalforge",
+      "title": "Animated hearts",
+      "itemCount": 13
+    },
+    {
+      "id": "metalforge-characters",
+      "source": "metalforge",
+      "title": "Animated characters",
+      "itemCount": 8
+    },
+    {
+      "id": "metalforge-buttons",
+      "source": "metalforge",
+      "title": "Animated buttons",
+      "itemCount": 5
+    },
+    {
+      "id": "metalforge-worlds",
+      "source": "metalforge",
+      "title": "Little Worlds scenes",
+      "itemCount": 5
+    },
+    {
+      "id": "metalforge-bloom",
+      "source": "metalforge",
+      "title": "Bloom Text effects",
+      "itemCount": 3
+    },
+    {
+      "id": "metalforge-crystal",
+      "source": "metalforge",
+      "title": "Crystal Glass shapes",
+      "itemCount": 3
+    },
+    {
+      "id": "metalforge-fluffy",
+      "source": "metalforge",
+      "title": "Fluffy Friends characters",
+      "itemCount": 3
+    },
+    {
+      "id": "metalforge-hand",
+      "source": "metalforge",
+      "title": "X-Ray Hand scenes",
+      "itemCount": 2
+    },
+    {
+      "id": "metalforge-hovercard",
+      "source": "metalforge",
+      "title": "Hover cards",
+      "itemCount": 2
+    },
+    {
+      "id": "metalforge-jelly",
+      "source": "metalforge",
+      "title": "Jelly effects",
+      "itemCount": 2
+    },
+    {
+      "id": "metalforge-retrotv",
+      "source": "metalforge",
+      "title": "Retro screens",
+      "itemCount": 2
+    },
+    {
+      "id": "metalforge-sticker",
+      "source": "metalforge",
+      "title": "Peel stickers",
+      "itemCount": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "metalforge-photodrift",
+      "title": "Photo Drift",
+      "url": "https://metalforge.xyz/photodrift",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-sprout",
+      "title": "Sprout",
+      "url": "https://metalforge.xyz/sprout",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-velde",
+      "title": "Velde · a cinematographer's portfolio",
+      "url": "https://metalforge.xyz/velde",
+      "web": "website-unverified"
+    },
+    {
+      "id": "metalforge-folders",
+      "title": "Glass Folders",
+      "url": "https://metalforge.xyz/folders",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-gustwise",
+      "title": "Gustwise",
+      "url": "https://metalforge.xyz/gustwise",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-spooky",
+      "title": "Spooky Loaders",
+      "url": "https://metalforge.xyz/spooky",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-auroraborder",
+      "title": "Aurora Border",
+      "url": "https://metalforge.xyz/auroraborder",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-depth",
+      "title": "Depth Field",
+      "url": "https://metalforge.xyz/depth",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-f35-start-7",
+      "title": "F-35B · Hover",
+      "url": "https://metalforge.xyz/f35#start=7",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-meadow",
+      "title": "afield · meadow website",
+      "url": "https://metalforge.xyz/meadow",
+      "web": "website-unverified"
+    },
+    {
+      "id": "metalforge-crystal-shape-ball",
+      "title": "Crystal Glass · Ball",
+      "url": "https://metalforge.xyz/crystal#shape=ball",
+      "web": "web",
+      "family": "metalforge-crystal"
+    },
+    {
+      "id": "metalforge-paperplane",
+      "title": "Paper Plane",
+      "url": "https://metalforge.xyz/paperplane",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hovercard",
+      "title": "Hover Card",
+      "url": "https://metalforge.xyz/hovercard",
+      "web": "web",
+      "family": "metalforge-hovercard",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-liquid",
+      "title": "Liquid heart",
+      "url": "https://metalforge.xyz/hearts/liquid",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-character-c-umbra-mood-curious",
+      "title": "Umbra",
+      "url": "https://metalforge.xyz/character?c=umbra&mood=curious",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-prism",
+      "title": "Prism",
+      "url": "https://metalforge.xyz/editor#effect=prism",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-pay",
+      "title": "Checkout",
+      "url": "https://metalforge.xyz/interactions#component=pay",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-bloom-effect-leaves",
+      "title": "Bloom Text · Leaves",
+      "url": "https://metalforge.xyz/bloom#effect=leaves",
+      "web": "web",
+      "family": "metalforge-bloom",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-flip",
+      "title": "Flip heart",
+      "url": "https://metalforge.xyz/hearts/flip",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-character-c-klee-mood-bounce",
+      "title": "Klee",
+      "url": "https://metalforge.xyz/character?c=klee&mood=bounce",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-dust",
+      "title": "Dust",
+      "url": "https://metalforge.xyz/editor#effect=dust",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-fluffy-character-shikaku",
+      "title": "Fluffy Friends · Shikaku",
+      "url": "https://metalforge.xyz/fluffy#character=shikaku",
+      "web": "web",
+      "family": "metalforge-fluffy"
+    },
+    {
+      "id": "metalforge-editor-effect-glass-star",
+      "title": "Glass Star",
+      "url": "https://metalforge.xyz/editor#effect=glass-star",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-ridge-graphite",
+      "title": "Ridge Graphite",
+      "url": "https://metalforge.xyz/editor#effect=ridge-graphite",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-ember",
+      "title": "Ember heart",
+      "url": "https://metalforge.xyz/hearts/ember",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-solar-flare",
+      "title": "Solar Flare",
+      "url": "https://metalforge.xyz/editor#effect=orb-solar-flare",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-worlds-scene-drawbridge",
+      "title": "Little Worlds · Drawbridge",
+      "url": "https://metalforge.xyz/worlds#scene=drawbridge",
+      "web": "web",
+      "family": "metalforge-worlds"
+    },
+    {
+      "id": "metalforge-character-c-tri-mood-alert",
+      "title": "Tri",
+      "url": "https://metalforge.xyz/character?c=tri&mood=alert",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-poll",
+      "title": "Poll",
+      "url": "https://metalforge.xyz/interactions#component=poll",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-spike-lime",
+      "title": "Spike Lime",
+      "url": "https://metalforge.xyz/editor#effect=spike-lime",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-converge",
+      "title": "Converge",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=converge",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-ember",
+      "title": "Ember",
+      "url": "https://metalforge.xyz/editor#effect=ember",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-nest",
+      "title": "Nest",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=nest",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-glass-liquid",
+      "title": "Glass Liquid",
+      "url": "https://metalforge.xyz/editor#effect=orb-glass-liquid",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-bubble",
+      "title": "Bubble heart",
+      "url": "https://metalforge.xyz/hearts/bubble",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-accordion",
+      "title": "Accordion",
+      "url": "https://metalforge.xyz/interactions#component=accordion",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-chrome",
+      "title": "Chrome",
+      "url": "https://metalforge.xyz/editor#effect=chrome",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-stripes",
+      "title": "Stripes",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=stripes",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-glow",
+      "title": "Glow",
+      "url": "https://metalforge.xyz/editor#effect=glow",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-pinch",
+      "title": "Pinch",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=pinch",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-fluid",
+      "title": "Fluid",
+      "url": "https://metalforge.xyz/editor#effect=fluid",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-editor-effect-orb-abalone",
+      "title": "Abalone",
+      "url": "https://metalforge.xyz/editor#effect=orb-abalone",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-spinup",
+      "title": "Spinup",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=spinup",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-concentric-rings",
+      "title": "Ripple",
+      "url": "https://metalforge.xyz/editor#effect=concentric-rings",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-nova",
+      "title": "Nova",
+      "url": "https://metalforge.xyz/editor#effect=nova",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-nested",
+      "title": "Nested",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=nested",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-ink-bloom",
+      "title": "Ink Bloom",
+      "url": "https://metalforge.xyz/editor#effect=orb-ink-bloom",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-caustics",
+      "title": "Caustics",
+      "url": "https://metalforge.xyz/editor#effect=orb-caustics",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-plasma",
+      "title": "Plasma",
+      "url": "https://metalforge.xyz/editor#effect=plasma",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-action",
+      "title": "Action Button",
+      "url": "https://metalforge.xyz/interactions#component=action",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-segmented",
+      "title": "Segmented Control",
+      "url": "https://metalforge.xyz/interactions#component=segmented",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-drain",
+      "title": "Drain",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=drain",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-search",
+      "title": "Expanding Search",
+      "url": "https://metalforge.xyz/interactions#component=search",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-layers",
+      "title": "Layers",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=layers",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-arms",
+      "title": "Arms",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=arms",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-gimbal",
+      "title": "Gimbal",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=gimbal",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-prism",
+      "title": "prism",
+      "url": "https://metalforge.xyz/pixel/prism",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-ember",
+      "title": "ember",
+      "url": "https://metalforge.xyz/pixel/ember",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-hammer",
+      "title": "Hammer loader",
+      "url": "https://metalforge.xyz/loaders/hammer",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-confetti",
+      "title": "confetti",
+      "url": "https://metalforge.xyz/pixel/confetti",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-compass",
+      "title": "Compass loader",
+      "url": "https://metalforge.xyz/loaders/compass",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-oilslick",
+      "title": "oilslick",
+      "url": "https://metalforge.xyz/pixel/oilslick",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-crosstalk",
+      "title": "Crosstalk loader",
+      "url": "https://metalforge.xyz/loaders/crosstalk",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-spectrum",
+      "title": "spectrum",
+      "url": "https://metalforge.xyz/pixel/wide-spectrum",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-swell",
+      "title": "Swell loader",
+      "url": "https://metalforge.xyz/loaders/swell",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-dial",
+      "title": "Dial loader",
+      "url": "https://metalforge.xyz/loaders/dial",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-vitals",
+      "title": "Vitals loader",
+      "url": "https://metalforge.xyz/loaders/vitals",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-thermal",
+      "title": "thermal",
+      "url": "https://metalforge.xyz/pixel/wide-thermal",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-rainfall",
+      "title": "Rainfall loader",
+      "url": "https://metalforge.xyz/loaders/rainfall",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-comet",
+      "title": "comet",
+      "url": "https://metalforge.xyz/pixel/comet",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-diag-loop",
+      "title": "diag-loop",
+      "url": "https://metalforge.xyz/pixel/diag-loop",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-infinity",
+      "title": "Infinity loader",
+      "url": "https://metalforge.xyz/loaders/infinity",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-typewriter",
+      "title": "typewriter",
+      "url": "https://metalforge.xyz/pixel/typewriter",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-elevator",
+      "title": "Elevator loader",
+      "url": "https://metalforge.xyz/loaders/elevator",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-scan-rl",
+      "title": "scan-rl",
+      "url": "https://metalforge.xyz/pixel/scan-rl",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-iris-out",
+      "title": "iris-out",
+      "url": "https://metalforge.xyz/pixel/iris-out",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-checker",
+      "title": "checker",
+      "url": "https://metalforge.xyz/pixel/checker",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-hourglass",
+      "title": "hourglass",
+      "url": "https://metalforge.xyz/pixel/hourglass",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-quad-spin",
+      "title": "quad-spin",
+      "url": "https://metalforge.xyz/pixel/quad-spin",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-row-shift",
+      "title": "Row shift",
+      "url": "https://metalforge.xyz/pixel/row-shift",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-row-flip",
+      "title": "Row flip",
+      "url": "https://metalforge.xyz/pixel/row-flip",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-l-tl",
+      "title": "l-tl",
+      "url": "https://metalforge.xyz/pixel/l-tl",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-tl-br",
+      "title": "tl-br",
+      "url": "https://metalforge.xyz/pixel/tl-br",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-plus",
+      "title": "plus",
+      "url": "https://metalforge.xyz/pixel/plus",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-ripple",
+      "title": "ripple",
+      "url": "https://metalforge.xyz/pixel/wide-ripple",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-twinkle",
+      "title": "twinkle",
+      "url": "https://metalforge.xyz/pixel/wide-twinkle",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-type",
+      "title": "type",
+      "url": "https://metalforge.xyz/pixel/wide-type",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-snake",
+      "title": "snake",
+      "url": "https://metalforge.xyz/pixel/wide-snake",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-train",
+      "title": "train",
+      "url": "https://metalforge.xyz/pixel/wide-train",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-checkers",
+      "title": "checkers",
+      "url": "https://metalforge.xyz/pixel/wide-checkers",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-barberpole",
+      "title": "barberpole",
+      "url": "https://metalforge.xyz/pixel/wide-barberpole",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-zipper",
+      "title": "zipper",
+      "url": "https://metalforge.xyz/pixel/wide-zipper",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-liftoff",
+      "title": "Liftoff · a rocket launch in pixels",
+      "url": "https://metalforge.xyz/liftoff",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-fogglass",
+      "title": "Fogged Glass",
+      "url": "https://metalforge.xyz/fogglass",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-keycaps",
+      "title": "Keycaps",
+      "url": "https://metalforge.xyz/keycaps",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-glassforms",
+      "title": "Glass Forms",
+      "url": "https://metalforge.xyz/glassforms",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-keepwell",
+      "title": "Keepwell",
+      "url": "https://metalforge.xyz/keepwell",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-bats",
+      "title": "Bats",
+      "url": "https://metalforge.xyz/bats",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-salamander",
+      "title": "Salamander",
+      "url": "https://metalforge.xyz/salamander",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-tree",
+      "title": "Garden Tree",
+      "url": "https://metalforge.xyz/tree",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-envelope",
+      "title": "Envelope",
+      "url": "https://metalforge.xyz/envelope",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-hand-pose-pencil",
+      "title": "X-Ray Hand · Pencil trick",
+      "url": "https://metalforge.xyz/hand#pose=pencil",
+      "web": "web",
+      "family": "metalforge-hand"
+    },
+    {
+      "id": "metalforge-fluffy-character-mikan",
+      "title": "Fluffy Friends · Mikan",
+      "url": "https://metalforge.xyz/fluffy#character=mikan",
+      "web": "web",
+      "family": "metalforge-fluffy"
+    },
+    {
+      "id": "metalforge-fruit-variety-watermelon",
+      "title": "Fruit Jelly · Watermelon",
+      "url": "https://metalforge.xyz/fruit#variety=watermelon",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-carousel-effect-thanos",
+      "title": "Carousel · Thanos",
+      "url": "https://metalforge.xyz/carousel#effect=thanos",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-balls-scene-school",
+      "title": "Blue School",
+      "url": "https://metalforge.xyz/balls#scene=school",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-buttons-fireworks",
+      "title": "Fireworks button",
+      "url": "https://metalforge.xyz/buttons/fireworks",
+      "web": "web",
+      "family": "metalforge-buttons",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-jelly",
+      "title": "Jelly",
+      "url": "https://metalforge.xyz/jelly",
+      "web": "web",
+      "family": "metalforge-jelly",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-wallpaper",
+      "title": "Wallpaper",
+      "url": "https://metalforge.xyz/editor#effect=wallpaper",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hand-pose-toss",
+      "title": "X-Ray Hand · Tossing a cube",
+      "url": "https://metalforge.xyz/hand#pose=toss",
+      "web": "web",
+      "family": "metalforge-hand"
+    },
+    {
+      "id": "metalforge-fluffy-character-maru",
+      "title": "Fluffy Friends · Maru",
+      "url": "https://metalforge.xyz/fluffy#character=maru",
+      "web": "web",
+      "family": "metalforge-fluffy"
+    },
+    {
+      "id": "metalforge-buttons-shatter",
+      "title": "Shatter button",
+      "url": "https://metalforge.xyz/buttons/shatter",
+      "web": "web",
+      "family": "metalforge-buttons",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-jelly-shape-cube-flavor-raspberry",
+      "title": "Jelly cube",
+      "url": "https://metalforge.xyz/jelly#shape=cube&flavor=raspberry",
+      "web": "web",
+      "family": "metalforge-jelly",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-abyss",
+      "title": "Abyss",
+      "url": "https://metalforge.xyz/editor#effect=abyss",
+      "web": "native-only",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-crystal-shape-heart",
+      "title": "Crystal Glass · Heart",
+      "url": "https://metalforge.xyz/crystal#shape=heart",
+      "web": "web",
+      "family": "metalforge-crystal"
+    },
+    {
+      "id": "metalforge-hearts-jelly",
+      "title": "Jelly heart",
+      "url": "https://metalforge.xyz/hearts/jelly",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-mesh",
+      "title": "Mesh",
+      "url": "https://metalforge.xyz/editor#effect=mesh",
+      "web": "native-only",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-share",
+      "title": "Share & Invite",
+      "url": "https://metalforge.xyz/interactions#component=share",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-vortex",
+      "title": "Vortex",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=vortex",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-spike-purple",
+      "title": "Spike Purple",
+      "url": "https://metalforge.xyz/editor#effect=spike-purple",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-glitch",
+      "title": "Glitch heart",
+      "url": "https://metalforge.xyz/hearts/glitch",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-lava-lamp",
+      "title": "Lava Lamp",
+      "url": "https://metalforge.xyz/editor#effect=orb-lava-lamp",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-raindrop",
+      "title": "Raindrop heart",
+      "url": "https://metalforge.xyz/hearts/raindrop",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-aurora",
+      "title": "Aurora",
+      "url": "https://metalforge.xyz/editor#effect=aurora",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-character-c-glob-mood-dance",
+      "title": "Glob",
+      "url": "https://metalforge.xyz/character?c=glob&mood=dance",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-select",
+      "title": "Select",
+      "url": "https://metalforge.xyz/interactions#component=select",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-sweep",
+      "title": "Sweep",
+      "url": "https://metalforge.xyz/editor#effect=sweep",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-sag",
+      "title": "Sag",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=sag",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-cyclone",
+      "title": "Cyclone",
+      "url": "https://metalforge.xyz/editor#effect=orb-cyclone",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-spiral",
+      "title": "Spiral heart",
+      "url": "https://metalforge.xyz/hearts/spiral",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-popover",
+      "title": "Popover Menu",
+      "url": "https://metalforge.xyz/interactions#component=popover",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-shape",
+      "title": "Shape",
+      "url": "https://metalforge.xyz/editor#effect=shape",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-editor-effect-orb-ferrofluid",
+      "title": "Ferrofluid",
+      "url": "https://metalforge.xyz/editor#effect=orb-ferrofluid",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-kaleidoscope",
+      "title": "Kaleidoscope heart",
+      "url": "https://metalforge.xyz/hearts/kaleidoscope",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-status",
+      "title": "Status Pill",
+      "url": "https://metalforge.xyz/interactions#component=status",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-progress",
+      "title": "Progress Button",
+      "url": "https://metalforge.xyz/interactions#component=progress",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-noise",
+      "title": "Noise",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=noise",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-struck-film",
+      "title": "Struck Film",
+      "url": "https://metalforge.xyz/editor#effect=orb-struck-film",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-particle-field",
+      "title": "Particle Field",
+      "url": "https://metalforge.xyz/editor#effect=particle-field",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-interactions-component-focus",
+      "title": "Focus Timer",
+      "url": "https://metalforge.xyz/interactions#component=focus",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-coil",
+      "title": "Coil",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=coil",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-starfield",
+      "title": "Starfield",
+      "url": "https://metalforge.xyz/editor#effect=starfield",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-gyro",
+      "title": "Gyro",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=gyro",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-smoke",
+      "title": "Smoke Orb",
+      "url": "https://metalforge.xyz/editor#effect=orb-smoke",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-liquid-chrome",
+      "title": "Liquid Chrome",
+      "url": "https://metalforge.xyz/editor#effect=liquid-chrome",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-ratchet",
+      "title": "Ratchet",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=ratchet",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-magnet",
+      "title": "Magnet",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=magnet",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-ping",
+      "title": "Ping",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=ping",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-bounce",
+      "title": "Bounce",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=bounce",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-tide",
+      "title": "Tide loader",
+      "url": "https://metalforge.xyz/loaders/tide",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-halo",
+      "title": "halo",
+      "url": "https://metalforge.xyz/pixel/halo",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-hourglass",
+      "title": "Hourglass loader",
+      "url": "https://metalforge.xyz/loaders/hourglass",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-tally",
+      "title": "Tally loader",
+      "url": "https://metalforge.xyz/loaders/tally",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-rainfall",
+      "title": "rainfall",
+      "url": "https://metalforge.xyz/pixel/rainfall",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-fountain",
+      "title": "Fountain loader",
+      "url": "https://metalforge.xyz/loaders/fountain",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-neon",
+      "title": "neon",
+      "url": "https://metalforge.xyz/pixel/neon",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-riser",
+      "title": "Riser loader",
+      "url": "https://metalforge.xyz/loaders/riser",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-spectrum",
+      "title": "spectrum",
+      "url": "https://metalforge.xyz/pixel/spectrum",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-aurora",
+      "title": "aurora",
+      "url": "https://metalforge.xyz/pixel/wide-aurora",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-skip",
+      "title": "Skip loader",
+      "url": "https://metalforge.xyz/loaders/skip",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-confetti",
+      "title": "confetti",
+      "url": "https://metalforge.xyz/pixel/wide-confetti",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-lattice",
+      "title": "Lattice loader",
+      "url": "https://metalforge.xyz/loaders/lattice",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-ring-pair",
+      "title": "ring-pair",
+      "url": "https://metalforge.xyz/pixel/ring-pair",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-cascade",
+      "title": "Cascade loader",
+      "url": "https://metalforge.xyz/loaders/cascade",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-portal",
+      "title": "Portal loader",
+      "url": "https://metalforge.xyz/loaders/portal",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-orbit",
+      "title": "Orbit loader",
+      "url": "https://metalforge.xyz/loaders/orbit",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-orbit-pair",
+      "title": "orbit-pair",
+      "url": "https://metalforge.xyz/pixel/orbit-pair",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-plinko",
+      "title": "Plinko loader",
+      "url": "https://metalforge.xyz/loaders/plinko",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-scan-lr",
+      "title": "scan-lr",
+      "url": "https://metalforge.xyz/pixel/scan-lr",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wipe-down",
+      "title": "wipe-down",
+      "url": "https://metalforge.xyz/pixel/wipe-down",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-x-flip",
+      "title": "x-flip",
+      "url": "https://metalforge.xyz/pixel/x-flip",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-shutter",
+      "title": "shutter",
+      "url": "https://metalforge.xyz/pixel/shutter",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-blink-all",
+      "title": "blink-all",
+      "url": "https://metalforge.xyz/pixel/blink-all",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-center-ripple",
+      "title": "Center ripple",
+      "url": "https://metalforge.xyz/pixel/center-ripple",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-static-flicker",
+      "title": "Static flicker",
+      "url": "https://metalforge.xyz/pixel/static-flicker",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-frame",
+      "title": "frame",
+      "url": "https://metalforge.xyz/pixel/frame",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-left-right",
+      "title": "left-right",
+      "url": "https://metalforge.xyz/pixel/left-right",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-corners",
+      "title": "corners",
+      "url": "https://metalforge.xyz/pixel/corners",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-bounce",
+      "title": "bounce",
+      "url": "https://metalforge.xyz/pixel/wide-bounce",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-scan",
+      "title": "scan",
+      "url": "https://metalforge.xyz/pixel/wide-scan",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-helix",
+      "title": "helix",
+      "url": "https://metalforge.xyz/pixel/wide-helix",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-collapse",
+      "title": "collapse",
+      "url": "https://metalforge.xyz/pixel/wide-collapse",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-accordion",
+      "title": "accordion",
+      "url": "https://metalforge.xyz/pixel/wide-accordion",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-domino",
+      "title": "domino",
+      "url": "https://metalforge.xyz/pixel/wide-domino",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-morse",
+      "title": "morse",
+      "url": "https://metalforge.xyz/pixel/wide-morse",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-gravity",
+      "title": "gravity",
+      "url": "https://metalforge.xyz/pixel/wide-gravity",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-starcard",
+      "title": "Sea Star Card",
+      "url": "https://metalforge.xyz/starcard",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-beatglass",
+      "title": "Beat Glass",
+      "url": "https://metalforge.xyz/beatglass",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-wovenpass",
+      "title": "Woven Pass",
+      "url": "https://metalforge.xyz/wovenpass",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-sevenfold",
+      "title": "Sevenfold",
+      "url": "https://metalforge.xyz/sevenfold",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-glyphblack",
+      "title": "Glyph Card Black",
+      "url": "https://metalforge.xyz/glyphblack",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-tokyo",
+      "title": "Tokyo Rain",
+      "url": "https://metalforge.xyz/tokyo",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-oil",
+      "title": "Oil Logo",
+      "url": "https://metalforge.xyz/oil",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-cdcase",
+      "title": "CD Case",
+      "url": "https://metalforge.xyz/cdcase",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-smokepill",
+      "title": "Smoke Pill",
+      "url": "https://metalforge.xyz/smokepill",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-prompt",
+      "title": "Prompt Ripple",
+      "url": "https://metalforge.xyz/interactions#component=prompt",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-grenade-blast-shatter",
+      "title": "Heart Grenade",
+      "url": "https://metalforge.xyz/grenade#blast=shatter",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-sticker-shine-white",
+      "title": "Peel Sticker · White",
+      "url": "https://metalforge.xyz/sticker#shine=white",
+      "web": "web",
+      "family": "metalforge-sticker",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-goldbar",
+      "title": "Gold Bar",
+      "url": "https://metalforge.xyz/goldbar",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-thunderstone-thunderstone",
+      "title": "Thunderstone",
+      "url": "https://metalforge.xyz/thunderstone/thunderstone",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-glass-heart",
+      "title": "Glass Heart",
+      "url": "https://metalforge.xyz/editor#effect=glass-heart",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-ridge-violet",
+      "title": "Ridge Violet",
+      "url": "https://metalforge.xyz/editor#effect=ridge-violet",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-crystal-shape-star",
+      "title": "Crystal Glass · Star",
+      "url": "https://metalforge.xyz/crystal#shape=star",
+      "web": "web",
+      "family": "metalforge-crystal"
+    },
+    {
+      "id": "metalforge-sticker",
+      "title": "Peel Sticker",
+      "url": "https://metalforge.xyz/sticker",
+      "web": "web",
+      "family": "metalforge-sticker",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-glass-message",
+      "title": "Glass Message",
+      "url": "https://metalforge.xyz/editor#effect=glass-message",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-ridge-indigo",
+      "title": "Ridge Indigo",
+      "url": "https://metalforge.xyz/editor#effect=ridge-indigo",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-group",
+      "title": "Create Group",
+      "url": "https://metalforge.xyz/interactions#component=group",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-buttons-tesla",
+      "title": "Tesla button",
+      "url": "https://metalforge.xyz/buttons/tesla",
+      "web": "web",
+      "family": "metalforge-buttons",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-character-c-sol-mood-happy",
+      "title": "Sol",
+      "url": "https://metalforge.xyz/character?c=sol&mood=happy",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-hyperspace",
+      "title": "Hyperspace",
+      "url": "https://metalforge.xyz/editor#effect=hyperspace",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-buttons-overgrow",
+      "title": "Overgrow button",
+      "url": "https://metalforge.xyz/buttons/overgrow",
+      "web": "web",
+      "family": "metalforge-buttons",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-grain",
+      "title": "Grain",
+      "url": "https://metalforge.xyz/editor#effect=grain",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-meeting",
+      "title": "Schedule Meeting",
+      "url": "https://metalforge.xyz/interactions#component=meeting",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-band",
+      "title": "Band",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=band",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-filament",
+      "title": "Filament",
+      "url": "https://metalforge.xyz/editor#effect=filament",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-character-c-quad-mood-nod",
+      "title": "Quad",
+      "url": "https://metalforge.xyz/character?c=quad&mood=nod",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-password",
+      "title": "Password Field",
+      "url": "https://metalforge.xyz/interactions#component=password",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-abyss",
+      "title": "Abyss Orb",
+      "url": "https://metalforge.xyz/editor#effect=orb-abyss",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-lightning",
+      "title": "Lightning heart",
+      "url": "https://metalforge.xyz/hearts/lightning",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-molten",
+      "title": "Molten",
+      "url": "https://metalforge.xyz/editor#effect=molten",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-duotone",
+      "title": "Duotone",
+      "url": "https://metalforge.xyz/editor#effect=duotone",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-terminator",
+      "title": "Terminator",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=terminator",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-loading-data",
+      "title": "Loading Data",
+      "url": "https://metalforge.xyz/editor#effect=loading-data",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-editor-effect-orb-nebula",
+      "title": "Nebula Orb",
+      "url": "https://metalforge.xyz/editor#effect=orb-nebula",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-reel",
+      "title": "Reel heart",
+      "url": "https://metalforge.xyz/hearts/reel",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-copy",
+      "title": "Copy Button",
+      "url": "https://metalforge.xyz/interactions#component=copy",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-wave",
+      "title": "Wave",
+      "url": "https://metalforge.xyz/editor#effect=wave",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-nacre",
+      "title": "Nacre",
+      "url": "https://metalforge.xyz/editor#effect=orb-nacre",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-spot",
+      "title": "Spot",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=spot",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-toggle",
+      "title": "Toggle Action",
+      "url": "https://metalforge.xyz/interactions#component=toggle",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-spinning-earth",
+      "title": "Earth",
+      "url": "https://metalforge.xyz/editor#effect=spinning-earth",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-invite",
+      "title": "Invite Field",
+      "url": "https://metalforge.xyz/interactions#component=invite",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-wave",
+      "title": "Wave",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=wave",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-temper",
+      "title": "Temper",
+      "url": "https://metalforge.xyz/editor#effect=orb-temper",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-obsidian",
+      "title": "Obsidian",
+      "url": "https://metalforge.xyz/editor#effect=orb-obsidian",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-fractal-clouds",
+      "title": "Fractal Clouds",
+      "url": "https://metalforge.xyz/editor#effect=fractal-clouds",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-toast",
+      "title": "Toast",
+      "url": "https://metalforge.xyz/interactions#component=toast",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-cube",
+      "title": "Cube",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=cube",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-funnel",
+      "title": "Funnel",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=funnel",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-ribbon",
+      "title": "Ribbon",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=ribbon",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-crystal",
+      "title": "Crystal",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=crystal",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-chase",
+      "title": "Chase",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=chase",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-chomp",
+      "title": "Chomp loader",
+      "url": "https://metalforge.xyz/loaders/chomp",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-footsteps",
+      "title": "Footsteps loader",
+      "url": "https://metalforge.xyz/loaders/footsteps",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-pogo",
+      "title": "Pogo loader",
+      "url": "https://metalforge.xyz/loaders/pogo",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-plasma",
+      "title": "plasma",
+      "url": "https://metalforge.xyz/pixel/plasma",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-dominoes",
+      "title": "Dominoes loader",
+      "url": "https://metalforge.xyz/loaders/dominoes",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-cradle",
+      "title": "Cradle loader",
+      "url": "https://metalforge.xyz/loaders/cradle",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-chroma",
+      "title": "chroma",
+      "url": "https://metalforge.xyz/pixel/chroma",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-constellation",
+      "title": "Constellation loader",
+      "url": "https://metalforge.xyz/loaders/constellation",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-vortex",
+      "title": "vortex",
+      "url": "https://metalforge.xyz/pixel/vortex",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-ratchet",
+      "title": "Ratchet loader",
+      "url": "https://metalforge.xyz/loaders/ratchet",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-fan",
+      "title": "Fan loader",
+      "url": "https://metalforge.xyz/loaders/fan",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-embers",
+      "title": "embers",
+      "url": "https://metalforge.xyz/pixel/wide-embers",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-spark",
+      "title": "Spark loader",
+      "url": "https://metalforge.xyz/loaders/spark",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-candy",
+      "title": "candy",
+      "url": "https://metalforge.xyz/pixel/wide-candy",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-sonar",
+      "title": "Sonar loader",
+      "url": "https://metalforge.xyz/loaders/sonar",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-bounce-h",
+      "title": "bounce-h",
+      "url": "https://metalforge.xyz/pixel/bounce-h",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-snake",
+      "title": "snake",
+      "url": "https://metalforge.xyz/pixel/snake",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-hop",
+      "title": "Hop loader",
+      "url": "https://metalforge.xyz/loaders/hop",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-abacus",
+      "title": "Abacus loader",
+      "url": "https://metalforge.xyz/loaders/abacus",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-scan-bt",
+      "title": "scan-bt",
+      "url": "https://metalforge.xyz/pixel/scan-bt",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wipe-right",
+      "title": "wipe-right",
+      "url": "https://metalforge.xyz/pixel/wipe-right",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-iris-bounce",
+      "title": "iris-bounce",
+      "url": "https://metalforge.xyz/pixel/iris-bounce",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-fill-drain",
+      "title": "fill-drain",
+      "url": "https://metalforge.xyz/pixel/fill-drain",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-heartbeat",
+      "title": "heartbeat",
+      "url": "https://metalforge.xyz/pixel/heartbeat",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-perimeter-chase",
+      "title": "Perimeter chase",
+      "url": "https://metalforge.xyz/pixel/perimeter-chase",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-spiral-inward",
+      "title": "Spiral inward",
+      "url": "https://metalforge.xyz/pixel/spiral-inward",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-snake-trail",
+      "title": "Snake trail",
+      "url": "https://metalforge.xyz/pixel/snake-trail",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-l-left",
+      "title": "l-left",
+      "url": "https://metalforge.xyz/pixel/l-left",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-striangle",
+      "title": "striangle",
+      "url": "https://metalforge.xyz/pixel/striangle",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-sweep",
+      "title": "sweep",
+      "url": "https://metalforge.xyz/pixel/wide-sweep",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-wave",
+      "title": "wave",
+      "url": "https://metalforge.xyz/pixel/wide-wave",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-converge",
+      "title": "converge",
+      "url": "https://metalforge.xyz/pixel/wide-converge",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-meter",
+      "title": "meter",
+      "url": "https://metalforge.xyz/pixel/wide-meter",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-static",
+      "title": "static",
+      "url": "https://metalforge.xyz/pixel/wide-static",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-vortex",
+      "title": "vortex",
+      "url": "https://metalforge.xyz/pixel/wide-vortex",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-shockwave",
+      "title": "shockwave",
+      "url": "https://metalforge.xyz/pixel/wide-shockwave",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-dissolve",
+      "title": "dissolve",
+      "url": "https://metalforge.xyz/pixel/wide-dissolve",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-magnet",
+      "title": "magnet",
+      "url": "https://metalforge.xyz/pixel/wide-magnet",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-dotcard",
+      "title": "Dot Card",
+      "url": "https://metalforge.xyz/dotcard",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-capsules",
+      "title": "Capsule States",
+      "url": "https://metalforge.xyz/capsules",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-eventpass",
+      "title": "Event Pass",
+      "url": "https://metalforge.xyz/eventpass",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-overfield",
+      "title": "Overfield",
+      "url": "https://metalforge.xyz/overfield",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-glyphblue",
+      "title": "Glyph Card Blue",
+      "url": "https://metalforge.xyz/glyphblue",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-frost",
+      "title": "Frost Window",
+      "url": "https://metalforge.xyz/frost",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-pond",
+      "title": "Duck Pond",
+      "url": "https://metalforge.xyz/pond",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-akane",
+      "title": "Akane · website hero",
+      "url": "https://metalforge.xyz/akane",
+      "web": "website-unverified"
+    },
+    {
+      "id": "metalforge-stamp",
+      "title": "Stamp · approve or reject",
+      "url": "https://metalforge.xyz/stamp",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-worlds",
+      "title": "Little Worlds · Launch Site",
+      "url": "https://metalforge.xyz/worlds",
+      "web": "web",
+      "family": "metalforge-worlds"
+    },
+    {
+      "id": "metalforge-tv-set-cherry",
+      "title": "Retro TV",
+      "url": "https://metalforge.xyz/tv#set=cherry",
+      "web": "web",
+      "family": "metalforge-retrotv"
+    },
+    {
+      "id": "metalforge-bloom-effect-hearts",
+      "title": "Bloom Text · Hearts",
+      "url": "https://metalforge.xyz/bloom#effect=hearts",
+      "web": "web",
+      "family": "metalforge-bloom",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-text-effect-thermal",
+      "title": "Text Effects · Thermal",
+      "url": "https://metalforge.xyz/text#effect=thermal",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-layers",
+      "title": "Layered Text",
+      "url": "https://metalforge.xyz/layers",
+      "web": "image-output"
+    },
+    {
+      "id": "metalforge-liquid-orb",
+      "title": "Liquid Orb",
+      "url": "https://metalforge.xyz/liquid/orb",
+      "web": "web",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-lumen",
+      "title": "Lumen",
+      "url": "https://metalforge.xyz/lumen",
+      "web": "web"
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-breathe",
+      "title": "Breathe",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=breathe",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-magenta",
+      "title": "Magenta",
+      "url": "https://metalforge.xyz/editor#effect=orb-magenta",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-worlds-scene-lighthouse",
+      "title": "Little Worlds · Lighthouse",
+      "url": "https://metalforge.xyz/worlds#scene=lighthouse",
+      "web": "web",
+      "family": "metalforge-worlds"
+    },
+    {
+      "id": "metalforge-tv-set-classic",
+      "title": "Retro computer",
+      "url": "https://metalforge.xyz/tv#set=classic",
+      "web": "web",
+      "family": "metalforge-retrotv"
+    },
+    {
+      "id": "metalforge-hovercard-effect-liquid-liquidrefract-1-6-liquidspecular-1-4",
+      "title": "Hover Card · Liquid",
+      "url": "https://metalforge.xyz/hovercard#effect=liquid&liquidRefract=1.6&liquidSpecular=1.4",
+      "web": "web",
+      "family": "metalforge-hovercard",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-rings",
+      "title": "Rings",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=rings",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-drop",
+      "title": "Drop",
+      "url": "https://metalforge.xyz/editor#effect=orb-drop",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-worlds-scene-railway",
+      "title": "Little Worlds · Mountain Railway",
+      "url": "https://metalforge.xyz/worlds#scene=railway",
+      "web": "web",
+      "family": "metalforge-worlds"
+    },
+    {
+      "id": "metalforge-bloom-effect-butterflies",
+      "title": "Bloom Text · Butterflies",
+      "url": "https://metalforge.xyz/bloom#effect=butterflies",
+      "web": "web",
+      "family": "metalforge-bloom",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-twinkle",
+      "title": "Twinkle",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=twinkle",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-ember",
+      "title": "Ember Orb",
+      "url": "https://metalforge.xyz/editor#effect=orb-ember",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-worlds-scene-funfair",
+      "title": "Little Worlds · Funfair",
+      "url": "https://metalforge.xyz/worlds#scene=funfair",
+      "web": "web",
+      "family": "metalforge-worlds"
+    },
+    {
+      "id": "metalforge-character-c-fleur-mood-shy",
+      "title": "Fleur",
+      "url": "https://metalforge.xyz/character?c=fleur&mood=shy",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-cloth",
+      "title": "Cloth",
+      "url": "https://metalforge.xyz/editor#effect=cloth",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-buttons-swarm",
+      "title": "Swarm button",
+      "url": "https://metalforge.xyz/buttons/swarm",
+      "web": "web",
+      "family": "metalforge-buttons",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-spike-aqua",
+      "title": "Spike Aqua",
+      "url": "https://metalforge.xyz/editor#effect=spike-aqua",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-popcorn",
+      "title": "Popcorn",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=popcorn",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-prism",
+      "title": "Prism",
+      "url": "https://metalforge.xyz/editor#effect=orb-prism",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-bloom",
+      "title": "Bloom heart",
+      "url": "https://metalforge.xyz/hearts/bloom",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-mycelium",
+      "title": "Mycelium",
+      "url": "https://metalforge.xyz/editor#effect=mycelium",
+      "web": "native-only",
+      "family": "metalforge-effect"
+    },
+    {
+      "id": "metalforge-character-c-ghost-mood-scan",
+      "title": "Ghost",
+      "url": "https://metalforge.xyz/character?c=ghost&mood=scan",
+      "web": "native-only",
+      "family": "metalforge-characters",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-switch",
+      "title": "Switch + Disclosure",
+      "url": "https://metalforge.xyz/interactions#component=switch",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-smoke",
+      "title": "Smoke",
+      "url": "https://metalforge.xyz/editor#effect=smoke",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-pyre",
+      "title": "Pyre",
+      "url": "https://metalforge.xyz/editor#effect=orb-pyre",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-hearts-echo",
+      "title": "Echo heart",
+      "url": "https://metalforge.xyz/hearts/echo",
+      "web": "web",
+      "family": "metalforge-hearts",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-tabbar",
+      "title": "Tab Bar",
+      "url": "https://metalforge.xyz/interactions#component=tabbar",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-halo",
+      "title": "Halo",
+      "url": "https://metalforge.xyz/editor#effect=halo",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-rock",
+      "title": "Rock",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=rock",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-glass-orb",
+      "title": "Glass Orb",
+      "url": "https://metalforge.xyz/editor#effect=glass-orb",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-peaks",
+      "title": "Peaks",
+      "url": "https://metalforge.xyz/editor#effect=peaks",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-soap-film",
+      "title": "Soap Film",
+      "url": "https://metalforge.xyz/editor#effect=orb-soap-film",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-stepper",
+      "title": "Quantity Stepper",
+      "url": "https://metalforge.xyz/interactions#component=stepper",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-burst",
+      "title": "Burst",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=burst",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-dots",
+      "title": "Dots",
+      "url": "https://metalforge.xyz/editor#effect=dots",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-hold",
+      "title": "Hold to Confirm",
+      "url": "https://metalforge.xyz/interactions#component=hold",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-grid",
+      "title": "Grid",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=grid",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-orb-liquid-metal",
+      "title": "Liquid Metal",
+      "url": "https://metalforge.xyz/editor#effect=orb-liquid-metal",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-ink-smoke",
+      "title": "Ink Smoke",
+      "url": "https://metalforge.xyz/editor#effect=ink-smoke",
+      "web": "web",
+      "family": "metalforge-effect",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-tide",
+      "title": "Tide",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=tide",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-interactions-component-code",
+      "title": "Code Input",
+      "url": "https://metalforge.xyz/interactions#component=code",
+      "web": "web",
+      "family": "metalforge-interactions",
+      "platforms": [
+        "iOS · SwiftUI",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-rain",
+      "title": "Rain",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=rain",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-editor-effect-thinking-orbs-style-wedge",
+      "title": "Wedge",
+      "url": "https://metalforge.xyz/editor#effect=thinking-orbs&style=wedge",
+      "web": "web",
+      "family": "metalforge-style",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-new",
+      "title": "Draw your own",
+      "url": "https://metalforge.xyz/pixel/new",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-aurora",
+      "title": "aurora",
+      "url": "https://metalforge.xyz/pixel/aurora",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-candy",
+      "title": "candy",
+      "url": "https://metalforge.xyz/pixel/candy",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-thermal",
+      "title": "thermal",
+      "url": "https://metalforge.xyz/pixel/thermal",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-yo-yo",
+      "title": "Yo-yo loader",
+      "url": "https://metalforge.xyz/loaders/yo-yo",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-signal",
+      "title": "signal",
+      "url": "https://metalforge.xyz/pixel/signal",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-belt",
+      "title": "Belt loader",
+      "url": "https://metalforge.xyz/loaders/belt",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-rainbow-scroll",
+      "title": "rainbow scroll",
+      "url": "https://metalforge.xyz/pixel/wide-rainbow-scroll",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-chromatic",
+      "title": "chromatic",
+      "url": "https://metalforge.xyz/pixel/wide-chromatic",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-plasma",
+      "title": "plasma",
+      "url": "https://metalforge.xyz/pixel/wide-plasma",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-spiral",
+      "title": "Spiral loader",
+      "url": "https://metalforge.xyz/loaders/spiral",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-wide-prism",
+      "title": "prism",
+      "url": "https://metalforge.xyz/pixel/wide-prism",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-loaders-signal",
+      "title": "Signal loader",
+      "url": "https://metalforge.xyz/loaders/signal",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-loaders-metronome",
+      "title": "Metronome loader",
+      "url": "https://metalforge.xyz/loaders/metronome",
+      "web": "web",
+      "family": "metalforge-loaders",
+      "platforms": [
+        "iOS · SwiftUI",
+        "React Native",
+        "Web"
+      ]
+    },
+    {
+      "id": "metalforge-pixel-bounce-v",
+      "title": "bounce-v",
+      "url": "https://metalforge.xyz/pixel/bounce-v",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-radar",
+      "title": "radar",
+      "url": "https://metalforge.xyz/pixel/radar",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-scan-tb",
+      "title": "scan-tb",
+      "url": "https://metalforge.xyz/pixel/scan-tb",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-scan-bounce",
+      "title": "scan-bounce",
+      "url": "https://metalforge.xyz/pixel/scan-bounce",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-iris-in",
+      "title": "iris-in",
+      "url": "https://metalforge.xyz/pixel/iris-in",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-plus-to-x",
+      "title": "plus-to-x",
+      "url": "https://metalforge.xyz/pixel/plus-to-x",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-edges-cw",
+      "title": "edges-cw",
+      "url": "https://metalforge.xyz/pixel/edges-cw",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-diagonal-wave",
+      "title": "Diagonal wave",
+      "url": "https://metalforge.xyz/pixel/diagonal-wave",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-column-bounce",
+      "title": "Column bounce",
+      "url": "https://metalforge.xyz/pixel/column-bounce",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-unison-breathe",
+      "title": "Unison breathe",
+      "url": "https://metalforge.xyz/pixel/unison-breathe",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-triangle",
+      "title": "triangle",
+      "url": "https://metalforge.xyz/pixel/triangle",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wave-rl",
+      "title": "wave-rl",
+      "url": "https://metalforge.xyz/pixel/wave-rl",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-spiral",
+      "title": "spiral",
+      "url": "https://metalforge.xyz/pixel/spiral",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-rain",
+      "title": "rain",
+      "url": "https://metalforge.xyz/pixel/wide-rain",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-ladder",
+      "title": "ladder",
+      "url": "https://metalforge.xyz/pixel/wide-ladder",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-comb",
+      "title": "comb",
+      "url": "https://metalforge.xyz/pixel/wide-comb",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-pendulum",
+      "title": "pendulum",
+      "url": "https://metalforge.xyz/pixel/wide-pendulum",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-interlace",
+      "title": "interlace",
+      "url": "https://metalforge.xyz/pixel/wide-interlace",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-caterpillar",
+      "title": "caterpillar",
+      "url": "https://metalforge.xyz/pixel/wide-caterpillar",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    },
+    {
+      "id": "metalforge-pixel-wide-lissajous",
+      "title": "lissajous",
+      "url": "https://metalforge.xyz/pixel/wide-lissajous",
+      "web": "pixel-frames",
+      "family": "metalforge-pixel"
+    }
+  ]
+}

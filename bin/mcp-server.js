@@ -38,6 +38,7 @@ const { inputSchema } = require('../lib/task-kit');
 const { discoverKitCards, getKit, cardInputSchema, getKitSchema } = require('../lib/kit-cards');
 const delivery = require('../lib/kit-delivery');
 const { findMotion, getMotion } = require('../lib/motion-catalog');
+const { getListing } = require('../lib/motion-directory');
 const { mayDeliver } = require('../lib/catalog-policy');
 const { curatedInventory } = require('../lib/curated-assets');
 const packetlark = require('../lib/packetlark');
@@ -127,7 +128,7 @@ const tools = [
     inputSchema: getKitSchema },
   {
     name: 'find_motion',
-    description: 'Find web animations and interactive components from Motion Playbook by visual intent. Pass required and forbidden technologies separately from the visual query. Project framework and example technology can differ.',
+    description: 'Find web animations and interactive components from Motion Playbook by visual intent. Pass required and forbidden technologies separately from the visual query. Project framework and example technology can differ. A query with no group, interaction or technology filter can also return link-only listings from other creators under `directory`: they have no KnackHound prompt, so send the user to the listed url.',
     inputSchema: {
       type: 'object', additionalProperties: false,
       properties: {
@@ -142,7 +143,7 @@ const tools = [
   },
   {
     name: 'get_motion',
-    description: 'Read the default implementation prompt, preview link, dependencies, and recorded attribution for one exact Motion Playbook ID.',
+    description: 'Read the default implementation prompt, preview link, dependencies, and recorded attribution for one exact Motion Playbook ID. For a link-only listing ID from `directory`, it returns the creator, credit and url, with no prompt.',
     inputSchema: { type: 'object', properties: { id: { type: 'string', minLength: 1, maxLength: 150 } }, required: ['id'], additionalProperties: false },
   },
   { name: 'explain_match', description: 'Explain selected and rejected matches and coverage gaps.', inputSchema },
@@ -283,7 +284,7 @@ async function callTool(name, args, remote, root, endpoint) {
     }
     case 'find_motion': return textResult(findMotion(args));
     case 'get_motion': {
-      const entry = getMotion(args.id);
+      const entry = getMotion(args.id) ?? getListing(args.id);
       return entry ? textResult(entry) : errorResult('Unknown Motion Playbook ID.');
     }
     case 'get_kit':

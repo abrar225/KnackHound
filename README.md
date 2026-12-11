@@ -130,7 +130,7 @@ The hosted PacketLark beta lets agents run staging API checks through the KnackH
 
 ## Motion Playbook
 
-A separate library inside KnackHound: **<!--count:motion-->237<!--/count--> award-level web animations and components** (221 runnable demos and 16 concepts), each with a live preview, a default prompt for your coding agent and its source credit.
+A separate library inside KnackHound: **<!--count:motion-->237<!--/count--> award-level web animations and components** (221 runnable demos and 16 concepts), each with a live preview, a default prompt for your coding agent and its source credit. A separate link-only [directory](docs/MOTION-DIRECTORY.md) lists effects by other creators, credited and linked to their own pages, so an agent can find them without KnackHound hosting their work.
 
 ```bash
 node bin/knackhound.js find-motion "magnetic button hover"

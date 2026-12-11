@@ -269,6 +269,12 @@ These entries are legacy local copies, local installations, or attributed page e
 - Pinned revision `bf8b056651a2c21b8d2565580b8569da283cab23`; original weights SHA-256 `f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2`.
 - Shipped in `models/potion-base-8M/` as int8-quantized rows derived by `scripts/build-embedding-model.py`. The license text is in `models/potion-base-8M/LICENSE`.
 
+## Link-only listings
+
+The Motion Playbook directory lists work by other creators by name, with a link to the creator's own page. Nothing is copied from them: no code, prompts, previews or images. The effects, names and assets belong to their creators, and each creator's terms apply to anything taken from their site. See `docs/MOTION-DIRECTORY.md`.
+
+- [MetalForge](https://metalforge.xyz/): 372 effects, read from [its free category](https://metalforge.xyz/?category=free) on 2026-12-11. [Terms of use](https://metalforge.xyz/terms).
+
 ## Not vendored
 
 Paid products, unlicensed repositories, and system-prompt collections with unclear terms are linked from `registry/resources.json` rather than copied. See `docs/LICENSING.md` for the inclusion rules.

@@ -595,7 +595,8 @@ switch (command) {
   case 'find-motion':
   case 'get-motion': {
     const { findMotion, getMotion } = require('../lib/motion-catalog');
-    const result = command === 'find-motion' ? findMotion({ query: positional.join(' ') }) : getMotion(positional[0]);
+    const { getListing } = require('../lib/motion-directory');
+    const result = command === 'find-motion' ? findMotion({ query: positional.join(' ') }) : getMotion(positional[0]) ?? getListing(positional[0]);
     if (!result) fail('Unknown Motion Playbook ID.');
     else console.log(JSON.stringify(result, null, 2));
     break;

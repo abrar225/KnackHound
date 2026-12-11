@@ -1,6 +1,6 @@
 # Plan: bring the MetalForge free animations into the Motion Playbook
 
-Status: draft for approval. No implementation has started. 2026-12-11: the requester clarified that KnackHound would list MetalForge's work as a third party, with credit and links, and does not own or co-own it. That removes the owner-permission basis. Copying code is not permitted by MetalForge's published terms. A link-only listing (Path D) is the proposed route, subject to MetalForge's written agreement.
+Status: Path D (link-only listing) is built and tested; see `docs/MOTION-DIRECTORY.md`. 2026-12-11: the requester confirmed KnackHound lists MetalForge's work as a third party, with credit and links, and does not own or co-own it. Nothing of MetalForge's code, prompts, previews or images is copied. MetalForge's written agreement has not been obtained. The sections below that describe copying or recreating effects (Paths A and B, phases 2 to 5) are not being pursued.
 Source: https://metalforge.xyz/?category=free (the request says 371 free animations).
 
 ## 0. What is verified and what is not
@@ -28,7 +28,7 @@ Only the public pages were read (home, `/effects`, `/terms`, `/pricing`, `/priva
 
 **Inventory (Gate 1): measured, and it differs from the request.**
 
-- Loading `?category=free` in a browser and scrolling to the end shows **372 tiles, all distinct**, not 371. The unfiltered home page shows 235 tiles, 127 of them free, so the free category is a different, larger list. The 372 are committed as `docs/plans/metalforge-free-listing-2026-12-11.json` (tile metadata only: title, link, family; no effect code, prompts or media). Either one item was added after the 371 count was taken, or one tile is not an animation. Reconcile before building.
+- Loading `?category=free` in a browser and scrolling to the end shows **372 tiles, all distinct**, not 371. The unfiltered home page shows 235 tiles, 127 of them free, so the free category is a different, larger list. The 372 are committed as `catalog/intake/metalforge-free-listing-2026-12-11.json` (tile metadata only: title, link, family; no effect code, prompts or media). Either one item was added after the 371 count was taken, or one tile is not an animation. Reconcile before building.
 - The sitemap lists 381 URLs (4 are site pages), so it does not match the tile count and cannot serve as the denominator.
 - The 372 fall into 65 families. Five families hold most of them: `pixel` 108, `effect` 66, `style` 38, `loaders` 37, `interactions` 25. About three quarters of the list are small variants of a few designs (for example LED-matrix loader patterns and "thinking orb" styles). One parametric entry with presets may serve them better than 372 separate entries. That is a Gate 3 decision.
 - The product is "Shaders for SwiftUI, React Native & Web". Every item page was read (372 pages, no errors, no effect code read) and each item classified by ordered, recorded rules (`webStatusRules` in the snapshot):
