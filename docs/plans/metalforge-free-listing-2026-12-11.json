@@ -78,2233 +78,3998 @@
    "href": "/photodrift",
    "title": "Photo Drift",
    "family": "photodrift",
-   "tile": "photodrift:drift"
+   "tile": "photodrift:drift",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/sprout",
    "title": "Sprout",
    "family": "sprout",
-   "tile": "sprout:plant"
+   "tile": "sprout:plant",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/velde",
    "title": "Velde · a cinematographer's portfolio",
    "family": "velde",
-   "tile": "velde:home"
+   "tile": "velde:home",
+   "webStatus": "website-unverified",
+   "evidence": "full-page site; no export controls visible"
   },
   {
    "href": "/folders",
    "title": "Glass Folders",
    "family": "folders",
-   "tile": "folders:smoke"
+   "tile": "folders:smoke",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/gustwise",
    "title": "Gustwise",
    "family": "gustwise",
-   "tile": "gustwise:site"
+   "tile": "gustwise:site",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/spooky",
    "title": "Spooky Loaders",
    "family": "spooky",
-   "tile": "spooky:spooky"
+   "tile": "spooky:spooky",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/auroraborder",
    "title": "Aurora Border",
    "family": "auroraborder",
-   "tile": "auroraborder:wallet"
+   "tile": "auroraborder:wallet",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/depth",
    "title": "Depth Field",
    "family": "depth",
-   "tile": "depth:helix"
+   "tile": "depth:helix",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/f35#start=7",
    "title": "F-35B · Hover",
    "family": "f35",
-   "tile": "f35:hover"
+   "tile": "f35:hover",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/meadow",
    "title": "afield · meadow website",
    "family": "meadow",
-   "tile": "meadow:meadow"
+   "tile": "meadow:meadow",
+   "webStatus": "website-unverified",
+   "evidence": "full-page site; no export controls visible"
   },
   {
    "href": "/crystal#shape=ball",
    "title": "Crystal Glass · Ball",
    "family": "crystal",
-   "tile": "crystal:ball"
+   "tile": "crystal:ball",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/paperplane",
    "title": "Paper Plane",
    "family": "paperplane",
-   "tile": "paperplane:dart"
+   "tile": "paperplane:dart",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hovercard",
    "title": "Hover Card",
    "family": "hovercard",
-   "tile": "hovercard:mockup"
+   "tile": "hovercard:mockup",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/liquid",
    "title": "Liquid heart",
    "family": "hearts",
-   "tile": "hearts:liquid"
+   "tile": "hearts:liquid",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/character?c=umbra&mood=curious",
    "title": "Umbra",
    "family": "characters",
-   "tile": "characters:umbra"
+   "tile": "characters:umbra",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/editor#effect=prism",
    "title": "Prism",
    "family": "effect",
-   "tile": "effect:prism"
+   "tile": "effect:prism",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=pay",
    "title": "Checkout",
    "family": "interactions",
-   "tile": "interactions:pay"
+   "tile": "interactions:pay",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/bloom#effect=leaves",
    "title": "Bloom Text · Leaves",
    "family": "bloom",
-   "tile": "bloom:leaves"
+   "tile": "bloom:leaves",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/flip",
    "title": "Flip heart",
    "family": "hearts",
-   "tile": "hearts:flip"
+   "tile": "hearts:flip",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/character?c=klee&mood=bounce",
    "title": "Klee",
    "family": "characters",
-   "tile": "characters:klee"
+   "tile": "characters:klee",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/editor#effect=dust",
    "title": "Dust",
    "family": "effect",
-   "tile": "effect:dust"
+   "tile": "effect:dust",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/fluffy#character=shikaku",
    "title": "Fluffy Friends · Shikaku",
    "family": "fluffy",
-   "tile": "fluffy:shikaku"
+   "tile": "fluffy:shikaku",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/editor#effect=glass-star",
    "title": "Glass Star",
    "family": "effect",
-   "tile": "effect:glass-star"
+   "tile": "effect:glass-star",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=ridge-graphite",
    "title": "Ridge Graphite",
    "family": "effect",
-   "tile": "effect:ridge-graphite"
+   "tile": "effect:ridge-graphite",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/ember",
    "title": "Ember heart",
    "family": "hearts",
-   "tile": "hearts:ember"
+   "tile": "hearts:ember",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-solar-flare",
    "title": "Solar Flare",
    "family": "effect",
-   "tile": "effect:orb-solar-flare"
+   "tile": "effect:orb-solar-flare",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/worlds#scene=drawbridge",
    "title": "Little Worlds · Drawbridge",
    "family": "worlds",
-   "tile": "worlds:drawbridge"
+   "tile": "worlds:drawbridge",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/character?c=tri&mood=alert",
    "title": "Tri",
    "family": "characters",
-   "tile": "characters:tri"
+   "tile": "characters:tri",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/interactions#component=poll",
    "title": "Poll",
    "family": "interactions",
-   "tile": "interactions:poll"
+   "tile": "interactions:poll",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=spike-lime",
    "title": "Spike Lime",
    "family": "effect",
-   "tile": "effect:spike-lime"
+   "tile": "effect:spike-lime",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=converge",
    "title": "Converge",
    "family": "style",
-   "tile": "style:thinking-orbs:converge"
+   "tile": "style:thinking-orbs:converge",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=ember",
    "title": "Ember",
    "family": "effect",
-   "tile": "effect:ember"
+   "tile": "effect:ember",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=nest",
    "title": "Nest",
    "family": "style",
-   "tile": "style:thinking-orbs:nest"
+   "tile": "style:thinking-orbs:nest",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-glass-liquid",
    "title": "Glass Liquid",
    "family": "effect",
-   "tile": "effect:orb-glass-liquid"
+   "tile": "effect:orb-glass-liquid",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/bubble",
    "title": "Bubble heart",
    "family": "hearts",
-   "tile": "hearts:bubble"
+   "tile": "hearts:bubble",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=accordion",
    "title": "Accordion",
    "family": "interactions",
-   "tile": "interactions:accordion"
+   "tile": "interactions:accordion",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=chrome",
    "title": "Chrome",
    "family": "effect",
-   "tile": "effect:chrome"
+   "tile": "effect:chrome",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=stripes",
    "title": "Stripes",
    "family": "style",
-   "tile": "style:thinking-orbs:stripes"
+   "tile": "style:thinking-orbs:stripes",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=glow",
    "title": "Glow",
    "family": "effect",
-   "tile": "effect:glow"
+   "tile": "effect:glow",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=pinch",
    "title": "Pinch",
    "family": "style",
-   "tile": "style:thinking-orbs:pinch"
+   "tile": "style:thinking-orbs:pinch",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=fluid",
    "title": "Fluid",
    "family": "effect",
-   "tile": "effect:fluid"
+   "tile": "effect:fluid",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/editor#effect=orb-abalone",
    "title": "Abalone",
    "family": "effect",
-   "tile": "effect:orb-abalone"
+   "tile": "effect:orb-abalone",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=spinup",
    "title": "Spinup",
    "family": "style",
-   "tile": "style:thinking-orbs:spinup"
+   "tile": "style:thinking-orbs:spinup",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=concentric-rings",
    "title": "Ripple",
    "family": "effect",
-   "tile": "effect:concentric-rings"
+   "tile": "effect:concentric-rings",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=nova",
    "title": "Nova",
    "family": "effect",
-   "tile": "effect:nova"
+   "tile": "effect:nova",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=nested",
    "title": "Nested",
    "family": "style",
-   "tile": "style:thinking-orbs:nested"
+   "tile": "style:thinking-orbs:nested",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-ink-bloom",
    "title": "Ink Bloom",
    "family": "effect",
-   "tile": "effect:orb-ink-bloom"
+   "tile": "effect:orb-ink-bloom",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-caustics",
    "title": "Caustics",
    "family": "effect",
-   "tile": "effect:orb-caustics"
+   "tile": "effect:orb-caustics",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=plasma",
    "title": "Plasma",
    "family": "effect",
-   "tile": "effect:plasma"
+   "tile": "effect:plasma",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=action",
    "title": "Action Button",
    "family": "interactions",
-   "tile": "interactions:action"
+   "tile": "interactions:action",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=segmented",
    "title": "Segmented Control",
    "family": "interactions",
-   "tile": "interactions:segmented"
+   "tile": "interactions:segmented",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=drain",
    "title": "Drain",
    "family": "style",
-   "tile": "style:thinking-orbs:drain"
+   "tile": "style:thinking-orbs:drain",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=search",
    "title": "Expanding Search",
    "family": "interactions",
-   "tile": "interactions:search"
+   "tile": "interactions:search",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=layers",
    "title": "Layers",
    "family": "style",
-   "tile": "style:thinking-orbs:layers"
+   "tile": "style:thinking-orbs:layers",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=arms",
    "title": "Arms",
    "family": "style",
-   "tile": "style:thinking-orbs:arms"
+   "tile": "style:thinking-orbs:arms",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=gimbal",
    "title": "Gimbal",
    "family": "style",
-   "tile": "style:thinking-orbs:gimbal"
+   "tile": "style:thinking-orbs:gimbal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/prism",
    "title": "prism",
    "family": "pixel",
-   "tile": "pixel:prism"
+   "tile": "pixel:prism",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/ember",
    "title": "ember",
    "family": "pixel",
-   "tile": "pixel:ember"
+   "tile": "pixel:ember",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/hammer",
    "title": "Hammer loader",
    "family": "loaders",
-   "tile": "loaders:hammer"
+   "tile": "loaders:hammer",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/confetti",
    "title": "confetti",
    "family": "pixel",
-   "tile": "pixel:confetti"
+   "tile": "pixel:confetti",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/compass",
    "title": "Compass loader",
    "family": "loaders",
-   "tile": "loaders:compass"
+   "tile": "loaders:compass",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/oilslick",
    "title": "oilslick",
    "family": "pixel",
-   "tile": "pixel:oilslick"
+   "tile": "pixel:oilslick",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/crosstalk",
    "title": "Crosstalk loader",
    "family": "loaders",
-   "tile": "loaders:crosstalk"
+   "tile": "loaders:crosstalk",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-spectrum",
    "title": "spectrum",
    "family": "pixel",
-   "tile": "pixel:wide-spectrum"
+   "tile": "pixel:wide-spectrum",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/swell",
    "title": "Swell loader",
    "family": "loaders",
-   "tile": "loaders:swell"
+   "tile": "loaders:swell",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/dial",
    "title": "Dial loader",
    "family": "loaders",
-   "tile": "loaders:dial"
+   "tile": "loaders:dial",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/vitals",
    "title": "Vitals loader",
    "family": "loaders",
-   "tile": "loaders:vitals"
+   "tile": "loaders:vitals",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-thermal",
    "title": "thermal",
    "family": "pixel",
-   "tile": "pixel:wide-thermal"
+   "tile": "pixel:wide-thermal",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/rainfall",
    "title": "Rainfall loader",
    "family": "loaders",
-   "tile": "loaders:rainfall"
+   "tile": "loaders:rainfall",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/comet",
    "title": "comet",
    "family": "pixel",
-   "tile": "pixel:comet"
+   "tile": "pixel:comet",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/diag-loop",
    "title": "diag-loop",
    "family": "pixel",
-   "tile": "pixel:diag-loop"
+   "tile": "pixel:diag-loop",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/infinity",
    "title": "Infinity loader",
    "family": "loaders",
-   "tile": "loaders:infinity"
+   "tile": "loaders:infinity",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/typewriter",
    "title": "typewriter",
    "family": "pixel",
-   "tile": "pixel:typewriter"
+   "tile": "pixel:typewriter",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/elevator",
    "title": "Elevator loader",
    "family": "loaders",
-   "tile": "loaders:elevator"
+   "tile": "loaders:elevator",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/scan-rl",
    "title": "scan-rl",
    "family": "pixel",
-   "tile": "pixel:scan-rl"
+   "tile": "pixel:scan-rl",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/iris-out",
    "title": "iris-out",
    "family": "pixel",
-   "tile": "pixel:iris-out"
+   "tile": "pixel:iris-out",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/checker",
    "title": "checker",
    "family": "pixel",
-   "tile": "pixel:checker"
+   "tile": "pixel:checker",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/hourglass",
    "title": "hourglass",
    "family": "pixel",
-   "tile": "pixel:hourglass"
+   "tile": "pixel:hourglass",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/quad-spin",
    "title": "quad-spin",
    "family": "pixel",
-   "tile": "pixel:quad-spin"
+   "tile": "pixel:quad-spin",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/row-shift",
    "title": "Row shift",
    "family": "pixel",
-   "tile": "pixel:row-shift"
+   "tile": "pixel:row-shift",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/row-flip",
    "title": "Row flip",
    "family": "pixel",
-   "tile": "pixel:row-flip"
+   "tile": "pixel:row-flip",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/l-tl",
    "title": "l-tl",
    "family": "pixel",
-   "tile": "pixel:l-tl"
+   "tile": "pixel:l-tl",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/tl-br",
    "title": "tl-br",
    "family": "pixel",
-   "tile": "pixel:tl-br"
+   "tile": "pixel:tl-br",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/plus",
    "title": "plus",
    "family": "pixel",
-   "tile": "pixel:plus"
+   "tile": "pixel:plus",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-ripple",
    "title": "ripple",
    "family": "pixel",
-   "tile": "pixel:wide-ripple"
+   "tile": "pixel:wide-ripple",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-twinkle",
    "title": "twinkle",
    "family": "pixel",
-   "tile": "pixel:wide-twinkle"
+   "tile": "pixel:wide-twinkle",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-type",
    "title": "type",
    "family": "pixel",
-   "tile": "pixel:wide-type"
+   "tile": "pixel:wide-type",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-snake",
    "title": "snake",
    "family": "pixel",
-   "tile": "pixel:wide-snake"
+   "tile": "pixel:wide-snake",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-train",
    "title": "train",
    "family": "pixel",
-   "tile": "pixel:wide-train"
+   "tile": "pixel:wide-train",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-checkers",
    "title": "checkers",
    "family": "pixel",
-   "tile": "pixel:wide-checkers"
+   "tile": "pixel:wide-checkers",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-barberpole",
    "title": "barberpole",
    "family": "pixel",
-   "tile": "pixel:wide-barberpole"
+   "tile": "pixel:wide-barberpole",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-zipper",
    "title": "zipper",
    "family": "pixel",
-   "tile": "pixel:wide-zipper"
+   "tile": "pixel:wide-zipper",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/liftoff",
    "title": "Liftoff · a rocket launch in pixels",
    "family": "liftoff",
-   "tile": "liftoff:site"
+   "tile": "liftoff:site",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/fogglass",
    "title": "Fogged Glass",
    "family": "fogglass",
-   "tile": "fogglass:widget"
+   "tile": "fogglass:widget",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/keycaps",
    "title": "Keycaps",
    "family": "keycaps",
-   "tile": "keycaps:row"
+   "tile": "keycaps:row",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/glassforms",
    "title": "Glass Forms",
    "family": "glassforms",
-   "tile": "glassforms:drops"
+   "tile": "glassforms:drops",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/keepwell",
    "title": "Keepwell",
    "family": "keepwell",
-   "tile": "keepwell:site"
+   "tile": "keepwell:site",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/bats",
    "title": "Bats",
    "family": "bats",
-   "tile": "bats:bats"
+   "tile": "bats:bats",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/salamander",
    "title": "Salamander",
    "family": "salamander",
-   "tile": "salamander:page"
+   "tile": "salamander:page",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/tree",
    "title": "Garden Tree",
    "family": "tree",
-   "tile": "tree:cherry"
+   "tile": "tree:cherry",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/envelope",
    "title": "Envelope",
    "family": "envelope",
-   "tile": "envelope:navy"
+   "tile": "envelope:navy",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/hand#pose=pencil",
    "title": "X-Ray Hand · Pencil trick",
    "family": "hand",
-   "tile": "hand:pencil"
+   "tile": "hand:pencil",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/fluffy#character=mikan",
    "title": "Fluffy Friends · Mikan",
    "family": "fluffy",
-   "tile": "fluffy:mikan"
+   "tile": "fluffy:mikan",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/fruit#variety=watermelon",
    "title": "Fruit Jelly · Watermelon",
    "family": "fruit",
-   "tile": "fruit:watermelon"
+   "tile": "fruit:watermelon",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/carousel#effect=thanos",
    "title": "Carousel · Thanos",
    "family": "carousel",
-   "tile": "carousel:thanos"
+   "tile": "carousel:thanos",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/balls#scene=school",
    "title": "Blue School",
    "family": "balls",
-   "tile": "balls:school"
+   "tile": "balls:school",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/buttons/fireworks",
    "title": "Fireworks button",
    "family": "buttons",
-   "tile": "buttons:fireworks"
+   "tile": "buttons:fireworks",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/jelly",
    "title": "Jelly",
    "family": "jelly",
-   "tile": "jelly:pudding"
+   "tile": "jelly:pudding",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=wallpaper",
    "title": "Wallpaper",
    "family": "effect",
-   "tile": "effect:wallpaper"
+   "tile": "effect:wallpaper",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hand#pose=toss",
    "title": "X-Ray Hand · Tossing a cube",
    "family": "hand",
-   "tile": "hand:toss"
+   "tile": "hand:toss",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/fluffy#character=maru",
    "title": "Fluffy Friends · Maru",
    "family": "fluffy",
-   "tile": "fluffy:maru"
+   "tile": "fluffy:maru",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/buttons/shatter",
    "title": "Shatter button",
    "family": "buttons",
-   "tile": "buttons:shatter"
+   "tile": "buttons:shatter",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/jelly#shape=cube&flavor=raspberry",
    "title": "Jelly cube",
    "family": "jelly",
-   "tile": "jelly:cube"
+   "tile": "jelly:cube",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=abyss",
    "title": "Abyss",
    "family": "effect",
-   "tile": "effect:abyss"
+   "tile": "effect:abyss",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/crystal#shape=heart",
    "title": "Crystal Glass · Heart",
    "family": "crystal",
-   "tile": "crystal:heart"
+   "tile": "crystal:heart",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/hearts/jelly",
    "title": "Jelly heart",
    "family": "hearts",
-   "tile": "hearts:jelly"
+   "tile": "hearts:jelly",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=mesh",
    "title": "Mesh",
    "family": "effect",
-   "tile": "effect:mesh"
+   "tile": "effect:mesh",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/interactions#component=share",
    "title": "Share & Invite",
    "family": "interactions",
-   "tile": "interactions:share"
+   "tile": "interactions:share",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=vortex",
    "title": "Vortex",
    "family": "style",
-   "tile": "style:thinking-orbs:vortex"
+   "tile": "style:thinking-orbs:vortex",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=spike-purple",
    "title": "Spike Purple",
    "family": "effect",
-   "tile": "effect:spike-purple"
+   "tile": "effect:spike-purple",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/glitch",
    "title": "Glitch heart",
    "family": "hearts",
-   "tile": "hearts:glitch"
+   "tile": "hearts:glitch",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-lava-lamp",
    "title": "Lava Lamp",
    "family": "effect",
-   "tile": "effect:orb-lava-lamp"
+   "tile": "effect:orb-lava-lamp",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/raindrop",
    "title": "Raindrop heart",
    "family": "hearts",
-   "tile": "hearts:raindrop"
+   "tile": "hearts:raindrop",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=aurora",
    "title": "Aurora",
    "family": "effect",
-   "tile": "effect:aurora"
+   "tile": "effect:aurora",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/character?c=glob&mood=dance",
    "title": "Glob",
    "family": "characters",
-   "tile": "characters:glob"
+   "tile": "characters:glob",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/interactions#component=select",
    "title": "Select",
    "family": "interactions",
-   "tile": "interactions:select"
+   "tile": "interactions:select",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=sweep",
    "title": "Sweep",
    "family": "effect",
-   "tile": "effect:sweep"
+   "tile": "effect:sweep",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=sag",
    "title": "Sag",
    "family": "style",
-   "tile": "style:thinking-orbs:sag"
+   "tile": "style:thinking-orbs:sag",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-cyclone",
    "title": "Cyclone",
    "family": "effect",
-   "tile": "effect:orb-cyclone"
+   "tile": "effect:orb-cyclone",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/spiral",
    "title": "Spiral heart",
    "family": "hearts",
-   "tile": "hearts:spiral"
+   "tile": "hearts:spiral",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=popover",
    "title": "Popover Menu",
    "family": "interactions",
-   "tile": "interactions:popover"
+   "tile": "interactions:popover",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=shape",
    "title": "Shape",
    "family": "effect",
-   "tile": "effect:shape"
+   "tile": "effect:shape",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/editor#effect=orb-ferrofluid",
    "title": "Ferrofluid",
    "family": "effect",
-   "tile": "effect:orb-ferrofluid"
+   "tile": "effect:orb-ferrofluid",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/kaleidoscope",
    "title": "Kaleidoscope heart",
    "family": "hearts",
-   "tile": "hearts:kaleidoscope"
+   "tile": "hearts:kaleidoscope",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=status",
    "title": "Status Pill",
    "family": "interactions",
-   "tile": "interactions:status"
+   "tile": "interactions:status",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=progress",
    "title": "Progress Button",
    "family": "interactions",
-   "tile": "interactions:progress"
+   "tile": "interactions:progress",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=noise",
    "title": "Noise",
    "family": "style",
-   "tile": "style:thinking-orbs:noise"
+   "tile": "style:thinking-orbs:noise",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-struck-film",
    "title": "Struck Film",
    "family": "effect",
-   "tile": "effect:orb-struck-film"
+   "tile": "effect:orb-struck-film",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=particle-field",
    "title": "Particle Field",
    "family": "effect",
-   "tile": "effect:particle-field"
+   "tile": "effect:particle-field",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/interactions#component=focus",
    "title": "Focus Timer",
    "family": "interactions",
-   "tile": "interactions:focus"
+   "tile": "interactions:focus",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=coil",
    "title": "Coil",
    "family": "style",
-   "tile": "style:thinking-orbs:coil"
+   "tile": "style:thinking-orbs:coil",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=starfield",
    "title": "Starfield",
    "family": "effect",
-   "tile": "effect:starfield"
+   "tile": "effect:starfield",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=gyro",
    "title": "Gyro",
    "family": "style",
-   "tile": "style:thinking-orbs:gyro"
+   "tile": "style:thinking-orbs:gyro",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-smoke",
    "title": "Smoke Orb",
    "family": "effect",
-   "tile": "effect:orb-smoke"
+   "tile": "effect:orb-smoke",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=liquid-chrome",
    "title": "Liquid Chrome",
    "family": "effect",
-   "tile": "effect:liquid-chrome"
+   "tile": "effect:liquid-chrome",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=ratchet",
    "title": "Ratchet",
    "family": "style",
-   "tile": "style:thinking-orbs:ratchet"
+   "tile": "style:thinking-orbs:ratchet",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=magnet",
    "title": "Magnet",
    "family": "style",
-   "tile": "style:thinking-orbs:magnet"
+   "tile": "style:thinking-orbs:magnet",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=ping",
    "title": "Ping",
    "family": "style",
-   "tile": "style:thinking-orbs:ping"
+   "tile": "style:thinking-orbs:ping",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=bounce",
    "title": "Bounce",
    "family": "style",
-   "tile": "style:thinking-orbs:bounce"
+   "tile": "style:thinking-orbs:bounce",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/tide",
    "title": "Tide loader",
    "family": "loaders",
-   "tile": "loaders:tide"
+   "tile": "loaders:tide",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/halo",
    "title": "halo",
    "family": "pixel",
-   "tile": "pixel:halo"
+   "tile": "pixel:halo",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/hourglass",
    "title": "Hourglass loader",
    "family": "loaders",
-   "tile": "loaders:hourglass"
+   "tile": "loaders:hourglass",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/tally",
    "title": "Tally loader",
    "family": "loaders",
-   "tile": "loaders:tally"
+   "tile": "loaders:tally",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/rainfall",
    "title": "rainfall",
    "family": "pixel",
-   "tile": "pixel:rainfall"
+   "tile": "pixel:rainfall",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/fountain",
    "title": "Fountain loader",
    "family": "loaders",
-   "tile": "loaders:fountain"
+   "tile": "loaders:fountain",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/neon",
    "title": "neon",
    "family": "pixel",
-   "tile": "pixel:neon"
+   "tile": "pixel:neon",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/riser",
    "title": "Riser loader",
    "family": "loaders",
-   "tile": "loaders:riser"
+   "tile": "loaders:riser",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/spectrum",
    "title": "spectrum",
    "family": "pixel",
-   "tile": "pixel:spectrum"
+   "tile": "pixel:spectrum",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-aurora",
    "title": "aurora",
    "family": "pixel",
-   "tile": "pixel:wide-aurora"
+   "tile": "pixel:wide-aurora",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/skip",
    "title": "Skip loader",
    "family": "loaders",
-   "tile": "loaders:skip"
+   "tile": "loaders:skip",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-confetti",
    "title": "confetti",
    "family": "pixel",
-   "tile": "pixel:wide-confetti"
+   "tile": "pixel:wide-confetti",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/lattice",
    "title": "Lattice loader",
    "family": "loaders",
-   "tile": "loaders:lattice"
+   "tile": "loaders:lattice",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/ring-pair",
    "title": "ring-pair",
    "family": "pixel",
-   "tile": "pixel:ring-pair"
+   "tile": "pixel:ring-pair",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/cascade",
    "title": "Cascade loader",
    "family": "loaders",
-   "tile": "loaders:cascade"
+   "tile": "loaders:cascade",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/portal",
    "title": "Portal loader",
    "family": "loaders",
-   "tile": "loaders:portal"
+   "tile": "loaders:portal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/orbit",
    "title": "Orbit loader",
    "family": "loaders",
-   "tile": "loaders:orbit"
+   "tile": "loaders:orbit",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/orbit-pair",
    "title": "orbit-pair",
    "family": "pixel",
-   "tile": "pixel:orbit-pair"
+   "tile": "pixel:orbit-pair",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/plinko",
    "title": "Plinko loader",
    "family": "loaders",
-   "tile": "loaders:plinko"
+   "tile": "loaders:plinko",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/scan-lr",
    "title": "scan-lr",
    "family": "pixel",
-   "tile": "pixel:scan-lr"
+   "tile": "pixel:scan-lr",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wipe-down",
    "title": "wipe-down",
    "family": "pixel",
-   "tile": "pixel:wipe-down"
+   "tile": "pixel:wipe-down",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/x-flip",
    "title": "x-flip",
    "family": "pixel",
-   "tile": "pixel:x-flip"
+   "tile": "pixel:x-flip",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/shutter",
    "title": "shutter",
    "family": "pixel",
-   "tile": "pixel:shutter"
+   "tile": "pixel:shutter",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/blink-all",
    "title": "blink-all",
    "family": "pixel",
-   "tile": "pixel:blink-all"
+   "tile": "pixel:blink-all",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/center-ripple",
    "title": "Center ripple",
    "family": "pixel",
-   "tile": "pixel:center-ripple"
+   "tile": "pixel:center-ripple",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/static-flicker",
    "title": "Static flicker",
    "family": "pixel",
-   "tile": "pixel:static-flicker"
+   "tile": "pixel:static-flicker",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/frame",
    "title": "frame",
    "family": "pixel",
-   "tile": "pixel:frame"
+   "tile": "pixel:frame",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/left-right",
    "title": "left-right",
    "family": "pixel",
-   "tile": "pixel:left-right"
+   "tile": "pixel:left-right",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/corners",
    "title": "corners",
    "family": "pixel",
-   "tile": "pixel:corners"
+   "tile": "pixel:corners",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-bounce",
    "title": "bounce",
    "family": "pixel",
-   "tile": "pixel:wide-bounce"
+   "tile": "pixel:wide-bounce",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-scan",
    "title": "scan",
    "family": "pixel",
-   "tile": "pixel:wide-scan"
+   "tile": "pixel:wide-scan",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-helix",
    "title": "helix",
    "family": "pixel",
-   "tile": "pixel:wide-helix"
+   "tile": "pixel:wide-helix",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-collapse",
    "title": "collapse",
    "family": "pixel",
-   "tile": "pixel:wide-collapse"
+   "tile": "pixel:wide-collapse",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-accordion",
    "title": "accordion",
    "family": "pixel",
-   "tile": "pixel:wide-accordion"
+   "tile": "pixel:wide-accordion",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-domino",
    "title": "domino",
    "family": "pixel",
-   "tile": "pixel:wide-domino"
+   "tile": "pixel:wide-domino",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-morse",
    "title": "morse",
    "family": "pixel",
-   "tile": "pixel:wide-morse"
+   "tile": "pixel:wide-morse",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-gravity",
    "title": "gravity",
    "family": "pixel",
-   "tile": "pixel:wide-gravity"
+   "tile": "pixel:wide-gravity",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/starcard",
    "title": "Sea Star Card",
    "family": "starcard",
-   "tile": "starcard:star"
+   "tile": "starcard:star",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/beatglass",
    "title": "Beat Glass",
    "family": "beatglass",
-   "tile": "beatglass:widget"
+   "tile": "beatglass:widget",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/wovenpass",
    "title": "Woven Pass",
    "family": "wovenpass",
-   "tile": "wovenpass:pass"
+   "tile": "wovenpass:pass",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/sevenfold",
    "title": "Sevenfold",
    "family": "sevenfold",
-   "tile": "sevenfold:site"
+   "tile": "sevenfold:site",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/glyphblack",
    "title": "Glyph Card Black",
    "family": "glyphblack",
-   "tile": "glyphblack:glyphblack"
+   "tile": "glyphblack:glyphblack",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/tokyo",
    "title": "Tokyo Rain",
    "family": "tokyo",
-   "tile": "tokyo:rain"
+   "tile": "tokyo:rain",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/oil",
    "title": "Oil Logo",
    "family": "oil",
-   "tile": "oil:drop"
+   "tile": "oil:drop",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/cdcase",
    "title": "CD Case",
    "family": "cdcase",
-   "tile": "cdcase:tower"
+   "tile": "cdcase:tower",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/smokepill",
    "title": "Smoke Pill",
    "family": "smokepill",
-   "tile": "smokepill:smoke"
+   "tile": "smokepill:smoke",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=prompt",
    "title": "Prompt Ripple",
    "family": "interactions",
-   "tile": "interactions:prompt"
+   "tile": "interactions:prompt",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/grenade#blast=shatter",
    "title": "Heart Grenade",
    "family": "grenade",
-   "tile": "grenade:shatter"
+   "tile": "grenade:shatter",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/sticker#shine=white",
    "title": "Peel Sticker · White",
    "family": "sticker",
-   "tile": "sticker:white"
+   "tile": "sticker:white",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/goldbar",
    "title": "Gold Bar",
    "family": "goldbar",
-   "tile": "goldbar:bar"
+   "tile": "goldbar:bar",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/thunderstone/thunderstone",
    "title": "Thunderstone",
    "family": "thunderstone",
-   "tile": "thunderstone:thunderstone"
+   "tile": "thunderstone:thunderstone",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=glass-heart",
    "title": "Glass Heart",
    "family": "effect",
-   "tile": "effect:glass-heart"
+   "tile": "effect:glass-heart",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=ridge-violet",
    "title": "Ridge Violet",
    "family": "effect",
-   "tile": "effect:ridge-violet"
+   "tile": "effect:ridge-violet",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/crystal#shape=star",
    "title": "Crystal Glass · Star",
    "family": "crystal",
-   "tile": "crystal:star"
+   "tile": "crystal:star",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/sticker",
    "title": "Peel Sticker",
    "family": "sticker",
-   "tile": "sticker:phone"
+   "tile": "sticker:phone",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=glass-message",
    "title": "Glass Message",
    "family": "effect",
-   "tile": "effect:glass-message"
+   "tile": "effect:glass-message",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=ridge-indigo",
    "title": "Ridge Indigo",
    "family": "effect",
-   "tile": "effect:ridge-indigo"
+   "tile": "effect:ridge-indigo",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=group",
    "title": "Create Group",
    "family": "interactions",
-   "tile": "interactions:group"
+   "tile": "interactions:group",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/buttons/tesla",
    "title": "Tesla button",
    "family": "buttons",
-   "tile": "buttons:tesla"
+   "tile": "buttons:tesla",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/character?c=sol&mood=happy",
    "title": "Sol",
    "family": "characters",
-   "tile": "characters:sol"
+   "tile": "characters:sol",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/editor#effect=hyperspace",
    "title": "Hyperspace",
    "family": "effect",
-   "tile": "effect:hyperspace"
+   "tile": "effect:hyperspace",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/buttons/overgrow",
    "title": "Overgrow button",
    "family": "buttons",
-   "tile": "buttons:overgrow"
+   "tile": "buttons:overgrow",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=grain",
    "title": "Grain",
    "family": "effect",
-   "tile": "effect:grain"
+   "tile": "effect:grain",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=meeting",
    "title": "Schedule Meeting",
    "family": "interactions",
-   "tile": "interactions:meeting"
+   "tile": "interactions:meeting",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=band",
    "title": "Band",
    "family": "style",
-   "tile": "style:thinking-orbs:band"
+   "tile": "style:thinking-orbs:band",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=filament",
    "title": "Filament",
    "family": "effect",
-   "tile": "effect:filament"
+   "tile": "effect:filament",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/character?c=quad&mood=nod",
    "title": "Quad",
    "family": "characters",
-   "tile": "characters:quad"
+   "tile": "characters:quad",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/interactions#component=password",
    "title": "Password Field",
    "family": "interactions",
-   "tile": "interactions:password"
+   "tile": "interactions:password",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-abyss",
    "title": "Abyss Orb",
    "family": "effect",
-   "tile": "effect:orb-abyss"
+   "tile": "effect:orb-abyss",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/lightning",
    "title": "Lightning heart",
    "family": "hearts",
-   "tile": "hearts:lightning"
+   "tile": "hearts:lightning",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=molten",
    "title": "Molten",
    "family": "effect",
-   "tile": "effect:molten"
+   "tile": "effect:molten",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=duotone",
    "title": "Duotone",
    "family": "effect",
-   "tile": "effect:duotone"
+   "tile": "effect:duotone",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=terminator",
    "title": "Terminator",
    "family": "style",
-   "tile": "style:thinking-orbs:terminator"
+   "tile": "style:thinking-orbs:terminator",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=loading-data",
    "title": "Loading Data",
    "family": "effect",
-   "tile": "effect:loading-data"
+   "tile": "effect:loading-data",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/editor#effect=orb-nebula",
    "title": "Nebula Orb",
    "family": "effect",
-   "tile": "effect:orb-nebula"
+   "tile": "effect:orb-nebula",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/reel",
    "title": "Reel heart",
    "family": "hearts",
-   "tile": "hearts:reel"
+   "tile": "hearts:reel",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=copy",
    "title": "Copy Button",
    "family": "interactions",
-   "tile": "interactions:copy"
+   "tile": "interactions:copy",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=wave",
    "title": "Wave",
    "family": "effect",
-   "tile": "effect:wave"
+   "tile": "effect:wave",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-nacre",
    "title": "Nacre",
    "family": "effect",
-   "tile": "effect:orb-nacre"
+   "tile": "effect:orb-nacre",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=spot",
    "title": "Spot",
    "family": "style",
-   "tile": "style:thinking-orbs:spot"
+   "tile": "style:thinking-orbs:spot",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=toggle",
    "title": "Toggle Action",
    "family": "interactions",
-   "tile": "interactions:toggle"
+   "tile": "interactions:toggle",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=spinning-earth",
    "title": "Earth",
    "family": "effect",
-   "tile": "effect:spinning-earth"
+   "tile": "effect:spinning-earth",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=invite",
    "title": "Invite Field",
    "family": "interactions",
-   "tile": "interactions:invite"
+   "tile": "interactions:invite",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=wave",
    "title": "Wave",
    "family": "style",
-   "tile": "style:thinking-orbs:wave"
+   "tile": "style:thinking-orbs:wave",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-temper",
    "title": "Temper",
    "family": "effect",
-   "tile": "effect:orb-temper"
+   "tile": "effect:orb-temper",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-obsidian",
    "title": "Obsidian",
    "family": "effect",
-   "tile": "effect:orb-obsidian"
+   "tile": "effect:orb-obsidian",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=fractal-clouds",
    "title": "Fractal Clouds",
    "family": "effect",
-   "tile": "effect:fractal-clouds"
+   "tile": "effect:fractal-clouds",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=toast",
    "title": "Toast",
    "family": "interactions",
-   "tile": "interactions:toast"
+   "tile": "interactions:toast",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=cube",
    "title": "Cube",
    "family": "style",
-   "tile": "style:thinking-orbs:cube"
+   "tile": "style:thinking-orbs:cube",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=funnel",
    "title": "Funnel",
    "family": "style",
-   "tile": "style:thinking-orbs:funnel"
+   "tile": "style:thinking-orbs:funnel",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=ribbon",
    "title": "Ribbon",
    "family": "style",
-   "tile": "style:thinking-orbs:ribbon"
+   "tile": "style:thinking-orbs:ribbon",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=crystal",
    "title": "Crystal",
    "family": "style",
-   "tile": "style:thinking-orbs:crystal"
+   "tile": "style:thinking-orbs:crystal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=chase",
    "title": "Chase",
    "family": "style",
-   "tile": "style:thinking-orbs:chase"
+   "tile": "style:thinking-orbs:chase",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/chomp",
    "title": "Chomp loader",
    "family": "loaders",
-   "tile": "loaders:chomp"
+   "tile": "loaders:chomp",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/footsteps",
    "title": "Footsteps loader",
    "family": "loaders",
-   "tile": "loaders:footsteps"
+   "tile": "loaders:footsteps",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/pogo",
    "title": "Pogo loader",
    "family": "loaders",
-   "tile": "loaders:pogo"
+   "tile": "loaders:pogo",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/plasma",
    "title": "plasma",
    "family": "pixel",
-   "tile": "pixel:plasma"
+   "tile": "pixel:plasma",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/dominoes",
    "title": "Dominoes loader",
    "family": "loaders",
-   "tile": "loaders:dominoes"
+   "tile": "loaders:dominoes",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/cradle",
    "title": "Cradle loader",
    "family": "loaders",
-   "tile": "loaders:cradle"
+   "tile": "loaders:cradle",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/chroma",
    "title": "chroma",
    "family": "pixel",
-   "tile": "pixel:chroma"
+   "tile": "pixel:chroma",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/constellation",
    "title": "Constellation loader",
    "family": "loaders",
-   "tile": "loaders:constellation"
+   "tile": "loaders:constellation",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/vortex",
    "title": "vortex",
    "family": "pixel",
-   "tile": "pixel:vortex"
+   "tile": "pixel:vortex",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/ratchet",
    "title": "Ratchet loader",
    "family": "loaders",
-   "tile": "loaders:ratchet"
+   "tile": "loaders:ratchet",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/fan",
    "title": "Fan loader",
    "family": "loaders",
-   "tile": "loaders:fan"
+   "tile": "loaders:fan",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-embers",
    "title": "embers",
    "family": "pixel",
-   "tile": "pixel:wide-embers"
+   "tile": "pixel:wide-embers",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/spark",
    "title": "Spark loader",
    "family": "loaders",
-   "tile": "loaders:spark"
+   "tile": "loaders:spark",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-candy",
    "title": "candy",
    "family": "pixel",
-   "tile": "pixel:wide-candy"
+   "tile": "pixel:wide-candy",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/sonar",
    "title": "Sonar loader",
    "family": "loaders",
-   "tile": "loaders:sonar"
+   "tile": "loaders:sonar",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/bounce-h",
    "title": "bounce-h",
    "family": "pixel",
-   "tile": "pixel:bounce-h"
+   "tile": "pixel:bounce-h",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/snake",
    "title": "snake",
    "family": "pixel",
-   "tile": "pixel:snake"
+   "tile": "pixel:snake",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/hop",
    "title": "Hop loader",
    "family": "loaders",
-   "tile": "loaders:hop"
+   "tile": "loaders:hop",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/abacus",
    "title": "Abacus loader",
    "family": "loaders",
-   "tile": "loaders:abacus"
+   "tile": "loaders:abacus",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/scan-bt",
    "title": "scan-bt",
    "family": "pixel",
-   "tile": "pixel:scan-bt"
+   "tile": "pixel:scan-bt",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wipe-right",
    "title": "wipe-right",
    "family": "pixel",
-   "tile": "pixel:wipe-right"
+   "tile": "pixel:wipe-right",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/iris-bounce",
    "title": "iris-bounce",
    "family": "pixel",
-   "tile": "pixel:iris-bounce"
+   "tile": "pixel:iris-bounce",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/fill-drain",
    "title": "fill-drain",
    "family": "pixel",
-   "tile": "pixel:fill-drain"
+   "tile": "pixel:fill-drain",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/heartbeat",
    "title": "heartbeat",
    "family": "pixel",
-   "tile": "pixel:heartbeat"
+   "tile": "pixel:heartbeat",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/perimeter-chase",
    "title": "Perimeter chase",
    "family": "pixel",
-   "tile": "pixel:perimeter-chase"
+   "tile": "pixel:perimeter-chase",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/spiral-inward",
    "title": "Spiral inward",
    "family": "pixel",
-   "tile": "pixel:spiral-inward"
+   "tile": "pixel:spiral-inward",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/snake-trail",
    "title": "Snake trail",
    "family": "pixel",
-   "tile": "pixel:snake-trail"
+   "tile": "pixel:snake-trail",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/l-left",
    "title": "l-left",
    "family": "pixel",
-   "tile": "pixel:l-left"
+   "tile": "pixel:l-left",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/striangle",
    "title": "striangle",
    "family": "pixel",
-   "tile": "pixel:striangle"
+   "tile": "pixel:striangle",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-sweep",
    "title": "sweep",
    "family": "pixel",
-   "tile": "pixel:wide-sweep"
+   "tile": "pixel:wide-sweep",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-wave",
    "title": "wave",
    "family": "pixel",
-   "tile": "pixel:wide-wave"
+   "tile": "pixel:wide-wave",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-converge",
    "title": "converge",
    "family": "pixel",
-   "tile": "pixel:wide-converge"
+   "tile": "pixel:wide-converge",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-meter",
    "title": "meter",
    "family": "pixel",
-   "tile": "pixel:wide-meter"
+   "tile": "pixel:wide-meter",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-static",
    "title": "static",
    "family": "pixel",
-   "tile": "pixel:wide-static"
+   "tile": "pixel:wide-static",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-vortex",
    "title": "vortex",
    "family": "pixel",
-   "tile": "pixel:wide-vortex"
+   "tile": "pixel:wide-vortex",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-shockwave",
    "title": "shockwave",
    "family": "pixel",
-   "tile": "pixel:wide-shockwave"
+   "tile": "pixel:wide-shockwave",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-dissolve",
    "title": "dissolve",
    "family": "pixel",
-   "tile": "pixel:wide-dissolve"
+   "tile": "pixel:wide-dissolve",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-magnet",
    "title": "magnet",
    "family": "pixel",
-   "tile": "pixel:wide-magnet"
+   "tile": "pixel:wide-magnet",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/dotcard",
    "title": "Dot Card",
    "family": "dotcard",
-   "tile": "dotcard:flow"
+   "tile": "dotcard:flow",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/capsules",
    "title": "Capsule States",
    "family": "capsules",
-   "tile": "capsules:stack"
+   "tile": "capsules:stack",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/eventpass",
    "title": "Event Pass",
    "family": "eventpass",
-   "tile": "eventpass:pass"
+   "tile": "eventpass:pass",
+   "webStatus": "web",
+   "evidence": "export offers standalone HTML or plain files"
   },
   {
    "href": "/overfield",
    "title": "Overfield",
    "family": "overfield",
-   "tile": "overfield:site"
+   "tile": "overfield:site",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/glyphblue",
    "title": "Glyph Card Blue",
    "family": "glyphblue",
-   "tile": "glyphblue:glyphblue"
+   "tile": "glyphblue:glyphblue",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/frost",
    "title": "Frost Window",
    "family": "frost",
-   "tile": "frost:glass"
+   "tile": "frost:glass",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/pond",
    "title": "Duck Pond",
    "family": "pond",
-   "tile": "pond:ducks"
+   "tile": "pond:ducks",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/akane",
    "title": "Akane · website hero",
    "family": "akane",
-   "tile": "akane:akane"
+   "tile": "akane:akane",
+   "webStatus": "website-unverified",
+   "evidence": "full-page site; no export controls visible"
   },
   {
    "href": "/stamp",
    "title": "Stamp · approve or reject",
    "family": "stamp",
-   "tile": "stamp:stamp"
+   "tile": "stamp:stamp",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/worlds",
    "title": "Little Worlds · Launch Site",
    "family": "worlds",
-   "tile": "worlds:launch"
+   "tile": "worlds:launch",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/tv#set=cherry",
    "title": "Retro TV",
    "family": "retrotv",
-   "tile": "retrotv:cherry"
+   "tile": "retrotv:cherry",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/bloom#effect=hearts",
    "title": "Bloom Text · Hearts",
    "family": "bloom",
-   "tile": "bloom:hearts"
+   "tile": "bloom:hearts",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/text#effect=thermal",
    "title": "Text Effects · Thermal",
    "family": "textfx",
-   "tile": "textfx:thermal"
+   "tile": "textfx:thermal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/layers",
    "title": "Layered Text",
    "family": "layers",
-   "tile": "layers:mosca"
+   "tile": "layers:mosca",
+   "webStatus": "image-output",
+   "evidence": "outputs a GIF or PNG, not code"
   },
   {
    "href": "/liquid/orb",
    "title": "Liquid Orb",
    "family": "liquid",
-   "tile": "liquid:orb"
+   "tile": "liquid:orb",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/lumen",
    "title": "Lumen",
    "family": "lumen",
-   "tile": "lumen:split"
+   "tile": "lumen:split",
+   "webStatus": "web",
+   "evidence": "page title lists Web among its platforms"
   },
   {
    "href": "/editor#effect=thinking-orbs&style=breathe",
    "title": "Breathe",
    "family": "style",
-   "tile": "style:thinking-orbs:breathe"
+   "tile": "style:thinking-orbs:breathe",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-magenta",
    "title": "Magenta",
    "family": "effect",
-   "tile": "effect:orb-magenta"
+   "tile": "effect:orb-magenta",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/worlds#scene=lighthouse",
    "title": "Little Worlds · Lighthouse",
    "family": "worlds",
-   "tile": "worlds:lighthouse"
+   "tile": "worlds:lighthouse",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/tv#set=classic",
    "title": "Retro computer",
    "family": "retrotv",
-   "tile": "retrotv:classic"
+   "tile": "retrotv:classic",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/hovercard#effect=liquid&liquidRefract=1.6&liquidSpecular=1.4",
    "title": "Hover Card · Liquid",
    "family": "hovercard",
-   "tile": "hovercard:liquid"
+   "tile": "hovercard:liquid",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=rings",
    "title": "Rings",
    "family": "style",
-   "tile": "style:thinking-orbs:rings"
+   "tile": "style:thinking-orbs:rings",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-drop",
    "title": "Drop",
    "family": "effect",
-   "tile": "effect:orb-drop"
+   "tile": "effect:orb-drop",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/worlds#scene=railway",
    "title": "Little Worlds · Mountain Railway",
    "family": "worlds",
-   "tile": "worlds:railway"
+   "tile": "worlds:railway",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/bloom#effect=butterflies",
    "title": "Bloom Text · Butterflies",
    "family": "bloom",
-   "tile": "bloom:butterflies"
+   "tile": "bloom:butterflies",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=twinkle",
    "title": "Twinkle",
    "family": "style",
-   "tile": "style:thinking-orbs:twinkle"
+   "tile": "style:thinking-orbs:twinkle",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-ember",
    "title": "Ember Orb",
    "family": "effect",
-   "tile": "effect:orb-ember"
+   "tile": "effect:orb-ember",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/worlds#scene=funfair",
    "title": "Little Worlds · Funfair",
    "family": "worlds",
-   "tile": "worlds:funfair"
+   "tile": "worlds:funfair",
+   "webStatus": "web",
+   "evidence": "page shows HTML or a custom-element snippet"
   },
   {
    "href": "/character?c=fleur&mood=shy",
    "title": "Fleur",
    "family": "characters",
-   "tile": "characters:fleur"
+   "tile": "characters:fleur",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/editor#effect=cloth",
    "title": "Cloth",
    "family": "effect",
-   "tile": "effect:cloth"
+   "tile": "effect:cloth",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/buttons/swarm",
    "title": "Swarm button",
    "family": "buttons",
-   "tile": "buttons:swarm"
+   "tile": "buttons:swarm",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=spike-aqua",
    "title": "Spike Aqua",
    "family": "effect",
-   "tile": "effect:spike-aqua"
+   "tile": "effect:spike-aqua",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=popcorn",
    "title": "Popcorn",
    "family": "style",
-   "tile": "style:thinking-orbs:popcorn"
+   "tile": "style:thinking-orbs:popcorn",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-prism",
    "title": "Prism",
    "family": "effect",
-   "tile": "effect:orb-prism"
+   "tile": "effect:orb-prism",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/bloom",
    "title": "Bloom heart",
    "family": "hearts",
-   "tile": "hearts:bloom"
+   "tile": "hearts:bloom",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=mycelium",
    "title": "Mycelium",
    "family": "effect",
-   "tile": "effect:mycelium"
+   "tile": "effect:mycelium",
+   "webStatus": "native-only",
+   "evidence": "export is an Xcode project"
   },
   {
    "href": "/character?c=ghost&mood=scan",
    "title": "Ghost",
    "family": "characters",
-   "tile": "characters:ghost"
+   "tile": "characters:ghost",
+   "webStatus": "native-only",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native"
+   ]
   },
   {
    "href": "/interactions#component=switch",
    "title": "Switch + Disclosure",
    "family": "interactions",
-   "tile": "interactions:switch"
+   "tile": "interactions:switch",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=smoke",
    "title": "Smoke",
    "family": "effect",
-   "tile": "effect:smoke"
+   "tile": "effect:smoke",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-pyre",
    "title": "Pyre",
    "family": "effect",
-   "tile": "effect:orb-pyre"
+   "tile": "effect:orb-pyre",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/hearts/echo",
    "title": "Echo heart",
    "family": "hearts",
-   "tile": "hearts:echo"
+   "tile": "hearts:echo",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=tabbar",
    "title": "Tab Bar",
    "family": "interactions",
-   "tile": "interactions:tabbar"
+   "tile": "interactions:tabbar",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=halo",
    "title": "Halo",
    "family": "effect",
-   "tile": "effect:halo"
+   "tile": "effect:halo",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=rock",
    "title": "Rock",
    "family": "style",
-   "tile": "style:thinking-orbs:rock"
+   "tile": "style:thinking-orbs:rock",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=glass-orb",
    "title": "Glass Orb",
    "family": "effect",
-   "tile": "effect:glass-orb"
+   "tile": "effect:glass-orb",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=peaks",
    "title": "Peaks",
    "family": "effect",
-   "tile": "effect:peaks"
+   "tile": "effect:peaks",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-soap-film",
    "title": "Soap Film",
    "family": "effect",
-   "tile": "effect:orb-soap-film"
+   "tile": "effect:orb-soap-film",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=stepper",
    "title": "Quantity Stepper",
    "family": "interactions",
-   "tile": "interactions:stepper"
+   "tile": "interactions:stepper",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=burst",
    "title": "Burst",
    "family": "style",
-   "tile": "style:thinking-orbs:burst"
+   "tile": "style:thinking-orbs:burst",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=dots",
    "title": "Dots",
    "family": "effect",
-   "tile": "effect:dots"
+   "tile": "effect:dots",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=hold",
    "title": "Hold to Confirm",
    "family": "interactions",
-   "tile": "interactions:hold"
+   "tile": "interactions:hold",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=grid",
    "title": "Grid",
    "family": "style",
-   "tile": "style:thinking-orbs:grid"
+   "tile": "style:thinking-orbs:grid",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=orb-liquid-metal",
    "title": "Liquid Metal",
    "family": "effect",
-   "tile": "effect:orb-liquid-metal"
+   "tile": "effect:orb-liquid-metal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=ink-smoke",
    "title": "Ink Smoke",
    "family": "effect",
-   "tile": "effect:ink-smoke"
+   "tile": "effect:ink-smoke",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=tide",
    "title": "Tide",
    "family": "style",
-   "tile": "style:thinking-orbs:tide"
+   "tile": "style:thinking-orbs:tide",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/interactions#component=code",
    "title": "Code Input",
    "family": "interactions",
-   "tile": "interactions:code"
+   "tile": "interactions:code",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=rain",
    "title": "Rain",
    "family": "style",
-   "tile": "style:thinking-orbs:rain"
+   "tile": "style:thinking-orbs:rain",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/editor#effect=thinking-orbs&style=wedge",
    "title": "Wedge",
    "family": "style",
-   "tile": "style:thinking-orbs:wedge"
+   "tile": "style:thinking-orbs:wedge",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/new",
    "title": "Draw your own",
    "family": "pixel",
-   "tile": "pixel:new"
+   "tile": "pixel:new",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/aurora",
    "title": "aurora",
    "family": "pixel",
-   "tile": "pixel:aurora"
+   "tile": "pixel:aurora",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/candy",
    "title": "candy",
    "family": "pixel",
-   "tile": "pixel:candy"
+   "tile": "pixel:candy",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/thermal",
    "title": "thermal",
    "family": "pixel",
-   "tile": "pixel:thermal"
+   "tile": "pixel:thermal",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/yo-yo",
    "title": "Yo-yo loader",
    "family": "loaders",
-   "tile": "loaders:yo-yo"
+   "tile": "loaders:yo-yo",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/signal",
    "title": "signal",
    "family": "pixel",
-   "tile": "pixel:signal"
+   "tile": "pixel:signal",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/belt",
    "title": "Belt loader",
    "family": "loaders",
-   "tile": "loaders:belt"
+   "tile": "loaders:belt",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-rainbow-scroll",
    "title": "rainbow scroll",
    "family": "pixel",
-   "tile": "pixel:wide-rainbow-scroll"
+   "tile": "pixel:wide-rainbow-scroll",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-chromatic",
    "title": "chromatic",
    "family": "pixel",
-   "tile": "pixel:wide-chromatic"
+   "tile": "pixel:wide-chromatic",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-plasma",
    "title": "plasma",
    "family": "pixel",
-   "tile": "pixel:wide-plasma"
+   "tile": "pixel:wide-plasma",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/spiral",
    "title": "Spiral loader",
    "family": "loaders",
-   "tile": "loaders:spiral"
+   "tile": "loaders:spiral",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/wide-prism",
    "title": "prism",
    "family": "pixel",
-   "tile": "pixel:wide-prism"
+   "tile": "pixel:wide-prism",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/loaders/signal",
    "title": "Signal loader",
    "family": "loaders",
-   "tile": "loaders:signal"
+   "tile": "loaders:signal",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/loaders/metronome",
    "title": "Metronome loader",
    "family": "loaders",
-   "tile": "loaders:metronome"
+   "tile": "loaders:metronome",
+   "webStatus": "web",
+   "evidence": "platform tabs: iOS · SwiftUI, React Native, Web",
+   "platforms": [
+    "iOS · SwiftUI",
+    "React Native",
+    "Web"
+   ]
   },
   {
    "href": "/pixel/bounce-v",
    "title": "bounce-v",
    "family": "pixel",
-   "tile": "pixel:bounce-v"
+   "tile": "pixel:bounce-v",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/radar",
    "title": "radar",
    "family": "pixel",
-   "tile": "pixel:radar"
+   "tile": "pixel:radar",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/scan-tb",
    "title": "scan-tb",
    "family": "pixel",
-   "tile": "pixel:scan-tb"
+   "tile": "pixel:scan-tb",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/scan-bounce",
    "title": "scan-bounce",
    "family": "pixel",
-   "tile": "pixel:scan-bounce"
+   "tile": "pixel:scan-bounce",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/iris-in",
    "title": "iris-in",
    "family": "pixel",
-   "tile": "pixel:iris-in"
+   "tile": "pixel:iris-in",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/plus-to-x",
    "title": "plus-to-x",
    "family": "pixel",
-   "tile": "pixel:plus-to-x"
+   "tile": "pixel:plus-to-x",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/edges-cw",
    "title": "edges-cw",
    "family": "pixel",
-   "tile": "pixel:edges-cw"
+   "tile": "pixel:edges-cw",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/diagonal-wave",
    "title": "Diagonal wave",
    "family": "pixel",
-   "tile": "pixel:diagonal-wave"
+   "tile": "pixel:diagonal-wave",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/column-bounce",
    "title": "Column bounce",
    "family": "pixel",
-   "tile": "pixel:column-bounce"
+   "tile": "pixel:column-bounce",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/unison-breathe",
    "title": "Unison breathe",
    "family": "pixel",
-   "tile": "pixel:unison-breathe"
+   "tile": "pixel:unison-breathe",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/triangle",
    "title": "triangle",
    "family": "pixel",
-   "tile": "pixel:triangle"
+   "tile": "pixel:triangle",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wave-rl",
    "title": "wave-rl",
    "family": "pixel",
-   "tile": "pixel:wave-rl"
+   "tile": "pixel:wave-rl",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/spiral",
    "title": "spiral",
    "family": "pixel",
-   "tile": "pixel:spiral"
+   "tile": "pixel:spiral",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-rain",
    "title": "rain",
    "family": "pixel",
-   "tile": "pixel:wide-rain"
+   "tile": "pixel:wide-rain",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-ladder",
    "title": "ladder",
    "family": "pixel",
-   "tile": "pixel:wide-ladder"
+   "tile": "pixel:wide-ladder",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-comb",
    "title": "comb",
    "family": "pixel",
-   "tile": "pixel:wide-comb"
+   "tile": "pixel:wide-comb",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-pendulum",
    "title": "pendulum",
    "family": "pixel",
-   "tile": "pixel:wide-pendulum"
+   "tile": "pixel:wide-pendulum",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-interlace",
    "title": "interlace",
    "family": "pixel",
-   "tile": "pixel:wide-interlace"
+   "tile": "pixel:wide-interlace",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-caterpillar",
    "title": "caterpillar",
    "family": "pixel",
-   "tile": "pixel:wide-caterpillar"
+   "tile": "pixel:wide-caterpillar",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   },
   {
    "href": "/pixel/wide-lissajous",
    "title": "lissajous",
    "family": "pixel",
-   "tile": "pixel:wide-lissajous"
+   "tile": "pixel:wide-lissajous",
+   "webStatus": "pixel-frames",
+   "evidence": "pixel pattern editor; code gated behind sign-in"
   }
- ]
+ ],
+ "webStatusCounts": {
+  "web": 243,
+  "pixel-frames": 108,
+  "native-only": 17,
+  "website-unverified": 3,
+  "image-output": 1
+ },
+ "webStatusRules": "Ordered: (1) platform tabs on the item page; (2) HTML or custom-element code shown; (3) /pixel/ pages; (4) export labels read from the page; (5) page title; (6) otherwise unverified. Read from rendered pages on 2026-12-11; effect code was not read."
 }

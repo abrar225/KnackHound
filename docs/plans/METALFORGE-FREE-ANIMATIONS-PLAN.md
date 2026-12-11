@@ -1,6 +1,6 @@
 # Plan: bring the MetalForge free animations into the Motion Playbook
 
-Status: draft for approval. No implementation has started. As of 2026-12-11 Gate 1 is measured (372 items) and Gate 2 rests on an unwritten owner statement. Gate 3 decisions are open.
+Status: draft for approval. No implementation has started. As of 2026-12-11 Gate 1 is measured (372 items, platform status read for all), granularity is decided (parametric entries with presets), and Gate 2 rests on an unwritten owner statement. Source access and the 18 non-web items are open.
 Source: https://metalforge.xyz/?category=free (the request says 371 free animations).
 
 ## 0. What is verified and what is not
@@ -31,7 +31,19 @@ Only the public pages were read (home, `/effects`, `/terms`, `/pricing`, `/priva
 - Loading `?category=free` in a browser and scrolling to the end shows **372 tiles, all distinct**, not 371. The unfiltered home page shows 235 tiles, 127 of them free, so the free category is a different, larger list. The 372 are committed as `docs/plans/metalforge-free-listing-2026-12-11.json` (tile metadata only: title, link, family; no effect code, prompts or media). Either one item was added after the 371 count was taken, or one tile is not an animation. Reconcile before building.
 - The sitemap lists 381 URLs (4 are site pages), so it does not match the tile count and cannot serve as the denominator.
 - The 372 fall into 65 families. Five families hold most of them: `pixel` 108, `effect` 66, `style` 38, `loaders` 37, `interactions` 25. About three quarters of the list are small variants of a few designs (for example LED-matrix loader patterns and "thinking orb" styles). One parametric entry with presets may serve them better than 372 separate entries. That is a Gate 3 decision.
-- The product is described as "Shaders for SwiftUI, React Native & Web" with three platform tabs, and item pages render in the browser. Platform support per item has NOT been read yet. Items that exist only for SwiftUI or React Native cannot run in a web-only Playbook. Reading it needs one browser load per item (372 loads) and is a separate step that needs approval.
+- The product is "Shaders for SwiftUI, React Native & Web". Every item page was read (372 pages, no errors, no effect code read) and each item classified by ordered, recorded rules (`webStatusRules` in the snapshot):
+
+| Web status | Items | Meaning |
+| --- | --- | --- |
+| `web` | 243 | The page lists a Web target, or shows HTML or a custom element, or offers standalone HTML or plain files |
+| `pixel-frames` | 108 | Pixel-pattern loaders. They render in the browser, but their code is behind a sign-in |
+| `native-only` | 17 | SwiftUI and React Native only (8 are the `characters` family), or an Xcode project export |
+| `website-unverified` | 3 | `/velde`, `/meadow`, `/akane`: full-page sites with no export controls visible |
+| `image-output` | 1 | `/layers`: outputs a GIF or PNG, not code |
+
+So up to 354 of 372 can become web entries, and 18 need a decision (17 native-only plus the image-output item). The three unverified sites need a closer look.
+
+- Code access differs by item. Many pages show a Code tab, the pixel pages say "Sign in to get the code", and some features carry a "PRO" label. Scraping rendered pages is therefore a poor way to get accurate source. The owner's MetalForge source repository, or an export, is the right input for Phase 3.
 
 **Rights (Gate 2): the published terms forbid this.** The Terms of Use (marked "Draft", last updated 2026-11-19) say the shader templates remain MetalForge's property, and grant a licence to ship generated code inside the user's own applications. They then say the user may not:
 
