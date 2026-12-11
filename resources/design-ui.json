@@ -434,5 +434,18 @@
     "tags": ["react", "design-system", "components", "agent-plugin", "accessibility"],
     "verification": "Home page and repository README read; MIT license confirmed.",
     "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "metalforge",
+    "name": "MetalForge",
+    "url": "https://metalforge.xyz/",
+    "type": "component-library",
+    "pricing": "freemium",
+    "license": "Proprietary; effects belong to MetalForge, linked only. See metalforge.xyz/terms",
+    "description": "Shader effects and animated UI components for SwiftUI, React Native and the web, with a live editor, a free tier and its own MCP server.",
+    "why": "A large source of ready animation and shader effects. Open the effect's page on MetalForge to preview it and take the code under their terms, or use their MCP from an agent.",
+    "tags": ["animation", "shaders", "swiftui", "react-native", "web", "components", "mcp"],
+    "verification": "Home page, effect pages and Terms of Use read on 2026-12-11. The Terms bar publishing or bulk-exporting the code, so it is linked only.",
+    "verifiedAt": "2026-12-11"
   }
 ]

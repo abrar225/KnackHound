@@ -2,7 +2,7 @@
 
 Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run `npm run build:registry && npm run docs`.
 
-186 developer resources across 12 categories. These are links and references, not vendored code.
+187 developer resources across 12 categories. These are links and references, not vendored code.
 
 | Category | Entries |
 | :--- | ---: |
@@ -11,7 +11,7 @@ Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run
 | [Architecture, Code Quality & Dead Code](#architecture-code-quality) `architecture-code-quality` | 19 |
 | [Automation, Scraping & Leads](#automation-scraping) `automation-scraping` | 14 |
 | [Backend, Databases & Data](#backend-data) `backend-data` | 18 |
-| [Design, UI & Motion](#design-ui) `design-ui` | 36 |
+| [Design, UI & Motion](#design-ui) `design-ui` | 37 |
 | [Frontend Platform & Performance](#frontend) `frontend` | 20 |
 | [Learning & Reference](#learning-reference) `learning-reference` | 6 |
 | [Media, Video & Generative Art](#media-video) `media-video` | 12 |
@@ -186,6 +186,7 @@ Source file: `resources/design-ui.json`
 | [Tweakit](https://tweakit.ai/en/) | asset-library | freemium | per Tweakit terms; check before reuse | Customizable animated buttons, progress indicators, galleries and interactive backgrounds downloadable as code, plus free stock images and GIFs. |
 | [DesignBookmark Motion](https://designbookmark.com/motion) | component-library | freemium | per DesignBookmark terms; linked only | Animated UI components, each with a prompt to paste into Claude or Codex to rebuild it in your stack; some components are Pro only. |
 | [Echo UI](https://echo-ui.com/) | design-system | free | MIT | Tactile React component library and design system with an agent plugin for Claude, Codex and ChatGPT, accessible to WCAG 2.2 AA. Source: github.com/NourMtir0722/echo-ui. |
+| [MetalForge](https://metalforge.xyz/) | component-library | freemium | Proprietary; effects belong to MetalForge, linked only. See metalforge.xyz/terms | Shader effects and animated UI components for SwiftUI, React Native and the web, with a live editor, a free tier and its own MCP server. |
 
 <a id="frontend"></a>
 

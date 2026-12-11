@@ -1,7 +1,7 @@
 {
   "name": "knackhound",
   "version": "0.0.1",
-  "description": "The right skill for every AI agent task: a skill router and MCP server with hybrid search over 3,139 deliverable skills (368 curated, 2,824 verified community), 186 resources and the Motion Playbook. Says so when nothing fits.",
+  "description": "The right skill for every AI agent task: a skill router and MCP server with hybrid search over 3,139 deliverable skills (368 curated, 2,824 verified community), 187 resources and the Motion Playbook. Says so when nothing fits.",
   "main": "bin/knackhound.js",
   "files": [
     "bin/",
