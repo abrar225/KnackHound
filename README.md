@@ -1,11 +1,6 @@
-<p align="center">
-  <a href="https://knackhound.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
-      <img src="docs/assets/logo-light.svg" alt="KnackHound" height="64">
-    </picture>
-  </a>
-</p>
+<img src=".github/project-cover.svg" width="100%" alt="KnackHound · Find the right skill for the next step of an agent task.">
+
+[Find a skill](https://knackhound.online/) · [Benchmarks](docs/BENCHMARKS.md) · [Catalog](catalog/) · [CLI](bin/)
 
 <h3 align="center">Your agent’s nose for the right skill.</h3>
 
