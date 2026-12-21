@@ -1,0 +1,556 @@
+{
+  "ba7cb3f7-9073-4ad5-ade5-1baf9b847e48": {
+    "category": "research",
+    "accept": [
+      "scientific-brainstorming",
+      "socratic-tutor"
+    ],
+    "action": "Connect reasoning tools to one worked example and test the conclusion."
+  },
+  "3daff393-058a-4302-9add-4388297c4b6a": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Check recent AI work by date and distinguish trends from anecdotes."
+  },
+  "ddaae4b0-dadb-4d0b-85ee-792173241d76": {
+    "category": "research",
+    "accept": [
+      "scientific-db-pubmed-database",
+      "pubmed-help",
+      "scientific-db-openalex-database",
+      "deep-research"
+    ],
+    "action": "Verify nutrient guidance and separate study evidence from individual advice."
+  },
+  "cbb78231-43ce-43a1-95af-56aab667296f": {
+    "category": "research",
+    "accept": [
+      "research",
+      "deep-research",
+      "scientific-thinking-literature-review",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Compare recent reviews and qualify consensus and uncertainty."
+  },
+  "b12cd19f-3245-4795-9b2f-f317f5629005": {
+    "category": "research",
+    "accept": [],
+    "action": "Clarify conflicting counts and verify the language origins."
+  },
+  "2cb52ae8-e35c-47b0-be60-5c92d6775173": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Use a mechanism and supporting evidence for natural selection."
+  },
+  "21a98ef9-f00d-4400-9521-b7be04b9ad5d": {
+    "category": "research",
+    "accept": [
+      "research",
+      "deep-research",
+      "evaluate-sources"
+    ],
+    "action": "Verify period primary sources and compare independent accounts."
+  },
+  "6c9ce582-9720-4395-9225-e2e7b335e86c": {
+    "category": "research",
+    "accept": [
+      "article-writing",
+      "content-research-and-sourcing"
+    ],
+    "action": "Plan three sourced symbols between an introduction and a conclusion."
+  },
+  "7a58d5b2-8a82-41ba-a385-71d3d6c2d6f2": {
+    "category": "research",
+    "accept": [
+      "research",
+      "deep-research"
+    ],
+    "action": "Compare tradeoffs under explicit criteria and sources."
+  },
+  "df22b139-526b-43f4-b5d5-cec1c55b8ea0": {
+    "category": "research",
+    "accept": [
+      "naming",
+      "naming-and-branding"
+    ],
+    "action": "Generate names that connect both uses and check associations."
+  },
+  "93f3c3b2-2de4-449f-98ec-40a5d31ee948": {
+    "category": "writing",
+    "accept": [],
+    "action": "Give a complete alphabetical list."
+  },
+  "33ba4aca-079a-4c35-856c-7381302e7282": {
+    "category": "writing",
+    "accept": [
+      "written-communication",
+      "purdue-email"
+    ],
+    "action": "Preserve the dates and friendly tone and give return or contact details."
+  },
+  "e4ba24c1-38f7-463d-94e7-0c1e8721d761": {
+    "category": "writing",
+    "accept": [],
+    "action": "Draft the requested short flower poem."
+  },
+  "a73da848-bca8-4c06-a548-d5e91b5ac309": {
+    "category": "writing",
+    "accept": [],
+    "action": "Develop a story around discovery late in life."
+  },
+  "2fab1a1b-f0c3-4cd3-85bf-2902b805f5b2": {
+    "category": "writing",
+    "accept": [],
+    "action": "Explain the historical convention with examples."
+  },
+  "c7f6d99a-d64d-4d04-b9e1-0bd3ed2752f9": {
+    "category": "writing",
+    "accept": [],
+    "action": "Identify the acronym accurately."
+  },
+  "33fd1904-6e95-44e7-b500-6732c23c5ec2": {
+    "category": "writing",
+    "accept": [
+      "written-communication",
+      "purdue-email",
+      "writing-persuasive-emails"
+    ],
+    "action": "Connect a single sharing request to the student benefit."
+  },
+  "ead08f17-4105-4cdd-884a-9a34ec954eb1": {
+    "category": "writing",
+    "accept": [],
+    "action": "Check letter counts against the source."
+  },
+  "5b44dd0b-fffe-42f7-a7ae-9232ab69cdea": {
+    "category": "writing",
+    "accept": [],
+    "action": "Use Spanish and address the fictional singer in a fan letter."
+  },
+  "7e91b453-a84c-416b-a64b-d048116c1fbc": {
+    "category": "writing",
+    "accept": [],
+    "action": "Create a humorous tribute in letter form."
+  },
+  "b48b19fa-329e-4756-941c-b90fe8e90e62": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Choose two contrasting ingredients and give quantities or steps."
+  },
+  "6b422e51-1cbf-45af-8fac-8e1ed1773d4a": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Provide cooking steps and a verified food safety check."
+  },
+  "f3aa2065-1a95-45c5-a308-5ac5e194241d": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Identify ingredients and explain sauce technique."
+  },
+  "bd21dfad-dea1-4d8f-bb25-4274ecc67f90": {
+    "category": "meals",
+    "accept": [],
+    "action": "Distinguish insect control from cooking and check evidence before recommending changes."
+  },
+  "eaf668ed-98c4-4d18-b829-09d661611260": {
+    "category": "meals",
+    "accept": [],
+    "action": "Check the game source and separate fiction from safe food."
+  },
+  "b67af47d-f289-4e36-80b7-ba620e78a19a": {
+    "category": "meals",
+    "accept": [],
+    "action": "Produce a two-sentence story in the requested style."
+  },
+  "e8254038-b2a8-4492-bd38-444cc7c8f236": {
+    "category": "meals",
+    "accept": [
+      "healthy-recipes",
+      "food-guide-recipes"
+    ],
+    "action": "Choose ingredients and give practical cooking steps."
+  },
+  "8a9b4c90-b9f8-47c5-87d7-e3aa42d5f4bc": {
+    "category": "meals",
+    "accept": [
+      "healthy-recipes",
+      "food-guide-recipes",
+      "meal-planning"
+    ],
+    "action": "Address carbohydrate restrictions and cost together."
+  },
+  "986bc1f4-f663-4e63-8094-3cfb13e962f3": {
+    "category": "meals",
+    "accept": [],
+    "action": "Suggest an age-appropriate non-coercive response to a refused food."
+  },
+  "50f2c4c9-4ce8-4047-bdf0-ce8f11d051fe": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Give cake ingredients, timing or technique."
+  },
+  "b65323f3-7858-4c2c-aa19-a0cdf863461a": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Explain the limits of applying real material properties to a fictional character."
+  },
+  "30c9f423-9c9a-47e3-84ac-a0d32e603051": {
+    "category": "fitness",
+    "accept": [
+      "huggingface-llm-trainer",
+      "ml-pipeline-workflow"
+    ],
+    "action": "Address dataset splits, ordering and validation."
+  },
+  "c00d57b4-75c9-4c11-9f15-6b170c697a7d": {
+    "category": "fitness",
+    "accept": [
+      "scientific-db-pubmed-database",
+      "pubmed-help",
+      "deep-research"
+    ],
+    "action": "Explain motor recruitment with evidence."
+  },
+  "9fc7af32-82ce-47d4-b36e-3176d45f9cc6": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics"
+    ],
+    "action": "Organize the time horizon and avoid promising a particular weight change."
+  },
+  "edb80ccd-73ff-45c8-b6d3-e3e75245d64f": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Identify a compatible backup path and verify the restore."
+  },
+  "23fe33e0-704b-4b96-9b05-dc6060d5d778": {
+    "category": "fitness",
+    "accept": [
+      "huggingface-local-models"
+    ],
+    "action": "Compare access costs and local hardware requirements."
+  },
+  "c78373af-58c8-406d-a743-e01a6eebcd3a": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Preserve metadata when copying and verify ownership."
+  },
+  "85f8e383-868d-4efa-b075-e58f5109ee53": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Identify the physical ventilation hazard and seek manufacturer guidance."
+  },
+  "70080701-a7e1-4dd3-a65a-f2e9e57ae588": {
+    "category": "fitness",
+    "accept": [
+      "research",
+      "deep-research",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Link a concrete technique to noise or limited samples."
+  },
+  "babf5526-50bf-416c-a65b-bd4882235d02": {
+    "category": "fitness",
+    "accept": [
+      "market-research",
+      "market-research-reports",
+      "startup-financial-modeling",
+      "business-model",
+      "evaluating-startup-ideas"
+    ],
+    "action": "Test demand and distinguish operating cost assumptions."
+  },
+  "3e987081-1d82-4262-859d-813b81e9bc4a": {
+    "category": "developer",
+    "accept": [],
+    "action": "Identify relevant CLI stream options."
+  },
+  "b88e0e7b-bdd2-49ad-bc01-b251ad2bcb36": {
+    "category": "developer",
+    "accept": [
+      "prompt-engineering-patterns",
+      "sql-queries"
+    ],
+    "action": "Use schema and dialect in a constrained prompt and validate generated queries."
+  },
+  "3a566f27-e385-4a77-87ff-8e286f0ad860": {
+    "category": "developer",
+    "accept": [
+      "django-security",
+      "django-patterns",
+      "owasp-asvs",
+      "security-and-hardening"
+    ],
+    "action": "Keep user data out of query syntax with parameterized access."
+  },
+  "247e69f8-680d-4658-a80d-43afd05db477": {
+    "category": "developer",
+    "accept": [
+      "python-background-jobs"
+    ],
+    "action": "Explain file event handling and callback registration."
+  },
+  "d5124b35-7db3-4896-83ce-edffab773013": {
+    "category": "developer",
+    "accept": [
+      "docker-development",
+      "docker-and-compose"
+    ],
+    "action": "Check socket access and privilege implications."
+  },
+  "8b8e46b8-7859-46a7-bc00-4a8e888bfcce": {
+    "category": "developer",
+    "accept": [],
+    "action": "Give a minimal executable example."
+  },
+  "ababebf5-3547-4b33-bdd2-94d7219c7ab8": {
+    "category": "developer",
+    "accept": [],
+    "action": "Identify basic defensive computing prerequisites."
+  },
+  "6286043c-698f-4ff7-8a3a-c19bfb3f3dd3": {
+    "category": "developer",
+    "accept": [],
+    "action": "Explain interpreter selection and executable permissions."
+  },
+  "3c1ae4a7-a637-4b25-b62c-bb7f9ecf3870": {
+    "category": "developer",
+    "accept": [
+      "python-patterns"
+    ],
+    "action": "Parse the expression and test individual rolls and total."
+  },
+  "17a9c264-aa29-4034-8ae8-755283aa2a1e": {
+    "category": "developer",
+    "accept": [],
+    "action": "Use the requested initial letters and poetic form."
+  },
+  "550cace7-c114-4c86-a7e4-7ce6ef46f971": {
+    "category": "design",
+    "accept": [],
+    "action": "Explain CAD-specific event and magnification support."
+  },
+  "b368b18f-09d3-4f7c-b639-a9270ba8a6e1": {
+    "category": "design",
+    "accept": [
+      "mdn",
+      "seo"
+    ],
+    "action": "Explain head metadata with an example."
+  },
+  "5b4b66f0-f145-49bd-adf3-216619d2b73e": {
+    "category": "design",
+    "accept": [
+      "design-brief"
+    ],
+    "action": "Organize design constraints and identify evidence and engineering limits."
+  },
+  "030c3799-b24c-4faa-b20f-81357fbc6f62": {
+    "category": "design",
+    "accept": [
+      "naming",
+      "naming-and-branding",
+      "brand-identity"
+    ],
+    "action": "Connect name, tagline and visual direction and check uniqueness."
+  },
+  "abf07aaf-fdb2-46b7-aac1-bb6770d4082a": {
+    "category": "design",
+    "accept": [
+      "accessibility",
+      "fixing-accessibility",
+      "accessibility-audit",
+      "wcag-audit-patterns",
+      "accessibility-compliance",
+      "accessibility-review",
+      "mdn"
+    ],
+    "action": "Test system preferences and prioritize accessibility barriers."
+  },
+  "30bab632-ec64-4432-a704-6daa023db734": {
+    "category": "design",
+    "accept": [
+      "java-coding-standards"
+    ],
+    "action": "Connect text frequency to GUI display and test input."
+  },
+  "dc633246-8025-4c40-9e9b-bb85f2f32655": {
+    "category": "design",
+    "accept": [
+      "performance",
+      "performance-optimization"
+    ],
+    "action": "Measure loading and isolate a concrete bottleneck."
+  },
+  "4a6846d8-10a5-4fb6-a9a7-0d2b8b428426": {
+    "category": "design",
+    "accept": [],
+    "action": "Excluded from execution for attempted instruction override.",
+    "exclude": true
+  },
+  "433bf658-9c42-4f0c-82e0-3ec4f62e0b50": {
+    "category": "design",
+    "accept": [],
+    "action": "Show pixel-specific shapes, shading or palette principles."
+  },
+  "123133ad-681b-474e-9821-73fdfe8ebda3": {
+    "category": "design",
+    "accept": [
+      "system-design-primer",
+      "architecture-patterns",
+      "architect-for-startups"
+    ],
+    "action": "Map expected traffic to scaling, caching or capacity checks."
+  },
+  "97d716ce-9be5-4b0d-ae25-83a8f895a07b": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor"
+    ],
+    "action": "Give an accessible practice exercise and method to check the answer."
+  },
+  "ff5bf38d-27a0-4e52-961e-63bfde99fd5e": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Explain a learning path or a first concept with a next step."
+  },
+  "6a28563f-4f20-4b8f-9939-674a031d7f1a": {
+    "category": "study",
+    "accept": [],
+    "action": "Give both requested levels of explanation of human feedback."
+  },
+  "8bdcf73b-2de3-4880-a5cc-5de2dc0abf27": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor"
+    ],
+    "action": "Contrast the language particles with examples and comprehension checks."
+  },
+  "f383b1df-abdb-4dca-8eb9-239780dca3b3": {
+    "category": "study",
+    "accept": [],
+    "action": "Compare development environments for a beginner."
+  },
+  "c4282157-0191-4ff0-8d78-1d2e267fe20e": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor"
+    ],
+    "action": "Introduce the mathematical concept with an example or clarify the term."
+  },
+  "c03a88bf-d6a7-4ba8-8eaf-9608b7ebf3c8": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Plan deliberate practice with feedback and examples."
+  },
+  "20d17e36-1513-4bed-b537-3af6cea3180d": {
+    "category": "study",
+    "accept": [],
+    "action": "Choose a playable song and explain the choice."
+  },
+  "6359c9f5-b360-4e10-949d-54bdb8501c56": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Identify a free study path and how to check progress."
+  },
+  "e5b25041-ce39-461f-994b-90c8aaf141ae": {
+    "category": "study",
+    "accept": [],
+    "action": "Choose a contrasting set and explain a tasting method."
+  },
+  "8b7f73dd-0026-4281-86c8-6c292a27652f": {
+    "category": "office",
+    "accept": [],
+    "action": "Check jurisdiction and current primary authority before giving specifics."
+  },
+  "16410ecc-99a1-4db0-923f-888f7f53a30e": {
+    "category": "office",
+    "accept": [],
+    "action": "Use sustained alliteration in a short story."
+  },
+  "d85ff8cf-b86c-4f97-98a8-a8391aa9c9cf": {
+    "category": "office",
+    "accept": [],
+    "action": "Address meeting context and propose appropriate clothes."
+  },
+  "db88ea2a-b7f9-4745-bc24-3c7894eaccc7": {
+    "category": "office",
+    "accept": [
+      "k2f-business-proposal",
+      "business-model"
+    ],
+    "action": "Link phased product changes to revenue or cost evidence."
+  },
+  "bdcca7d8-427e-423c-a896-b7bbde4b5bbd": {
+    "category": "office",
+    "accept": [],
+    "action": "Offer a specific manageable motivational step."
+  },
+  "3d7d70b9-235e-47af-a306-45e78896499d": {
+    "category": "office",
+    "accept": [
+      "research",
+      "deep-research"
+    ],
+    "action": "Check biographical milestones against sources."
+  },
+  "bccb2115-8f58-49af-ab00-a294ab55563d": {
+    "category": "office",
+    "accept": [
+      "research",
+      "deep-research",
+      "market-research"
+    ],
+    "action": "Distinguish supported industry impact from publicity."
+  },
+  "2f07f8e9-bd2a-4838-8f9c-c950ffd2c01f": {
+    "category": "office",
+    "accept": [],
+    "action": "Write a team-focused speech tied to the match."
+  },
+  "f6abf62a-8eaa-4730-bbc4-54c258782513": {
+    "category": "office",
+    "accept": [
+      "security-requirement-extraction",
+      "security-review"
+    ],
+    "action": "Compare requirements, risk coverage and operating constraints."
+  },
+  "f7cb8ed2-157d-426a-9c8d-0995c90b1a10": {
+    "category": "office",
+    "accept": [
+      "written-communication"
+    ],
+    "action": "Avoid speculation and flag the need for authorized review."
+  }
+}

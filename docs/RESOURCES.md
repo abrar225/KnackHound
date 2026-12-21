@@ -2,7 +2,7 @@
 
 Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run `npm run build:registry && npm run docs`.
 
-186 developer resources across 12 categories. These are links and references, not vendored code.
+206 developer resources across 12 categories. These are links and references, not vendored code.
 
 | Category | Entries |
 | :--- | ---: |
@@ -13,7 +13,7 @@ Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run
 | [Backend, Databases & Data](#backend-data) `backend-data` | 18 |
 | [Design, UI & Motion](#design-ui) `design-ui` | 36 |
 | [Frontend Platform & Performance](#frontend) `frontend` | 20 |
-| [Learning & Reference](#learning-reference) `learning-reference` | 6 |
+| [Learning & Reference](#learning-reference) `learning-reference` | 26 |
 | [Media, Video & Generative Art](#media-video) `media-video` | 12 |
 | [Mobile Platforms](#mobile) `mobile` | 8 |
 | [Planning, Specs & Documentation](#planning-docs) `planning-docs` | 9 |
@@ -230,6 +230,26 @@ Source file: `resources/learning-reference.json`
 | [roadmap.sh](https://roadmap.sh/) | learning-resource | free | community resources | Community roadmaps for frontend, backend, DevOps, AI, and more. |
 | [freeCodeCamp](https://www.freecodecamp.org/) | learning-resource | free | BSD-3-Clause for curriculum | Free interactive coding curriculum and certifications. |
 | [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | awesome-list | free | CC-BY-SA-3.0 | Large curated list of self-hostable software. |
+| [Purdue OWL Email Etiquette](https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html) | reference | free | Link only, see publisher terms | Guidance on clear, respectful professional email. |
+| [The Learning Scientists study materials](https://www.learningscientists.org/downloadable-materials) | reference | free | Link only, see publisher terms | Study techniques with printable practice materials. |
+| [Microsoft Excel Help](https://support.microsoft.com/en-us/excel/) | reference | free | Link only, see publisher terms | Official Excel support for workbooks, formulas and charts. |
+| [Microsoft PowerPoint Help](https://support.microsoft.com/en-us/powerpoint/) | reference | free | Link only, see publisher terms | Official guidance for creating and presenting PowerPoint slides. |
+| [SBA Business Planning](https://www.sba.gov/counseling/plan-your-business/) | reference | free | Link only, see publisher terms | US Small Business Administration guidance for planning a business. |
+| [PubMed User Guide](https://pubmed.ncbi.nlm.nih.gov/help/) | reference | free | Link only, see publisher terms | Search and citation help for the PubMed literature index. |
+| [Health Canada Meal Planning](https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations/cook-more-often/plan-what-you-eat.html) | reference | free | Link only, see publisher terms | A guide to planning meals and making a grocery list. |
+| [Stanford Weekly Planning](https://ctl.stanford.edu/weekly-planning-time-blocking-method) | reference | free | Link only, see publisher terms | A time-blocking guide for a weekly schedule. |
+| [Microsoft Word document guide](https://support.microsoft.com/en-us/word/training/create-a-document-in-word) | reference | free | Link only, see publisher terms | Instructions for creating a Word document. |
+| [Move Your Way Activity Planner](https://odphp.health.gov/moveyourway/activity-planner) | reference | free | Link only, see publisher terms | A public tool for organizing weekly activities. |
+| [Purdue OWL Business Letters](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/) | reference | free | Link only, see publisher terms | A guide to the parts and format of a business letter. |
+| [Health Canada Recipes](https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes.html) | reference | free | Link only, see publisher terms | A collection of recipes organized by meal and dish. |
+| [NHS Strength Exercises](https://www.nhs.uk/live-well/exercise/strength-exercises/) | reference | free | Link only, see publisher terms | An illustrated guide to movements that can be done at home. |
+| [Crossref Metadata Search](https://search.crossref.org/) | reference | free | Link only, see publisher terms | Search registered scholarly works by title, author or citation. |
+| [Purdue OWL Grant Writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html) | reference | free | Link only, see publisher terms | A guide to preparing grant applications. |
+| [MedlinePlus Exercise and Physical Fitness](https://medlineplus.gov/exerciseandphysicalfitness.html) | reference | free | Link only, see publisher terms | Overview of aerobic, strength, balance and flexibility activities. |
+| [MedlinePlus Healthy Recipes](https://medlineplus.gov/recipes/) | reference | free | Link only, see publisher terms | Recipe collection with nutrition information and preparation instructions. |
+| [Purdue OWL Evaluating Sources](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/index.html) | reference | free | Link only, see publisher terms | Guide to assessing evidence and the reliability of a source. |
+| [MDN Center an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element) | reference | free | Link only, see publisher terms | Examples of centering a child element inside a parent container. |
+| [USDA FoodData Central](https://fdc.nal.usda.gov/) | reference | free | Link only, see publisher terms | USDA food composition data for ingredients and branded products. |
 
 <a id="media-video"></a>
 

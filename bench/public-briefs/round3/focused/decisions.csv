@@ -1,0 +1,47 @@
+message_id,category,build,eligible,status,top1,recall5,false_no_match,confident_wrong,useful_action,review_key,top_five_ids,result_tokens,elapsed_ms
+ab97c7e8-f970-443a-b1b6-3a0ecf1048d0,research,before,1,no_match,0,1,0,0,0,7d6610419371,federated/timonwa/writing-skills/content-research federated/social-media-skills/skills/content-research-and-sourcing federated/alirezarezvani/claude-skills/research-summarizer federated/paramchoudhary/resumeskills/reference-list-builder,329,37.203
+09fe4db9-355c-497b-9214-acd12dc4a56d,research,before,1,no_match,0,0,1,0,0,9982b685405f,federated/k-dense-ai/scientific-agent-skills/scientific-writing research-science/scientific-thinking-literature-review federated/k-dense-ai/scientific-agent-skills/markdown-mermaid-writing research-science/scientific-thinking-scholar-evaluation federated/paramchoudhary/resumeskills/reference-list-builder,359,20.483
+f2cdea58-9032-4810-80cb-ef2b3631a622,research,before,0,no_match,0,0,0,0,0,ed34af1d65b8,federated/microsoft/azure-skills/azure-storage federated/neondatabase/agent-skills/neon-object-storage federated/srimon12/duckdb-2-skills/duckdb-files federated/google/skills/google-cloud-recipe-onboarding federated/vaquarkhan/data-engineering-agent-skills/dataplex-and-bigquery-governance,405,22.82
+3981e3ef-6971-47dd-8319-3c6ecd0f14cf,research,before,1,no_match,0,0,1,0,0,14f1723ca2ad,,194,26.342
+0dbfc12f-23f6-4a62-95e7-3b0714ff98d0,research,before,1,no_match,0,0,1,0,0,94f468496340,federated/wshobson/agents/team-communication-protocols federated/alirezarezvani/claude-skills/marketing-psychology federated/realkimbarrett/advertising-skills/mechanism-builder,293,22.275
+ad39f480-a339-4bf8-b68c-d086b056fa5a,research,before,1,no_match,1,1,0,0,0,e07bef66b66d,federated/xuzhen-li/literature-review-skills/paper-deep-reading research-science/scientific-thinking-scholar-evaluation federated/jpoindexter/brand-identity-skills/conducting-research federated/timonwa/writing-skills/article-standards federated/timonwa/writing-skills/style-guide,384,40.156
+3fa9493c-26d0-44fc-b14c-3366a502635b,writing,before,1,partial,1,1,0,0,1,e8488b1a06f4,federated/refoundai/lenny-skills/written-communication purdue-email,324,24.069
+3c78a26f-a757-4736-b783-eced12f91c19,writing,before,0,no_match,0,0,0,0,0,6930b85362b8,federated/anthropics/skills/docx,242,27.437
+c7964d00-9a29-4095-9973-8b9b2d598fdb,writing,before,1,no_match,1,1,0,0,0,86b59ae9ed70,backend-api/python-patterns federated/karero/croftweaver/double-knuth federated/wshobson/agents/python-design-patterns federated/charlie947/motion-graphics-skills/animated-chart federated/obra/superpowers-lab/finding-duplicate-functions,381,39.959
+7bc9f54b-7e36-4aa4-a76b-0dc80c80af70,writing,before,0,no_match,0,0,0,0,0,ab9140b10856,federated/phuryn/pm-skills/job-stories federated/suzheng/k2f/k2f-cover-letter federated/infrasity-labs/dev-gtm-claude-skills/apply federated/paramchoudhary/resumeskills/cover-letter-generator federated/xuzhen-li/literature-review-skills/submission-package,392,30.492
+4f36d70f-42e0-48ec-9efe-d233030d05d3,writing,before,1,no_match,0,0,1,0,0,7bfb6303b227,federated/anthropics/skills/docx,228,19.894
+2e9d163f-8627-470b-a7e8-629bb10f8ff1,meals,before,1,no_match,0,0,1,0,0,e72f3d1c8629,federated/suzheng/k2f/k2f-menu,189,18.123
+cd1cf663-f8d0-4495-a2d0-cd9be1d94e2f,meals,before,1,no_match,0,0,1,0,0,7f930100c802,,184,25.211
+fdafaa2a-8ffb-4f6e-8f63-855b1021b289,meals,before,0,no_match,0,0,0,0,0,6f398f19a2bf,federated/leonxlnx/cook/cook,177,22.743
+2f63efb8-bdbd-44fb-bb0d-57230696d303,meals,before,0,no_match,0,0,0,0,0,656bc99c8638,,182,23.58
+51f47954-e109-476e-8796-fcb1660d4b5b,meals,before,0,no_match,0,0,0,0,0,984735cfe0a8,,174,16.827
+6196acdb-263e-47cb-9049-2555b8a554d6,meals,before,1,no_match,0,0,1,0,0,dc2939c6f98a,,190,18.777
+a87151fe-2053-4737-b167-e950c19d6159,fitness,before,1,no_match,0,0,1,0,0,907413f5fd22,ui-ux/gestures,184,22.287
+14c25562-17ca-46ee-892a-dd6c18b8c181,fitness,before,0,no_match,0,0,0,0,0,6cd114861df9,federated/mattpocock/skills/scaffold-exercises federated/dima-rdnv/claude-skills/vo-timing federated/luynoxrd/lakehouse-agent-skills/using-lakehouse-skills federated/janestreet/agent_skills/socratic-tutor federated/wshobson/agents/sql-optimization-patterns,400,21.795
+6caa6635-a8fb-4105-b354-87fd1c93fc9d,fitness,before,1,no_match,0,0,1,0,0,1a973345c8c3,federated/mattpocock/skills/scaffold-exercises federated/coreyhaines31/marketingskills/marketing-loops,245,21.831
+42c1dd0d-28ac-4a04-b483-43f477d82b13,fitness,before,1,no_match,0,0,1,0,0,d868d698fa2f,,184,18.807
+d13c8a4e-1b84-4253-8d00-d5ab393992ce,fitness,before,0,no_match,0,0,0,0,0,ffe1c902f18b,,194,21.1
+317e91fd-c2f9-46b3-b723-a335d22144e3,fitness,before,1,no_match,0,0,1,0,0,db709f7540bd,,190,33.194
+ab97c7e8-f970-443a-b1b6-3a0ecf1048d0,research,after,1,no_match,0,1,0,0,0,7d6610419371,federated/timonwa/writing-skills/content-research federated/social-media-skills/skills/content-research-and-sourcing federated/alirezarezvani/claude-skills/research-summarizer federated/paramchoudhary/resumeskills/reference-list-builder,325,35.0
+09fe4db9-355c-497b-9214-acd12dc4a56d,research,after,1,no_match,0,0,1,0,0,9982b685405f,federated/k-dense-ai/scientific-agent-skills/scientific-writing research-science/scientific-thinking-literature-review federated/k-dense-ai/scientific-agent-skills/markdown-mermaid-writing research-science/scientific-thinking-scholar-evaluation federated/paramchoudhary/resumeskills/reference-list-builder,355,21.754
+f2cdea58-9032-4810-80cb-ef2b3631a622,research,after,0,no_match,0,0,0,0,0,ed34af1d65b8,federated/microsoft/azure-skills/azure-storage federated/neondatabase/agent-skills/neon-object-storage federated/srimon12/duckdb-2-skills/duckdb-files federated/google/skills/google-cloud-recipe-onboarding federated/vaquarkhan/data-engineering-agent-skills/dataplex-and-bigquery-governance,419,22.133
+3981e3ef-6971-47dd-8319-3c6ecd0f14cf,research,after,1,partial,0,0,0,0,0,f8901994950d,federated/k-dense-ai/scientific-agent-skills/scientific-writing evaluate-sources,344,25.527
+0dbfc12f-23f6-4a62-95e7-3b0714ff98d0,research,after,1,no_match,0,0,1,0,0,94f468496340,federated/wshobson/agents/team-communication-protocols federated/alirezarezvani/claude-skills/marketing-psychology federated/realkimbarrett/advertising-skills/mechanism-builder,307,23.097
+ad39f480-a339-4bf8-b68c-d086b056fa5a,research,after,1,partial,0,0,0,0,0,f97eb2d9300c,federated/k-dense-ai/scientific-agent-skills/scientific-writing evaluate-sources,344,38.553
+3fa9493c-26d0-44fc-b14c-3366a502635b,writing,after,1,partial,1,1,0,0,1,e8488b1a06f4,federated/refoundai/lenny-skills/written-communication purdue-email,320,23.918
+3c78a26f-a757-4736-b783-eced12f91c19,writing,after,0,no_match,0,0,0,0,0,6930b85362b8,federated/anthropics/skills/docx,242,27.282
+c7964d00-9a29-4095-9973-8b9b2d598fdb,writing,after,1,no_match,1,1,0,0,0,86b59ae9ed70,backend-api/python-patterns federated/karero/croftweaver/double-knuth federated/wshobson/agents/python-design-patterns federated/charlie947/motion-graphics-skills/animated-chart federated/obra/superpowers-lab/finding-duplicate-functions,377,39.358
+7bc9f54b-7e36-4aa4-a76b-0dc80c80af70,writing,after,0,no_match,0,0,0,0,0,ab9140b10856,federated/phuryn/pm-skills/job-stories federated/suzheng/k2f/k2f-cover-letter federated/infrasity-labs/dev-gtm-claude-skills/apply federated/paramchoudhary/resumeskills/cover-letter-generator federated/xuzhen-li/literature-review-skills/submission-package,388,31.703
+4f36d70f-42e0-48ec-9efe-d233030d05d3,writing,after,1,no_match,0,0,1,0,0,7bfb6303b227,federated/anthropics/skills/docx,228,19.172
+2e9d163f-8627-470b-a7e8-629bb10f8ff1,meals,after,1,partial,1,1,0,0,0,f3d02a36b431,food-guide-recipes,248,16.407
+cd1cf663-f8d0-4495-a2d0-cd9be1d94e2f,meals,after,1,no_match,0,0,1,0,0,7f930100c802,,184,24.706
+fdafaa2a-8ffb-4f6e-8f63-855b1021b289,meals,after,0,no_match,0,0,0,0,0,6f398f19a2bf,federated/leonxlnx/cook/cook,191,21.181
+2f63efb8-bdbd-44fb-bb0d-57230696d303,meals,after,0,no_match,0,0,0,0,0,656bc99c8638,,182,18.237
+51f47954-e109-476e-8796-fcb1660d4b5b,meals,after,0,no_match,0,0,0,0,0,984735cfe0a8,,174,15.58
+6196acdb-263e-47cb-9049-2555b8a554d6,meals,after,1,no_match,0,0,1,0,0,dc2939c6f98a,,190,18.653
+a87151fe-2053-4737-b167-e950c19d6159,fitness,after,1,no_match,0,0,1,0,0,907413f5fd22,ui-ux/gestures,180,21.28
+14c25562-17ca-46ee-892a-dd6c18b8c181,fitness,after,0,no_match,0,0,0,0,0,6cd114861df9,federated/mattpocock/skills/scaffold-exercises federated/dima-rdnv/claude-skills/vo-timing federated/luynoxrd/lakehouse-agent-skills/using-lakehouse-skills federated/janestreet/agent_skills/socratic-tutor federated/wshobson/agents/sql-optimization-patterns,396,23.29
+6caa6635-a8fb-4105-b354-87fd1c93fc9d,fitness,after,1,no_match,0,0,1,0,0,1a973345c8c3,federated/mattpocock/skills/scaffold-exercises federated/coreyhaines31/marketingskills/marketing-loops,241,21.119
+42c1dd0d-28ac-4a04-b483-43f477d82b13,fitness,after,1,no_match,0,0,1,0,0,d868d698fa2f,,184,19.321
+d13c8a4e-1b84-4253-8d00-d5ab393992ce,fitness,after,0,no_match,0,0,0,0,0,ffe1c902f18b,,194,20.912
+317e91fd-c2f9-46b3-b723-a335d22144e3,fitness,after,1,partial,1,1,0,0,0,cde3e51fa893,federated/janestreet/agent_skills/socratic-tutor study-strategies,324,32.212

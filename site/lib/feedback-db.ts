@@ -6,6 +6,7 @@
 //   KNACKHOUND_DB_NAME, KNACKHOUND_DB_USER, KNACKHOUND_DB_PASSWORD,
 //   KNACKHOUND_DB_HOST (default 127.0.0.1) and KNACKHOUND_DB_PORT (default 3306).
 
+import { randomUUID } from "node:crypto";
 import type { Pool } from "mysql2/promise";
 
 type Report = {
@@ -88,8 +89,18 @@ export const feedbackDatabase = {
     const connection = await (await connect()).getConnection();
     try {
       await connection.beginTransaction();
-      await connection.execute("INSERT INTO kh_events (event_id, day, payload) VALUES (?, ?, ?)",
-        [event.id, event.day, JSON.stringify(event)]);
+      const insert = "INSERT INTO kh_events (event_id, day, payload) VALUES (?, ?, ?)";
+      try {
+        await connection.execute(insert, [event.id, event.day, JSON.stringify(event)]);
+      } catch (error) {
+        if ((error as { code?: string }).code !== "ER_DUP_ENTRY") throw error;
+        // Retain the retry as a separate attempt. The original operation owns
+        // the gap increment. Report writes still have a separate unique receipt.
+        const attempt = { ...event, operationId: event.id, id: randomUUID(), gap: undefined };
+        await connection.execute(insert, [attempt.id, event.day, JSON.stringify(attempt)]);
+        await connection.commit();
+        return false;
+      }
       if (event.gap) {
         const gap = event.gap;
         await connection.execute(
@@ -100,7 +111,6 @@ export const feedbackDatabase = {
       return true;
     } catch (error) {
       await connection.rollback();
-      if ((error as { code?: string }).code === "ER_DUP_ENTRY") return false;
       throw error;
     } finally {
       connection.release();
@@ -124,9 +134,11 @@ export const feedbackDatabase = {
           record.brief ?? null]);
       }
       await db.commit();
+      return true;
     } catch (error) {
       await db.rollback();
       if ((error as { code?: string }).code !== "ER_DUP_ENTRY") throw error;
+      return false;
     } finally {
       db.release();
     }

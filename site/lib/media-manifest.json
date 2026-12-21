@@ -716,7 +716,10 @@
       "sourceUrl": "https://github.com/heygen-com/hyperframes",
       "siteName": "heygen-com/hyperframes"
     },
-    "media/media-use": {},
+    "media/media-use": {
+      "sourceUrl": "https://github.com/heygen-com/hyperframes",
+      "siteName": "heygen-com/hyperframes"
+    },
     "media/motion-reel": {},
     "media/algorithmic-art": {
       "sourceUrl": "https://github.com/anthropics/skills",
@@ -765,6 +768,710 @@
       "sourceUrl": "https://github.com/mattpocock/skills",
       "siteName": "mattpocock/skills",
       "logo": "/catalog/01471edb44d9e369bd970c3b.png"
+    },
+    "orchestrator/caveman": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "orchestrator/caveman-compress": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "orchestrator/caveman-stats": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "orchestrator/cost-aware-llm-pipeline": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/council": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/headroom": {
+      "sourceUrl": "https://github.com/headroomlabs-ai/headroom",
+      "siteName": "headroomlabs-ai/headroom"
+    },
+    "orchestrator/megacave": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "orchestrator/prompt-caching-strategy": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/recursive-decision-ledger": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/santa-method": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/token-budget-advisor": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "orchestrator/ultracave": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/caveman-commit": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/caveman-explore": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/caveman-review": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/cisco-ios-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/cpp-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/csharp-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/django-verification": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/fsharp-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/golang-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/homelab-network-readiness": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/homelab-network-setup": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/homelab-pihole-dns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/homelab-vlan-segmentation": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/homelab-wireguard-vpn": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/investigate-first": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/kotlin-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/kubernetes-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/laravel-tdd": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/laravel-verification": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/lean-build": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/migration": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/netmiko-ssh-automation": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/network-bgp-diagnostics": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/network-config-validation": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/network-interface-health": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/ponytail": {
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+      "siteName": "DietrichGebert/ponytail"
+    },
+    "engineering-ops/ponytail-audit": {
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+      "siteName": "DietrichGebert/ponytail"
+    },
+    "engineering-ops/ponytail-debt": {
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+      "siteName": "DietrichGebert/ponytail"
+    },
+    "engineering-ops/ponytail-review": {
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+      "siteName": "DietrichGebert/ponytail"
+    },
+    "engineering-ops/python-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/quarkus-tdd": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/quarkus-verification": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/rust-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/safe-refactor": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/springboot-tdd": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/springboot-verification": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/surgical-patch": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/terraform-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "engineering-ops/verify-and-stop": {
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+      "siteName": "JuliusBrussee/caveman"
+    },
+    "engineering-ops/windows-desktop-e2e": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "ui-ux/cockpit-ui": {
+      "sourceUrl": "https://github.com/finktheartist/cockpit-ui",
+      "siteName": "finktheartist/cockpit-ui"
+    },
+    "ui-ux/hairline-adopt": {
+      "sourceUrl": "https://github.com/lucasmarkes/hairline",
+      "siteName": "lucasmarkes/hairline"
+    },
+    "ui-ux/hairline-create": {
+      "sourceUrl": "https://github.com/lucasmarkes/hairline",
+      "siteName": "lucasmarkes/hairline"
+    },
+    "ui-ux/hallmark": {
+      "sourceUrl": "https://github.com/nutlope/hallmark",
+      "siteName": "nutlope/hallmark"
+    },
+    "ui-ux/pinball-ui": {
+      "sourceUrl": "https://github.com/finktheartist/pinball-ui",
+      "siteName": "finktheartist/pinball-ui"
+    },
+    "ui-ux/rubber-hose-ui": {
+      "sourceUrl": "https://github.com/finktheartist/rubber-hose-ui",
+      "siteName": "finktheartist/rubber-hose-ui"
+    },
+    "ui-ux/unslop": {
+      "sourceUrl": "https://github.com/heydamir/unslop",
+      "siteName": "heydamir/unslop"
+    },
+    "frontend/nuxt4-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "frontend/vite-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "frontend/vue-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/android-clean-architecture": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/compose-multiplatform-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/foundation-models-on-device": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/kotlin-coroutines-flows": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/liquid-glass-design": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/swift-concurrency-6-2": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/swift-protocol-di-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "mobile/swiftui-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/bun-runtime": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/clickhouse-io": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/cpp-coding-standards": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/django-celery": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/django-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/dotnet-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/fastapi-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/golang-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/healthcare-cdss-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/healthcare-emr-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/healthcare-eval-harness": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/java-coding-standards": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/jpa-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/kotlin-ktor-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/kotlin-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/laravel-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/nestjs-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/perl-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/prisma-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/python-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/pytorch-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/quarkus-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/rails-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/recsys-pipeline-architect": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/redis-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/rust-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "backend-api/springboot-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/defi-amm-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/django-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/laravel-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/llm-trading-agent-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/perl-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/quarkus-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/rails-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "security-bug-bounty/springboot-security": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "media/cartoon-3d-short": {
+      "sourceUrl": "https://github.com/mromidev/claude-animated-shorts",
+      "siteName": "mromidev/claude-animated-shorts"
+    },
+    "media/stickman": {
+      "sourceUrl": "https://github.com/krishnagoswami52/stickman-skill",
+      "siteName": "krishnagoswami52/stickman-skill"
+    },
+    "careers-writing/article-writing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/market-research": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/benchmark-methodology": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/carrier-relationship-management": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/competitive-platform-analysis": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/competitive-report-structure": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/customer-billing-ops": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/energy-procurement": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/inventory-demand-planning": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/investor-materials": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/investor-outreach": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/logistics-exception-management": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/product-lens": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/production-scheduling": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/quality-nonconformance": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "business-finance/returns-reverse-logistics": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "legal-compliance/customs-trade-compliance": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "legal-compliance/esign-field-placement": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "legal-compliance/healthcare-phi-compliance": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "legal-compliance/hipaa-compliance": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "legal-compliance/master-agreement-generator": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-thinking-literature-review": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/deep-research": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-db-openalex-database": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-db-pubmed-database": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-db-uspto-database": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-pkg-gget": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "research-science/scientific-thinking-scholar-evaluation": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "office-productivity/google-workspace-ops": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "office-productivity/jira-integration": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "office-productivity/nutrient-document-processing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "office-productivity/visa-doc-translate": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/marketing-campaign": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/brand-discovery": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/brand-voice": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/content-engine": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/crosspost": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "marketing-sales/lead-intelligence": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "3d-games/blender-core": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-workflow-recipes": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-addon-development": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-animation": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-asset-qa": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-character-rigging": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-clothing": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-environment-kits": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-export-pipelines": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-facial-shapekeys": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-game-optimization": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-geometry-nodes": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-hair-grooming": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-hardsurface-modeling": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-lighting-lookdev": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-motion-state-inspection": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "3d-games/blender-pbr-materials": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-pipeline-automation": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-rendering": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-retopology-uv": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-scene-setup": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-sculpting": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-simulation": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-stylized-npr": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-texture-baking": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-texturing": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-time-of-day": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-video-editing": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/blender-weather-fx": {
+      "sourceUrl": "https://github.com/EL4CTEO/blender-skills",
+      "siteName": "EL4CTEO/blender-skills"
+    },
+    "3d-games/godot-patterns": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
+    },
+    "3d-games/godot-testing": {
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "siteName": "affaan-m/ECC"
     }
   },
   "resources": {
@@ -1710,6 +2417,158 @@
     },
     "marketing-skills-ai-seo": {
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo"
+    },
+    "purdue-email": {
+      "sourceUrl": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html",
+      "siteName": "Purdue OWL Email Etiquette"
+    },
+    "study-strategies": {
+      "sourceUrl": "https://www.learningscientists.org/downloadable-materials",
+      "siteName": "The Learning Scientists study materials"
+    },
+    "excel-help": {
+      "sourceUrl": "https://support.microsoft.com/en-us/excel/",
+      "siteName": "Microsoft Excel Help"
+    },
+    "powerpoint-help": {
+      "sourceUrl": "https://support.microsoft.com/en-us/powerpoint/",
+      "siteName": "Microsoft PowerPoint Help"
+    },
+    "sba-planning": {
+      "sourceUrl": "https://www.sba.gov/counseling/plan-your-business/",
+      "siteName": "SBA Business Planning"
+    },
+    "pubmed-help": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/help/",
+      "siteName": "PubMed User Guide"
+    },
+    "meal-planning": {
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations/cook-more-often/plan-what-you-eat.html",
+      "siteName": "Health Canada Meal Planning"
+    },
+    "rtk": {
+      "sourceUrl": "https://github.com/rtk-ai/rtk",
+      "siteName": "rtk-ai/rtk"
+    },
+    "headroom": {
+      "sourceUrl": "https://github.com/headroomlabs-ai/headroom",
+      "siteName": "headroomlabs-ai/headroom"
+    },
+    "toon": {
+      "sourceUrl": "https://github.com/toon-format/toon",
+      "siteName": "toon-format/toon"
+    },
+    "markitdown": {
+      "sourceUrl": "https://github.com/microsoft/markitdown",
+      "siteName": "microsoft/markitdown"
+    },
+    "ccusage": {
+      "sourceUrl": "https://github.com/ccusage/ccusage",
+      "siteName": "ccusage/ccusage"
+    },
+    "codegraph": {
+      "sourceUrl": "https://github.com/colbymchenry/codegraph",
+      "siteName": "colbymchenry/codegraph"
+    },
+    "tokeneconomizer": {
+      "sourceUrl": "https://github.com/microsoft/TokenEconomizer",
+      "siteName": "microsoft/TokenEconomizer"
+    },
+    "footer-design": {
+      "sourceUrl": "https://www.footer.design/",
+      "siteName": "footer.design"
+    },
+    "navbar-gallery": {
+      "sourceUrl": "https://navbar.gallery/",
+      "siteName": "navbar.gallery"
+    },
+    "cosmos": {
+      "sourceUrl": "https://www.cosmos.so/",
+      "siteName": "cosmos.so"
+    },
+    "godly": {
+      "sourceUrl": "https://godly.design/",
+      "siteName": "godly.design"
+    },
+    "refero": {
+      "sourceUrl": "https://refero.design/",
+      "siteName": "refero.design"
+    },
+    "uipeak": {
+      "sourceUrl": "https://uipeak.io/",
+      "siteName": "uipeak.io"
+    },
+    "tweakit": {
+      "sourceUrl": "https://tweakit.ai/en/",
+      "siteName": "tweakit.ai"
+    },
+    "designbookmark-motion": {
+      "sourceUrl": "https://designbookmark.com/motion",
+      "siteName": "designbookmark.com"
+    },
+    "echo-ui": {
+      "sourceUrl": "https://echo-ui.com/",
+      "siteName": "echo-ui.com"
+    },
+    "prompt-motion": {
+      "sourceUrl": "https://prompt-motion.com/",
+      "siteName": "prompt-motion.com"
+    },
+    "stickman-video-director": {
+      "sourceUrl": "https://github.com/kaomei/stickman-video-director",
+      "siteName": "kaomei/stickman-video-director"
+    },
+    "weekly-planner": {
+      "sourceUrl": "https://ctl.stanford.edu/weekly-planning-time-blocking-method",
+      "siteName": "Stanford Weekly Planning"
+    },
+    "word-help": {
+      "sourceUrl": "https://support.microsoft.com/en-us/word/training/create-a-document-in-word",
+      "siteName": "Microsoft Word document guide"
+    },
+    "activity-planner": {
+      "sourceUrl": "https://odphp.health.gov/moveyourway/activity-planner",
+      "siteName": "Move Your Way Activity Planner"
+    },
+    "business-letter": {
+      "sourceUrl": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/",
+      "siteName": "Purdue OWL Business Letters"
+    },
+    "food-guide-recipes": {
+      "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes.html",
+      "siteName": "Health Canada Recipes"
+    },
+    "nhs-strength": {
+      "sourceUrl": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "siteName": "NHS Strength Exercises"
+    },
+    "crossref-search": {
+      "sourceUrl": "https://search.crossref.org/",
+      "siteName": "Crossref Metadata Search"
+    },
+    "grant-writing": {
+      "sourceUrl": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html",
+      "siteName": "Purdue OWL Grant Writing"
+    },
+    "fitness-basics": {
+      "sourceUrl": "https://medlineplus.gov/exerciseandphysicalfitness.html",
+      "siteName": "MedlinePlus Exercise and Physical Fitness"
+    },
+    "healthy-recipes": {
+      "sourceUrl": "https://medlineplus.gov/recipes/",
+      "siteName": "MedlinePlus Healthy Recipes"
+    },
+    "evaluate-sources": {
+      "sourceUrl": "https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/index.html",
+      "siteName": "Purdue OWL Evaluating Sources"
+    },
+    "css-centering": {
+      "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element",
+      "siteName": "MDN Center an Element"
+    },
+    "fooddata-central": {
+      "sourceUrl": "https://fdc.nal.usda.gov/",
+      "siteName": "USDA FoodData Central"
     }
   }
 }

@@ -65,3 +65,45 @@ test('reviewed field regressions', async () => {
     assert.deepEqual(result.failures, [], fixture.id + ': ' + result.failures.join(', '));
   }
 });
+
+test('retry metrics use distinct operations, separate clarification, and keep unknown outcomes out of rates', () => {
+  const first = { id: randomUUID(), task: randomUUID(), tool: 'find_kit', status: 'error', resultBytes: 100 };
+  const second = { ...first, id: randomUUID(), operationId: first.id, status: 'ready', resultBytes: 500 };
+  const clarify = { ...first, id: randomUUID(), status: 'needs_info', reason: 'clarification' };
+  const report = { task: first.task, id: randomUUID(), status: 'ok', tool: 'report_outcome', rating: 'mixed',
+    stored: true, completed: false, relevant: true };
+  const summary = activity.summarizeAttempts([report, clarify, second, first]);
+  assert.equal(summary.attempts, 4);
+  assert.equal(summary.operations, 3);
+  assert.equal(summary.retries, 1);
+  assert.equal(summary.recovered, 1);
+  assert.equal(summary.errors, 1);
+  assert.equal(summary.clarifications, 1);
+  assert.deepEqual(summary.completed, { yes: 0, known: 1 });
+  assert.deepEqual(summary.relevant, { yes: 1, known: 1 });
+  assert.equal(summary.measuredBytes, 700);
+  assert.equal(activity.summarizeAttempts([first, second]).recovered, 0);
+  assert.equal(activity.summarizeAttempts([]).completed.known, 0);
+});
+
+test('request, attempt, error, recovery and known rating denominators are independent', () => {
+  const task = randomUUID();
+  const event = (tool, status, extra = {}) => ({ id: randomUUID(), source: 'mcp', task, tool, status, ...extra });
+  const read = event('get_skill', 'error');
+  const expansion = event('get_kit', 'error');
+  const report = event('report_outcome', 'ok', {stored:true, rating:'useful', relevant:true});
+  const a = activity.summarizeAttempts([
+    report, report, event('report_outcome', 'ok', {stored:false, rating:'mixed'}),
+    event('get_skill', 'ok', {operationId: read.id}),
+    event('get_skill', 'error', {operationId: read.id}), read,
+    event('get_kit', 'error', {operationId: expansion.id}), expansion,
+    event('get_resource','ok',{reason:'metadata_only'}),
+    event('find_kit', 'needs_info'), event('find_kit','ready'), event('find_kit','error',{task:null}),
+  ]);
+  assert.deepEqual(a.discovery, {attempts:3,errors:1});
+  assert.deepEqual(a.retrieval, {attempts:4,errors:2,metadataOnly:1});
+  assert.deepEqual(a.expansion, {attempts:2,errors:2});
+  assert.deepEqual([a.requests,a.unlinkedDiscoveries,a.recovered,a.failedOperations], [1,1,1,3]);
+  assert.deepEqual([a.retries,a.retriedOperations], [4,3]);
+  assert.deepEqual(a.useful,{yes:1,known:1});
+});

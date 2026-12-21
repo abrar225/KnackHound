@@ -7,13 +7,14 @@ import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 const nextConfig: NextConfig = {
   env: { KNACKHOUND_RELEASE: createHash("sha256")
     .update(readFileSync("../lib/task-kit.js")).update(readFileSync("../catalog/search-index/index.json"))
-    .update(readFileSync("../lib/intent-contract.js")).digest("hex").slice(0, 10) },
+    .update(readFileSync("../lib/everyday.js")).update(readFileSync("../lib/kit-cards.js"))
+    .update(readFileSync("../lib/upstream-search.js")).update(readFileSync("../lib/intent-contract.js")).digest("hex").slice(0, 10) },
   reactStrictMode: true,
   poweredByHeader: false,
   serverExternalPackages: ["@modelcontextprotocol/sdk", "mysql2"],
   outputFileTracingRoot: path.resolve(process.cwd(), ".."),
   outputFileTracingIncludes: {
-    "/api/**/*": ["../LICENSE", "../registry/**/*.json", "../skills/**/*", "../catalog/federated/**/*"],
+    "/api/**/*": ["./.work/notices.json", "../LICENSE", "../registry/**/*.json", "../skills/**/*", "../catalog/federated/**/*"],
     "/llms.txt": ["../registry/**/*.json", "../catalog/federated/**/*"],
     "/mcp": ["../registry/**/*.json", "../catalog/federated/**/*"],
     "/skills/[domain]/[slug]": ["../skills/**/*"],

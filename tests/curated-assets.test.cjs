@@ -93,3 +93,24 @@ test('managed Hostinger reads normalize packaged modes after verifying content',
   fs.appendFileSync(file, '\nchanged\n');
   assert.throws(() => curatedInventory(root, id).read('SKILL.md'), /recorded checksum/);
 });
+
+test('incomplete installations omit unavailable skills and restore only matching notices', async t => {
+  const id = 'ui-ux/fixing-accessibility';
+  const { dir, root, request } = fixture(t, id);
+  const { control } = require('../bench/claude-replay.cjs');
+  const { findKitCards } = require('../lib/kit-cards');
+  const notice = path.join(dir, 'upstream-licenses/LICENSE');
+  const bytes = fs.readFileSync(notice);
+  fs.unlinkSync(notice);
+  const card = findKitCards(control, { root });
+  assert.notEqual(card.status, 'ready');
+  assert.ok(!card.skills.some(s => s.id === id));
+  assert.doesNotMatch(await (await request()).text(), /knackhound fetch/);
+  const { sha256 } = JSON.parse(fs.readFileSync(path.join(dir, 'SOURCE.json'))).licenseFiles[0];
+  const bundle = path.join(root, 'site/.work/notices.json');
+  fs.mkdirSync(path.dirname(bundle), { recursive: true });
+  fs.writeFileSync(bundle, JSON.stringify({ [sha256]: bytes.toString('base64') }));
+  assert.equal((await (await request()).json()).notices[0].content, bytes.toString());
+  fs.writeFileSync(notice, 'altered');
+  assert.equal((await request()).status, 400);
+});

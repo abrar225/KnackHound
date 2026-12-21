@@ -12,7 +12,7 @@ type Mode = "mcp" | "chat" | "rule";
 const mcpUrl = `${publicSiteOrigin}/api/mcp`;
 const guideUrl = `${publicSiteOrigin}/llms.txt`;
 
-const projectRule = "Before writing code, design specs, or creative assets, call KnackHound find_kit with the user’s brief and constraints (never clone or install the repository into the project). Pick the matching candidate card (or clarify one ambiguity if prompted), read only the active stage’s skill via get_skill (compact: true, focus: brief), and call get_kit only when you need truncated stage checks or an alternative card expanded. Verify every returned check; if KnackHound reports gaps or no_match, state what is missing and continue only within covered parts. If it lists candidates, read one with get_skill only when it clearly fits the brief.";
+const projectRule = "For a task needing guidance, call KnackHound find_kit once with the user’s brief and constraints (never clone or install the repository into the project). Use the check and links directly. Clarify only if needed. For extra detail read the active skill with get_skill (compact: true, focus: brief) or expand more stages with get_kit. Avoid identical retries. Verify every returned check; if KnackHound reports gaps or no_match, state what is missing and continue only within covered parts. If it lists candidates, read one with get_skill only when it clearly fits the brief.";
 
 function modeFor(client: string): Mode {
   return client === "chatgpt" || client === "gemini" ? "chat" : "mcp";

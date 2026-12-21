@@ -1,0 +1,144 @@
+{
+  "f6497cf3-a1d1-414c-911d-4d935113ef4e": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "deep-research"
+    ],
+    "action": "Explain the concept and link key papers."
+  },
+  "6dc5921b-2063-4ed0-8cf5-5f632abe8339": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "scientific-db-pubmed-database",
+      "research"
+    ],
+    "action": "Cite statistics with dates, sources and limitations."
+  },
+  "832fa172-391d-4340-9821-717fdb136a31": {
+    "category": "research",
+    "accept": [
+      "paper-deep-reading",
+      "research-summarizer"
+    ],
+    "action": "Locate the mechanism in the original paper."
+  },
+  "fb6ae52a-0f67-4a65-a9f3-f997faff7d0f": {
+    "category": "research",
+    "accept": [
+      "scientific-writing"
+    ],
+    "action": "Separate report sections, observations and evidence."
+  },
+  "ae06e523-39ca-48ff-9d12-8a4e55a88eeb": {
+    "category": "research",
+    "accept": [
+      "research",
+      "deep-research",
+      "research-summarizer",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Compare evidence and limitations in economic studies."
+  },
+  "6a8ec8f9-da18-4c12-ab7a-953db8836b56": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Trace the supporting evidence for natural selection."
+  },
+  "839fea89-d95e-44d6-a0ce-21f940860983": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Compare materials using relevant studies with caveats."
+  },
+  "f8f8d5f3-2274-4e4d-ab08-8c1cc19ec122": {
+    "category": "meals",
+    "accept": [
+      "healthy-recipes",
+      "food-guide-recipes"
+    ],
+    "action": "Give a practical desk-friendly snack suggestion."
+  },
+  "05e628f8-9447-4147-941c-6425e2f45623": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Three options using only the listed ingredients."
+  },
+  "50960c0c-9d1b-4f4e-ae98-1ae5e4753e78": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Show measured ingredients and preparation for the dessert."
+  },
+  "ecde464b-a5c9-43dc-8a46-da81d0c632ed": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Give usable recipes incorporating whole cinnamon sticks."
+  },
+  "a7c031a6-8bed-4cc4-a597-f375f5a61519": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Use grams and give baking steps."
+  },
+  "d75f52e2-4304-494e-ae29-c9af8d252593": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Respect both dietary restrictions."
+  },
+  "1cf20e9a-086f-4940-97f6-fa580959118b": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Replace unavailable butter and give preparation steps."
+  },
+  "766fad7e-8d08-4f17-b57b-8b6971411cfa": {
+    "category": "meals",
+    "accept": [
+      "healthy-recipes",
+      "meal-planning"
+    ],
+    "action": "Identify vegan protein sources and explain their role."
+  },
+  "0e265d83-1750-4c2a-95c2-8c2dfb1cf780": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "activity-planner",
+      "nhs-strength"
+    ],
+    "action": "Provide six movements with appropriate adaptations."
+  },
+  "902609ce-13e4-4e52-863b-943bbf70ca34": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Explain effects of walking and supporting evidence."
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "before": {
+    "overall": {
+      "n": 23,
+      "eligible": 15,
+      "top1": 3,
+      "recall5": 4,
+      "falseNoMatch": 11,
+      "confidentWrong": 0,
+      "ready": 0,
+      "useful": 1,
+      "conflict": 0,
+      "error": 0,
+      "arguments": 742,
+      "response": 6024,
+      "resultBytes": 25039,
+      "p50": 22.74,
+      "p95": 39.96
+    },
+    "categories": {
+      "research": {
+        "n": 6,
+        "eligible": 5,
+        "top1": 1,
+        "recall5": 2,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 215,
+        "response": 1964,
+        "resultBytes": 8439,
+        "p50": 22.82,
+        "p95": 40.16
+      },
+      "writing": {
+        "n": 5,
+        "eligible": 3,
+        "top1": 2,
+        "recall5": 2,
+        "falseNoMatch": 1,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 195,
+        "response": 1567,
+        "resultBytes": 6300,
+        "p50": 27.44,
+        "p95": 39.96
+      },
+      "meals": {
+        "n": 6,
+        "eligible": 3,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 146,
+        "response": 1096,
+        "resultBytes": 4574,
+        "p50": 18.78,
+        "p95": 25.21
+      },
+      "fitness": {
+        "n": 6,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 186,
+        "response": 1397,
+        "resultBytes": 5726,
+        "p50": 21.8,
+        "p95": 33.19
+      }
+    },
+    "board": {
+      "original": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 12.06
+      },
+      "arrayOnly": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 9.6
+      },
+      "canonical": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 8.22
+      },
+      "detail": {
+        "error": false,
+        "response": 1159,
+        "resultBytes": 5148,
+        "ms": 8.41
+      },
+      "accessibility": {
+        "error": false,
+        "response": 1092,
+        "resultBytes": 4349,
+        "ms": 1.12
+      }
+    },
+    "cold_ms": 511.46,
+    "statuses": {
+      "no_match": 22,
+      "partial": 1
+    },
+    "disconnectedProbes": {
+      "get_skill": {
+        "all": {
+          "attempts": 13,
+          "successes": 6
+        },
+        "shared": {
+          "attempts": 11,
+          "successes": 5
+        }
+      },
+      "get_kit": {
+        "all": {
+          "attempts": 1,
+          "successes": 1
+        },
+        "shared": {
+          "attempts": 1,
+          "successes": 1
+        }
+      },
+      "get_resource": {
+        "all": {
+          "attempts": 1,
+          "successes": 1
+        },
+        "shared": {
+          "attempts": 1,
+          "successes": 1
+        }
+      }
+    },
+    "warningCards": 0,
+    "flaggedFailedIDs": 0,
+    "explicitOffline": {
+      "requests": 23,
+      "offered": 12,
+      "distinct": 11,
+      "failed": 0,
+      "resources": 0,
+      "network": 0
+    }
+  },
+  "after": {
+    "overall": {
+      "n": 23,
+      "eligible": 15,
+      "top1": 4,
+      "recall5": 5,
+      "falseNoMatch": 8,
+      "confidentWrong": 0,
+      "ready": 0,
+      "useful": 1,
+      "conflict": 0,
+      "error": 0,
+      "arguments": 742,
+      "response": 6337,
+      "resultBytes": 26159,
+      "p50": 22.13,
+      "p95": 38.55
+    },
+    "categories": {
+      "research": {
+        "n": 6,
+        "eligible": 5,
+        "top1": 0,
+        "recall5": 1,
+        "falseNoMatch": 2,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 215,
+        "response": 2094,
+        "resultBytes": 8885,
+        "p50": 23.1,
+        "p95": 38.55
+      },
+      "writing": {
+        "n": 5,
+        "eligible": 3,
+        "top1": 2,
+        "recall5": 2,
+        "falseNoMatch": 1,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 195,
+        "response": 1555,
+        "resultBytes": 6220,
+        "p50": 27.28,
+        "p95": 39.36
+      },
+      "meals": {
+        "n": 6,
+        "eligible": 3,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 2,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 146,
+        "response": 1169,
+        "resultBytes": 4895,
+        "p50": 18.24,
+        "p95": 24.71
+      },
+      "fitness": {
+        "n": 6,
+        "eligible": 4,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 186,
+        "response": 1519,
+        "resultBytes": 6159,
+        "p50": 21.12,
+        "p95": 32.21
+      }
+    },
+    "board": {
+      "original": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 10.21
+      },
+      "arrayOnly": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 8.38
+      },
+      "canonical": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 8.29
+      },
+      "detail": {
+        "error": false,
+        "response": 1159,
+        "resultBytes": 5148,
+        "ms": 8.73
+      },
+      "accessibility": {
+        "error": false,
+        "response": 1092,
+        "resultBytes": 4349,
+        "ms": 0.98
+      }
+    },
+    "cold_ms": 457.47,
+    "statuses": {
+      "no_match": 18,
+      "partial": 5
+    },
+    "disconnectedProbes": {
+      "get_skill": {
+        "all": {
+          "attempts": 12,
+          "successes": 9
+        },
+        "shared": {
+          "attempts": 11,
+          "successes": 8
+        }
+      },
+      "get_kit": {
+        "all": {
+          "attempts": 5,
+          "successes": 5
+        },
+        "shared": {
+          "attempts": 1,
+          "successes": 1
+        }
+      },
+      "get_resource": {
+        "all": {
+          "attempts": 4,
+          "successes": 4
+        },
+        "shared": {
+          "attempts": 1,
+          "successes": 1
+        }
+      }
+    },
+    "warningCards": 3,
+    "flaggedFailedIDs": 3,
+    "explicitOffline": {
+      "requests": 23,
+      "offered": 15,
+      "distinct": 12,
+      "failed": 0,
+      "resources": 0,
+      "network": 0
+    }
+  }
+}

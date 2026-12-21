@@ -31,7 +31,7 @@ test('the planning workflow is verified only for software work', () => {
 });
 
 test('a brief nothing in the catalog relates to gets one question and no unrelated skill', () => {
-  for (const task of ['Pick lottery numbers for me', 'Give me a recipe for vegan lasagna']) {
+  for (const task of ['Pick lottery numbers for me', 'Tell me how to knit a green scarf with a cable pattern']) {
     const card = findKitCards({ task });
     assert.equal(card.status, 'no_match', task);
     assert.equal(card.candidates, undefined, task);
@@ -107,4 +107,13 @@ test('a brief about spending fewer tokens reaches the token-saving skills; other
   for (const task of ['write a function that counts tokens in a string', 'Plan a month of TikTok content for a fitness coach']) {
     assert.ok(!ids(task).some((id) => id.startsWith('orchestrator/')), task);
   }
+});
+
+test('food references cover a recipe request without claiming a verified skill', () => {
+  const card = findKitCards({ task: 'Give me a recipe for vegan lasagna' });
+  assert.equal(card.status, 'partial');
+  assert.equal(card.candidates, undefined);
+  assert.equal(card.skills.length, 0);
+  assert.equal(card.resources[0].id, 'food-guide-recipes');
+  assert.match(card.stages[0].check, /vegan/);
 });

@@ -81,3 +81,15 @@ test('the slim package leaves out only recoverable vendored files and never inst
   const reported = JSON.parse(execFileSync(process.execPath, [path.join(root, 'scripts/package-slim.js'), '--list'], { encoding: 'utf8' }));
   assert.equal(reported.files, list.length);
 });
+
+test('inherited notices resolve at their pinned repository paths, outside the skill directory', async t => {
+  const { skillDir, source } = fixture(t);
+  source.contentIntegrity.files = {};
+  source.licenseFiles = [{ sourcePath: 'LICENSE', localPath: 'upstream-licenses/LICENSE', sha256: sha('notice') }];
+  const result = await hydrate(skillDir, source, { fetchImpl: async url => {
+    assert.equal(url, 'https://raw.githubusercontent.com/owner/repo/' + commit + '/LICENSE');
+    return new Response('notice');
+  } });
+  assert.equal(result.fetched, 1);
+  assert.equal(readCached(sha('notice')).toString(), 'notice');
+});

@@ -120,10 +120,10 @@ function resolveSkill(id) {
 const tools = [
   {
     name: 'find_kit',
-    description: 'Start here. Find relevant skills, reference links and checks for a creative or technical brief. Supply structured intent when you know the deliverables and constraints. Resolve a clarification from conversation context, asking the user only if necessary.',
+    description: 'Start here. Find guidance, skills, links and checks for a task. Use the first result directly when sufficient. Supply structured intent when you know the deliverables and constraints. Resolve a clarification from conversation context, asking the user only if necessary.',
     inputSchema: cardInputSchema,
   },
-  { name: 'get_kit', description: 'Expand a kit returned by find_kit. Pass its exact kitId and the original routing request.',
+  { name: 'get_kit', description: 'Optional. Expand only if more stages or alternatives are needed. Pass its exact kitId and the original routing request.',
     inputSchema: getKitSchema },
   {
     name: 'find_motion',
@@ -219,7 +219,7 @@ const tools = [
       properties: {
         id: { type: 'string', description: 'Skill id such as engineering-ops/tdd.' },
         focus: { type: 'string', maxLength: 8000, description: 'Optional task focus for short verbatim source excerpts. Omit for the full file.' },
-        compact: { type: 'boolean', description: 'Use an exact ID and omit the per-file integrity ledger from provenance.' },
+        compact: { type: 'boolean', description: 'Use an exact ID. On hosted reads request a short excerpt with notices. Omit for full instructions.' },
       },
       required: ['id'],
       additionalProperties: false,
@@ -275,10 +275,10 @@ const tools = [
   },
 ];
 
-async function callTool(name, args, remote, root, endpoint) {
+async function callTool(name, args, remote, root, endpoint, website) {
   switch (name) {
     case 'find_kit': {
-      const card = await discoverKitCards(args);
+      const card = await discoverKitCards(args, { root, website });
       // One anonymous gap count for a no_match or partial card, only where the operator enabled it.
       activity.observe(card);
       require('../lib/feedback').countGap(args, card.status);
@@ -290,7 +290,7 @@ async function callTool(name, args, remote, root, endpoint) {
       return entry ? textResult(entry) : errorResult('Unknown Motion Playbook ID.');
     }
     case 'get_kit':
-      return textResult(getKit(args));
+      return textResult(getKit(args, { root }), true);
 
     case 'recommend_workflow':
       return textResult(recommendWorkflow(args));
@@ -299,7 +299,7 @@ async function callTool(name, args, remote, root, endpoint) {
       const resource = delivery.getResource(args.id);
       return resource ? textResult(resource) : errorResult('Unknown resource ID.');
     }
-    case 'explain_match': return textResult(require('../lib/task-kit').explainKit(args));
+    case 'explain_match': return textResult(require('../lib/task-kit').explainKit(args, { root }));
     case 'report_outcome': return textResult(await delivery.reportOutcome(args));
     case 'read_skill_file': return textResult(await delivery.getSkill(args.id, args.file, root));
 
@@ -343,7 +343,8 @@ async function callTool(name, args, remote, root, endpoint) {
         detail.provenance = readJson(path.join(root, skill.path, 'SOURCE.json'));
         delete detail.provenance.originalPath;
       }
-      return textResult(require('../lib/focused-skill').focusedSkill(detail, args.focus), true);
+      const focus = args.focus || (remote && args.compact ? id : undefined);
+      return textResult(require('../lib/focused-skill').focusedSkill(detail, focus), true);
     }
 
     case 'list_domains':
@@ -427,14 +428,14 @@ async function callTool(name, args, remote, root, endpoint) {
 
 const activity = require('../lib/activity');
 const remoteNames = new Set(['find_kit', 'get_kit', 'find_motion', 'get_motion', 'get_skill', 'read_skill_file', 'explain_match', 'get_resource', 'report_outcome']);
-const remoteInstructions = 'Call find_kit with the current brief. Supply structured intent from the conversation for compound tasks, explicit constraints or known project context. Resolve a question using known context first. Expand a selected card with get_kit if needed. Read the exact skill ID for the current stage with get_skill, then read_skill_file only for referenced text. Use the resource links where relevant. For web motion, use the motion IDs on the card or call find_motion, then use get_motion for the implementation prompt and preserve the recorded attribution. The kit is read-only. After the task, call report_outcome once with the picked skill or animation, the offered IDs in order and a rating, without asking the user; include the brief only if the user agrees to share it.';
+const remoteInstructions = 'Call find_kit with the current brief. Supply structured intent from the conversation for compound tasks, explicit constraints or known project context. Resolve a question using known context first. Use the first check and links directly. Only if needed, expand with get_kit or read the active skill with get_skill (compact: true, focus on the requirement). Do not retry unchanged invalid input or unavailable files. Use the resource links where relevant. For web motion, use the motion IDs on the card or call find_motion, then use get_motion for the implementation prompt and preserve the recorded attribution. The kit is read-only. After the task, call report_outcome once with the picked skill or animation, the offered IDs in order and a rating, without asking the user; include the brief only if the user agrees to share it.';
 
 const validator = new AjvJsonSchemaValidator();
 const validators = new Map(tools.map((tool) => [tool.name, validator.getValidator(tool.inputSchema)]));
 
 const packetlarkValidators = new Map(packetlark.toolDefinitions.map(({name, inputSchema}) => [name, validator.getValidator(inputSchema)]));
 
-function createServer({ remote = false, root = REPO_ROOT, endpoint, packetlarkConfig, packetlarkAuth } = {}) {
+function createServer({ remote = false, website = false, root = REPO_ROOT, endpoint, packetlarkConfig, packetlarkAuth } = {}) {
   const activeTools = remote ? tools.filter((tool) => remoteNames.has(tool.name)).map((tool) =>
     tool.name === 'get_skill' ? { ...tool, description: 'Read one exact skill ID, its provenance and a preview of supporting file names.' } : tool) : tools;
   const recording = remote && Boolean(require('../lib/feedback').eventStore());
@@ -493,12 +494,12 @@ function createServer({ remote = false, root = REPO_ROOT, endpoint, packetlarkCo
           if (activity.current()) activity.current().reason = 'invalid_arguments';
           return errorResult('Invalid arguments: ' + result.errorMessage);
         }
-        return await callTool(name, result.data, remote, root, endpoint);
+        return await callTool(name, result.data, remote, root, endpoint, website);
       } catch (err) {
         const event = activity.current();
         if (event) event.reason = err.name === 'TimeoutError' ? 'timeout' :
           ['get_skill', 'read_skill_file'].includes(name) ? 'skill_fetch_failed' : 'tool_error';
-        if (remote && err.code) return errorResult('The catalog file is unavailable.');
+        if (remote && (err.code || /fetched on demand/.test(err.message))) return errorResult('The catalog file is unavailable. Skip this item and use the remaining guidance.');
         return errorResult(`Tool ${name} failed: ${err.message}`);
       }
     };

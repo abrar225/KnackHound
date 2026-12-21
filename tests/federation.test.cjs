@@ -522,3 +522,28 @@ test('discovery paces queries per source to stay inside published rate limits', 
   assert.deepEqual(waits.filter((ms) => ms === 2100).length, 2);
   assert.deepEqual(waits.filter((ms) => ms === 6500).length, 1);
 });
+
+test('pinned downloads coalesce, verify before reuse and recover after failed reads', async t => {
+  const fs = require('node:fs');
+  const { snapshotPath } = require('../lib/federation');
+  const skill = {id:'federated/example/sample/example', title:'Example', checksum:digest(body),
+    license:'MIT',status:'approved',scan:{flags:[]},upstream:{repo:'example/sample',commit,path:'SKILL.md'},
+    licenseEvidence:[{name:'LICENSE',path:'LICENSE',sha256:digest(notice)}],
+    mirror:[digest(body),digest(notice)],skillAssets:[]};
+  const read = fs.readFileSync;
+  t.mock.method(fs,'readFileSync',function(file,...args) {
+    if (file === snapshotPath) return JSON.stringify({schemaVersion:1,entries:[skill]});
+    return read.call(fs,file,...args);
+  });
+  let calls = 0;
+  t.mock.method(global,'fetch',async url => {
+    calls++;
+    if (url.endsWith('LICENSE')) return new Response(notice);
+    return new Response(calls===2 ? 'incorrect' : body);
+  });
+  await assert.rejects(fetchFederatedSkill(skill.id),/checksum/);
+  const results = await Promise.all([fetchFederatedSkill(skill.id),fetchFederatedSkill(skill.id)]);
+  assert.ok(results.every(r=>r.instructions===body.toString() && r.notices[0].content===notice.toString()));
+  await fetchFederatedSkill(skill.id);
+  assert.equal(calls,3);
+});

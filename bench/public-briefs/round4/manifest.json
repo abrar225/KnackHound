@@ -1,0 +1,14 @@
+{
+  "before": {
+    "lib/everyday.js": "8b2d6300bd43515626d379e58c87128eb206006406a34abaaf4ee7d6c6ce270d",
+    "lib/kit-cards.js": "3681e33ecd151e212e0a100106c383ef211a8b9220be06039066ed79f94f357b",
+    "lib/task-kit.js": "25ed838e680d014d47eade9eb4249102d5d05da52bc8324dce52b62875099709",
+    "lib/upstream-search.js": "8852c35ec529922b263588e221dc36fcee9338903f0e1551e2947358bc0e36ab"
+  },
+  "after": {
+    "lib/everyday.js": "6f83ede98f2333e9e9f878c4e6ed2269f98869af8e798cb90bbdb32507970e18",
+    "lib/kit-cards.js": "90c4514e2c5cc962a663489e2fdf2cd1ea56593cc4ded2a11d025b7e23275f58",
+    "lib/task-kit.js": "2f05baf666ce72787b98eecddef5f98b9e2ad1d205e44d393a44a31196fbfc1b",
+    "lib/upstream-search.js": "fe4c069ffcef117a2574182b9a4f27863299cfae0aa7f6a160ab216de9f9c6f9"
+  }
+}

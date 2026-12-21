@@ -1,0 +1,35 @@
+message_id,category,build,eligible,status,top1,recall5,false_no_match,confident_wrong,useful_action,review_key,top_five_ids,result_tokens,elapsed_ms
+f6497cf3-a1d1-414c-911d-4d935113ef4e,research,before,1,no_match,0,0,1,0,0,da3735e86356,federated/coreyhaines31/marketingskills/link-building federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search research-science/scientific-thinking-scholar-evaluation federated/xuzhen-li/literature-review-skills/paper-deep-reading federated/karero/croftweaver/internal-link-audit,359,33.457
+6dc5921b-2063-4ed0-8cf5-5f632abe8339,research,before,1,no_match,0,0,1,0,0,3fb233915817,federated/alirezarezvani/claude-skills/marketing-psychology federated/shalintripathi/saas-marketing-agents/social-media-ops federated/timonwa/writing-skills/social-media-posts federated/social-media-skills/skills/content-research-and-sourcing federated/wshobson/agents/social-evidence-research,410,41.358
+832fa172-391d-4340-9821-717fdb136a31,research,before,1,no_match,0,0,1,0,0,b96cdeca5b2c,federated/laplacianai/manimvox/manimvox-paper 3d-games/blender-asset-qa,263,25.901
+fb6ae52a-0f67-4a65-a9f3-f997faff7d0f,research,before,1,no_match,0,0,1,0,0,81a3a8538714,,192,27.277
+ae06e523-39ca-48ff-9d12-8a4e55a88eeb,research,before,1,no_match,0,0,1,0,0,19f0ef3e52ee,,186,19.785
+6a8ec8f9-da18-4c12-ab7a-953db8836b56,research,before,1,no_match,0,0,1,0,0,92582bc2da1b,federated/pinjun99/systematic-review-skills/systematic-review-certainty-of-evidence federated/wshobson/agents/social-evidence-research federated/vambrocop/evidenceforge/evidence-synthesis-forge federated/pinjun99/systematic-review-skills/systematic-review-synthesis-planning federated/anthropics/skills/discernment-nudge,402,28.481
+839fea89-d95e-44d6-a0ce-21f940860983,research,before,1,no_match,0,0,1,0,0,bd9e026f7bf0,federated/iart-ai/web-animation-skills/glassmorphism,200,29.247
+f8f8d5f3-2274-4e4d-ab08-8c1cc19ec122,meals,before,1,partial,1,1,0,0,0,e81866150df2,healthy-recipes,231,17.474
+05e628f8-9447-4147-941c-6425e2f45623,meals,before,1,partial,1,1,0,0,0,f0a64a1f92f2,food-guide-recipes,248,19.167
+50960c0c-9d1b-4f4e-ae98-1ae5e4753e78,meals,before,1,no_match,0,0,1,0,0,b5d0f8876079,,180,18.595
+ecde464b-a5c9-43dc-8a46-da81d0c632ed,meals,before,1,partial,1,1,0,0,1,4572cea898a3,food-guide-recipes,248,17.913
+a7c031a6-8bed-4cc4-a597-f375f5a61519,meals,before,1,no_match,0,0,1,0,0,f24e48d5eddf,3d-games/blender-texture-baking,191,22.907
+d75f52e2-4304-494e-ae29-c9af8d252593,meals,before,1,no_match,0,0,1,0,0,84f2131a16e7,,198,21.922
+1cf20e9a-086f-4940-97f6-fa580959118b,meals,before,1,no_match,0,0,1,0,0,c3c90d5919f5,,184,21.118
+766fad7e-8d08-4f17-b57b-8b6971411cfa,meals,before,1,no_match,0,0,1,0,0,f092f34150d3,,194,21.83
+0e265d83-1750-4c2a-95c2-8c2dfb1cf780,fitness,before,1,no_match,0,0,1,0,0,be80917c5c57,,188,26.619
+902609ce-13e4-4e52-863b-943bbf70ca34,fitness,before,1,no_match,0,0,1,0,0,d31352cbe34e,federated/gooseworks-ai/goose-skills/analyze-performance federated/obra/superpowers/diagnosing-superpowers engineering-ops/debugging-and-error-recovery engineering-ops/doubt-driven-development federated/gooseworks-ai/goose-skills/learn-my-brand,372,30.975
+f6497cf3-a1d1-414c-911d-4d935113ef4e,research,after,1,no_match,0,0,1,0,0,da3735e86356,federated/coreyhaines31/marketingskills/link-building federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search research-science/scientific-thinking-scholar-evaluation federated/xuzhen-li/literature-review-skills/paper-deep-reading federated/karero/croftweaver/internal-link-audit,305,29.968
+6dc5921b-2063-4ed0-8cf5-5f632abe8339,research,after,1,no_match,0,0,1,0,0,3fb233915817,federated/alirezarezvani/claude-skills/marketing-psychology federated/shalintripathi/saas-marketing-agents/social-media-ops federated/timonwa/writing-skills/social-media-posts federated/social-media-skills/skills/content-research-and-sourcing federated/wshobson/agents/social-evidence-research,331,42.601
+832fa172-391d-4340-9821-717fdb136a31,research,after,1,no_match,0,0,1,0,0,b96cdeca5b2c,federated/laplacianai/manimvox/manimvox-paper 3d-games/blender-asset-qa,201,25.558
+fb6ae52a-0f67-4a65-a9f3-f997faff7d0f,research,after,1,no_match,0,0,1,0,0,b53f37fbbd8c,,116,30.759
+ae06e523-39ca-48ff-9d12-8a4e55a88eeb,research,after,1,no_match,0,0,1,0,0,bfafe8f0cecf,,116,19.252
+6a8ec8f9-da18-4c12-ab7a-953db8836b56,research,after,1,no_match,0,0,1,0,0,92582bc2da1b,federated/pinjun99/systematic-review-skills/systematic-review-certainty-of-evidence federated/wshobson/agents/social-evidence-research federated/vambrocop/evidenceforge/evidence-synthesis-forge federated/pinjun99/systematic-review-skills/systematic-review-synthesis-planning federated/anthropics/skills/discernment-nudge,328,27.655
+839fea89-d95e-44d6-a0ce-21f940860983,research,after,1,no_match,0,0,1,0,0,bd9e026f7bf0,federated/iart-ai/web-animation-skills/glassmorphism,154,28.022
+f8f8d5f3-2274-4e4d-ab08-8c1cc19ec122,meals,after,1,partial,1,1,0,0,0,e81866150df2,healthy-recipes,231,18.012
+05e628f8-9447-4147-941c-6425e2f45623,meals,after,1,partial,1,1,0,0,0,f0a64a1f92f2,food-guide-recipes,248,20.784
+50960c0c-9d1b-4f4e-ae98-1ae5e4753e78,meals,after,1,partial,1,1,0,0,1,0c36e68c8753,food-guide-recipes,248,16.212
+ecde464b-a5c9-43dc-8a46-da81d0c632ed,meals,after,1,partial,1,1,0,0,1,4572cea898a3,food-guide-recipes,248,17.368
+a7c031a6-8bed-4cc4-a597-f375f5a61519,meals,after,1,partial,1,1,0,0,0,3eabd6e50fb0,food-guide-recipes,248,19.591
+d75f52e2-4304-494e-ae29-c9af8d252593,meals,after,1,no_match,0,0,1,0,0,61d595011293,,116,23.151
+1cf20e9a-086f-4940-97f6-fa580959118b,meals,after,1,partial,1,1,0,0,0,0bfbdac66f54,food-guide-recipes,248,17.87
+766fad7e-8d08-4f17-b57b-8b6971411cfa,meals,after,1,no_match,0,0,1,0,0,fa3baadd6ae7,,116,23.057
+0e265d83-1750-4c2a-95c2-8c2dfb1cf780,fitness,after,1,no_match,0,0,1,0,0,fbb89d8dfd2d,,116,26.625
+902609ce-13e4-4e52-863b-943bbf70ca34,fitness,after,1,no_match,0,0,1,0,0,d31352cbe34e,federated/gooseworks-ai/goose-skills/analyze-performance federated/obra/superpowers/diagnosing-superpowers engineering-ops/debugging-and-error-recovery engineering-ops/doubt-driven-development federated/gooseworks-ai/goose-skills/learn-my-brand,296,28.566

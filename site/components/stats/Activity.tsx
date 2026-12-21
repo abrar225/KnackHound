@@ -11,12 +11,20 @@ type EventRow = {
 };
 export type ActivityData = {
   events: EventRow[];
+  attempts: {
+    attempts: number; operations: number; retries: number; recovered: number; errors: number;
+    requests: number; unlinkedDiscoveries: number; retriedOperations: number; failedOperations: number;
+    discovery: { attempts: number; errors: number }; expansion: { attempts: number; errors: number };
+    retrieval: { attempts: number; errors: number; metadataOnly: number }; useful: { yes: number; known: number };
+    clarifications: number; measuredBytes: number; measuredCalls: number;
+    completed: { yes: number; known: number }; relevant: { yes: number; known: number };
+  };
   health: { enabled: boolean; saved: number; failed: number; dropped: number; duplicates: number; since: string };
   truncated: boolean;
 };
 const label = (value: string) => value.replaceAll("_", " ");
 const channel = (e: EventRow) => e.source === "mcp" ? "MCP / " + e.client : e.source;
-const failure = (e: EventRow) => Boolean(e.reason || e.issues?.length || e.completed === false ||
+const failure = (e: EventRow) => Boolean(e.status === "error" || (e.reason && e.reason !== "clarification") || e.issues?.length || e.completed === false ||
   (e.rating && e.rating !== "useful"));
 const route = (e: EventRow) => e.tool === "find_kit";
 const percent = (n: number, total: number) => total ? Math.round(1000 * n / total) / 10 + "%" : "—";
@@ -128,7 +136,7 @@ function Explorer({ rows }: { rows: EventRow[] }) {
   </section>;
 }
 export function Activity({ data }: { data: ActivityData }) {
-  const { events, health } = data;
+  const { events, health, attempts } = data;
   const routes = events.filter(route);
   const tasks = new Set(routes.map(e => e.task));
   const rated = new Set(events.filter(e => e.stored && e.rating && tasks.has(e.task)).map(e => e.task));
@@ -136,7 +144,7 @@ export function Activity({ data }: { data: ActivityData }) {
   const ready = routes.filter(e => e.status === "ready").length;
   const times = routes.map(e => e.ms).sort((a,b) => a-b);
   const metrics = [
-    ["Routing requests", routes.length, events.length + " total calls"],
+    ["Routing calls", routes.length, events.length + " total calls"],
     ["Ready kits", ready, percent(ready,routes.length) + " of routes"],
     ["No match", routes.filter(e => e.status === "no_match").length, routes.filter(e => e.status === "partial").length + " partial"],
     ["Linked ratings", percent(rated.size,tasks.size), rated.size + " of " + tasks.size + " routing task IDs"],
@@ -145,12 +153,21 @@ export function Activity({ data }: { data: ActivityData }) {
     {data.truncated && <p role="alert">A row limit was reached. Use a shorter window for complete results.</p>}
     {!health.enabled && <p role="alert">Event collection is disabled. Check database, gap counters and activity settings.</p>}
     <div className="stat-metrics">{metrics.map(([title,n,hint]) => <section key={title}><span>{title}</span><strong>{n}</strong><small>{hint}</small></section>)}</div>
+    {attempts && <section>
+      <h2>Reliability and outcomes</h2>
+      <p>{attempts.requests} distinct routing task IDs · {attempts.unlinkedDiscoveries} unlinked searches · {attempts.attempts} calls</p>
+      <p>{attempts.retries} retries across {attempts.retriedOperations} of {attempts.operations} operations · {attempts.recovered} of {attempts.failedOperations} failed operations recovered</p>
+      <p>Errors by call · Search {attempts.discovery.errors}/{attempts.discovery.attempts} · Expansion {attempts.expansion.errors}/{attempts.expansion.attempts} · Retrieval {attempts.retrieval.errors}/{attempts.retrieval.attempts} ({attempts.retrieval.metadataOnly} metadata only)</p>
+      <p>{attempts.errors} technical errors ({percent(attempts.errors, attempts.attempts)}) · {attempts.clarifications} clarification requests</p>
+      <p>Useful · {attempts.useful.yes} of {attempts.useful.known} ratings · Completed · {attempts.completed.yes} of {attempts.completed.known} known reports · Relevant · {attempts.relevant.yes} of {attempts.relevant.known} known reports</p>
+      <p>{attempts.measuredBytes.toLocaleString()} result bytes across {attempts.measuredCalls} measured MCP calls. Token usage depends on the host.</p>
+    </section>}
     <p>Event tracking starts at rollout. Task IDs depend on clients reusing them. Unreported outcomes are unknown.</p>
     <p>{tasks.size} routing task IDs · {linkedFetches.size} with a linked fetch · {tasks.size - rated.size} without a linked rating</p>
     <Diagnosis rows={events} />
     <div className="report-grid">
       <Breakdown title="Calls by source" values={events.map(channel)} />
-      <Breakdown title="Issues and routing gaps" values={events.flatMap(e => [...(e.reason ? [e.reason] : []), ...(e.issues || [])])} />
+      <Breakdown title="Issues and routing gaps" values={events.flatMap(e => [...(e.reason && e.reason !== "clarification" ? [e.reason] : []), ...(e.issues || [])])} />
       <Breakdown title="Technologies requested" values={routes.flatMap(e => e.tools || [])} />
       <Breakdown title="Successful fetches" values={events.flatMap(e => e.item ? [e.item] : [])} />
     </div>
@@ -159,7 +176,7 @@ export function Activity({ data }: { data: ActivityData }) {
       {counts(routes.map(e => e.release)).map(([build,n]) => <p key={build}>{build} · {n} routes · {percent(routes.filter(e => e.release === build && e.status === "ready").length,n)} ready</p>)}
       <p>Median routing time · {times.length ? times[Math.floor((times.length-1)/2)] + " ms" : "—"}</p></section>
       <section><h2>Collection health</h2><p>Current server process since {new Date(health.since).toLocaleString()}</p>
-        <p>{health.saved} saved · {health.duplicates} retries · {health.failed} write failures · {health.dropped} dropped</p>
+        <p>{health.saved} first attempts · {health.duplicates} retries · {health.failed} write failures · {health.dropped} dropped</p>
         <p>Latest stored event · {events[0]?.day || "None in range"}</p></section></div>
   </div>;
 }

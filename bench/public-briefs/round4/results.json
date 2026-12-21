@@ -1,0 +1,474 @@
+{
+  "before": {
+    "overall": {
+      "n": 64,
+      "eligible": 38,
+      "top1": 7,
+      "recall5": 10,
+      "falseNoMatch": 26,
+      "confidentWrong": 1,
+      "ready": 1,
+      "useful": 1,
+      "conflict": 0,
+      "error": 0,
+      "arguments": 2572,
+      "response": 20859,
+      "resultBytes": 85136,
+      "p50": 25.83,
+      "p95": 46.0
+    },
+    "categories": {
+      "research": {
+        "n": 8,
+        "eligible": 6,
+        "top1": 2,
+        "recall5": 2,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 395,
+        "response": 2814,
+        "resultBytes": 11567,
+        "p50": 33.1,
+        "p95": 42.8
+      },
+      "writing": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 1,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 415,
+        "response": 2791,
+        "resultBytes": 11561,
+        "p50": 34.58,
+        "p95": 46.04
+      },
+      "meals": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 269,
+        "response": 1567,
+        "resultBytes": 6421,
+        "p50": 20.28,
+        "p95": 36.54
+      },
+      "fitness": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 335,
+        "response": 2473,
+        "resultBytes": 9988,
+        "p50": 25.83,
+        "p95": 66.49
+      },
+      "developer": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 3,
+        "confidentWrong": 1,
+        "ready": 1,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 324,
+        "response": 3131,
+        "resultBytes": 12591,
+        "p50": 21.42,
+        "p95": 31.97
+      },
+      "design": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 0,
+        "recall5": 1,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 269,
+        "response": 2843,
+        "resultBytes": 11802,
+        "p50": 27.5,
+        "p95": 42.29
+      },
+      "study": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 289,
+        "response": 2763,
+        "resultBytes": 11280,
+        "p50": 22.19,
+        "p95": 40.7
+      },
+      "office": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 3,
+        "recall5": 4,
+        "falseNoMatch": 1,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 276,
+        "response": 2477,
+        "resultBytes": 9926,
+        "p50": 21.1,
+        "p95": 60.09
+      }
+    },
+    "board": {
+      "original": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 18.41
+      },
+      "arrayOnly": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 10.65
+      },
+      "canonical": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 10.8
+      },
+      "detail": {
+        "error": false,
+        "response": 1159,
+        "resultBytes": 5148,
+        "ms": 11.71
+      },
+      "accessibility": {
+        "error": false,
+        "response": 1092,
+        "resultBytes": 4349,
+        "ms": 1.4
+      }
+    },
+    "cold_ms": 550.55,
+    "statuses": {
+      "no_match": 56,
+      "partial": 7,
+      "ready": 1
+    },
+    "networkWarnings": 27,
+    "explicitOffline": {
+      "requests": 64,
+      "offered": 51,
+      "distinct": 49,
+      "failed": 0,
+      "resources": 0,
+      "network": 0
+    },
+    "disconnected": {
+      "get_kit": {
+        "all": {
+          "attempts": 7,
+          "failed": 0
+        },
+        "shared": {
+          "attempts": 7,
+          "failed": 0
+        }
+      },
+      "get_skill": {
+        "all": {
+          "attempts": 48,
+          "failed": 24
+        },
+        "shared": {
+          "attempts": 47,
+          "failed": 23
+        }
+      },
+      "get_resource": {
+        "all": {
+          "attempts": 4,
+          "failed": 0
+        },
+        "shared": {
+          "attempts": 4,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "after": {
+    "overall": {
+      "n": 64,
+      "eligible": 38,
+      "top1": 10,
+      "recall5": 13,
+      "falseNoMatch": 23,
+      "confidentWrong": 1,
+      "ready": 1,
+      "useful": 2,
+      "conflict": 0,
+      "error": 0,
+      "arguments": 2572,
+      "response": 17376,
+      "resultBytes": 67858,
+      "p50": 25.23,
+      "p95": 44.43
+    },
+    "categories": {
+      "research": {
+        "n": 8,
+        "eligible": 6,
+        "top1": 2,
+        "recall5": 2,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 395,
+        "response": 2250,
+        "resultBytes": 8719,
+        "p50": 31.83,
+        "p95": 42.37
+      },
+      "writing": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 1,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 415,
+        "response": 2289,
+        "resultBytes": 8939,
+        "p50": 32.98,
+        "p95": 44.6
+      },
+      "meals": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 3,
+        "recall5": 3,
+        "falseNoMatch": 1,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 269,
+        "response": 1588,
+        "resultBytes": 6425,
+        "p50": 19.75,
+        "p95": 35.91
+      },
+      "fitness": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 335,
+        "response": 1986,
+        "resultBytes": 7678,
+        "p50": 26.35,
+        "p95": 66.24
+      },
+      "developer": {
+        "n": 8,
+        "eligible": 4,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 3,
+        "confidentWrong": 1,
+        "ready": 1,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 324,
+        "response": 2548,
+        "resultBytes": 9811,
+        "p50": 21.17,
+        "p95": 31.71
+      },
+      "design": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 0,
+        "recall5": 1,
+        "falseNoMatch": 3,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 269,
+        "response": 2336,
+        "resultBytes": 9310,
+        "p50": 24.43,
+        "p95": 42.54
+      },
+      "study": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 1,
+        "recall5": 1,
+        "falseNoMatch": 4,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 289,
+        "response": 2214,
+        "resultBytes": 8690,
+        "p50": 22.63,
+        "p95": 40.44
+      },
+      "office": {
+        "n": 8,
+        "eligible": 5,
+        "top1": 3,
+        "recall5": 4,
+        "falseNoMatch": 1,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 0,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 276,
+        "response": 2165,
+        "resultBytes": 8286,
+        "p50": 19.08,
+        "p95": 42.83
+      }
+    },
+    "board": {
+      "original": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 13.95
+      },
+      "arrayOnly": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 12.46
+      },
+      "canonical": {
+        "error": false,
+        "response": 354,
+        "resultBytes": 1429,
+        "ms": 12.56
+      },
+      "detail": {
+        "error": false,
+        "response": 1159,
+        "resultBytes": 5148,
+        "ms": 13.59
+      },
+      "accessibility": {
+        "error": false,
+        "response": 1092,
+        "resultBytes": 4349,
+        "ms": 2.05
+      }
+    },
+    "cold_ms": 509.2,
+    "statuses": {
+      "no_match": 52,
+      "partial": 11,
+      "ready": 1
+    },
+    "networkWarnings": 26,
+    "explicitOffline": {
+      "requests": 64,
+      "offered": 50,
+      "distinct": 49,
+      "failed": 0,
+      "resources": 0,
+      "network": 0
+    },
+    "disconnected": {
+      "get_kit": {
+        "all": {
+          "attempts": 11,
+          "failed": 0
+        },
+        "shared": {
+          "attempts": 7,
+          "failed": 0
+        }
+      },
+      "get_skill": {
+        "all": {
+          "attempts": 47,
+          "failed": 23
+        },
+        "shared": {
+          "attempts": 47,
+          "failed": 23
+        }
+      },
+      "get_resource": {
+        "all": {
+          "attempts": 4,
+          "failed": 0
+        },
+        "shared": {
+          "attempts": 4,
+          "failed": 0
+        }
+      }
+    }
+  }
+}

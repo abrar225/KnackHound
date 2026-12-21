@@ -14,7 +14,7 @@ import { KitFeedback, SuggestionForm } from "./KitFeedback";
 const examples = [
   { label: "React portfolio", task: "Redesign my portfolio website in React" },
   { label: "Motion hero", task: "Build a motion hero with kinetic typography and reduced-motion support" },
-  { label: "Developer docs", task: "Write a quickstart guide for a new API" },
+  { label: "Study plan", task: "Help me prepare for a biology exam with a study plan and practice questions" },
 ];
 
 function phaseLabel(phase: IntegrationPhase) {
@@ -29,23 +29,26 @@ type CandidateCard = {
   title: string;
   status: string;
   skills: string[];
-  resources: string[];
-  check: string;
+  resources?: string[];
+  check?: string;
   misses?: string;
 };
 
 type Kit = {
   motion?: ({ id: string; title: string; path: string } | string)[];
   kitId?: string;
+  more?: boolean;
+  requiresNetwork?: boolean;
+  discovery?: { url: string; id: string }[];
   status: string;
   question?: string;
   followUp?: string;
   choices?: { id: string; title: string }[];
   constraints?: string[];
   gaps?: string[];
-  skills?: { id: string; reason: string; license: string; prerequisites?: string[] }[];
-  resources?: { id: string; name: string; url: string; why: string; pricing: string }[];
-  stages?: { id: string; outcome?: string; check: string; skills: string[]; resources: string[] }[];
+  skills?: { id: string; reason?: string; role?: string; license: string; prerequisites?: string[] }[];
+  resources?: { id: string; name: string; url: string; why?: string; pricing: string }[];
+  stages?: { id: string; outcome?: string; check: string; skills?: string[]; resources?: string[] }[];
   alternatives?: CandidateCard[];
   candidates?: { id: string; reason: string; license: string; why?: string; covers?: string[]; missing?: string[]; role?: string }[];
   outcome?: "verified_fit" | "partial_fit" | "needs_info" | "no_verified_fit";
@@ -69,6 +72,7 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
   const [phase, setPhase] = useState<IntegrationPhase>("idle");
   const busy = phase === "finding" || phase === "expanding" || phase === "handoff";
   const [recommendedId, setRecommendedId] = useState<string>();
+  const [external, setExternal] = useState(true);
   const [err, setErr] = useState("");
   const [handoff, setHandoff] = useState("");
   const [selectedWorkflow, setSelectedWorkflow] = useState<string>();
@@ -107,16 +111,13 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
       const cardRes = await fetch("/api/kit?format=card", {
         method: "POST",
         headers: activityHeaders(),
-        body: JSON.stringify(request),
+        body: JSON.stringify(external ? request : { ...request, upstream: false }),
         signal: controller.signal,
       });
       if (!cardRes.ok) throw new Error(await cardRes.text());
       const card: Kit = await cardRes.json();
       if (controller.signal.aborted) return;
-      if (card.kitId) setPhase("expanding");
-      const full = card.kitId ? await selectCard(card.kitId, brief, workflow, controller.signal) : card;
-      if (controller.signal.aborted) return;
-      setRecommendations(full, card.alternatives ?? []);
+      setRecommendations(card, card.alternatives ?? []);
     } catch (error) {
       if (!controller.signal.aborted) {
         setErr(error instanceof Error ? error.message : "Could not load a kit.");
@@ -158,7 +159,7 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
     setHandoff("");
     try {
       const alternative = await selectCard(id, task, selectedWorkflow, controller.signal);
-      if (!controller.signal.aborted) setKit(alternative);
+      if (!controller.signal.aborted) setKit({ ...alternative, discovery: kit?.discovery });
     } catch (error) {
       if (!controller.signal.aborted) setErr(error instanceof Error ? error.message : "Could not expand alternative.");
     } finally {
@@ -206,11 +207,13 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
             <header>
               <p className="kh-mcp-eyebrow"><Search size={16} aria-hidden="true" /> Task finder</p>
               <h2 id="task-finder-title">What are you working on?</h2>
-              <p>Include your stack, what you want to make, and any constraints.</p>
+              <p>Describe the result you need, who it’s for and any limits.</p>
             </header>
             <TextArea label="Describe your task" value={task} maxLength={8000} rows={4}
-              placeholder="Redesign my portfolio in React. Keep the existing stack and support reduced motion."
+              placeholder="Help me turn meeting notes into a summary and action list for my team."
               onChange={edit} />
+            <label><input type="checkbox" checked={external} onChange={event => setExternal(event.target.checked)} />
+              {" "}Search trusted sites for gaps using public topic labels only</label>
             <section className="kh-mcp-submit" aria-label="Search actions">
               <button type="submit" className="kh-mcp-primary" disabled={busy || !task.trim()}>
                 {phase === "finding" || phase === "expanding" ? "Finding kit…" : "Find my kit"}
@@ -242,6 +245,7 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
                 <small>{kit.question ? "Clarify" : kit.status === "ready" ? "Ready" : kit.status === "partial" ? "Partial" : "No match"}</small>
               </header>}
               {Boolean(kit?.constraints?.length) && <p>Constraints detected: {kit?.constraints?.join(", ")}</p>}
+              {kit?.requiresNetwork && <p>The first skill requires a download. If offline, use the available checks or search again with “offline only”.</p>}
               {kit?.interpretedAs && <p>Read as: {kit.interpretedAs}</p>}
               {kit?.question && <Stack gap={3}><p>{kit.question}</p>
                 {kit.choices?.map((choice) => <Button key={choice.id} label={choice.title} variant="secondary"
@@ -251,7 +255,7 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
                   <h3 className="mb-2 font-mono text-xs uppercase tracking-wide text-bone-muted">Skills · {kit.skills?.length}</h3>
                   {kit.skills?.map((s) => <article key={s.id} className="space-y-2 border-t border-white/15 py-4">
                     <a className="font-mono text-sm font-semibold underline underline-offset-4" href={"/api/kit?" + new URLSearchParams({ id: s.id, format: "markdown" })}>{s.id}</a>
-                    <p className="text-bone">{s.reason}</p>
+                    {s.reason && <p className="text-bone">{s.reason}</p>}
                     <small className="text-bone-muted">{s.license} · <a className="underline" href={"/api/kit?" + new URLSearchParams({ id: s.id, format: "archive" })}>Download this skill</a></small>
                     {s.prerequisites && <p>Requires {s.prerequisites.join(", ")}</p>}
                   </article>)}
@@ -259,7 +263,7 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
                 {Boolean(kit.resources?.length) && <section>
                   <h3 className="mb-2 font-mono text-xs uppercase tracking-wide text-bone-muted">Resources · {kit.resources?.length}</h3>
                   {kit.resources?.map((r) => <article key={r.id} className="space-y-2 border-t border-white/15 py-4">
-                    <a className="font-semibold underline underline-offset-4" href={r.url}>{r.name}</a> <small className="text-bone-muted">{r.pricing}</small><p className="text-bone">{r.why}</p>
+                    <a className="font-semibold underline underline-offset-4" href={r.url}>{r.name}</a> <small className="text-bone-muted">{r.pricing}</small>{r.why && <p className="text-bone">{r.why}</p>}
                   </article>)}
                 </section>}
                 {Boolean(kit.stages?.length) && <section><h3 className="mb-2 font-semibold">Checks</h3>
@@ -278,6 +282,14 @@ export function IntegrationPage({ initialTask = "", catalogStatus }: { initialTa
                   </ul>
                 </section>}
               </Stack>}
+              {kit?.more && kit.kitId && <Button label="Show all stages and details" variant="secondary"
+                isDisabled={busy} onClick={() => void expandAlternative(kit.kitId!)} />}
+              {Boolean(kit?.discovery?.length) && <section>
+                <h3>External references to review</h3>
+                <p>These links have not been verified for this task.</p>
+                <ul>{kit?.discovery?.map(item => <li key={item.url}><a className="underline" href={item.url}
+                  rel="noreferrer" target="_blank">{item.id}</a></li>)}</ul>
+              </section>}
               {kit && (handoff ? <CopyButton value={handoff} label={copyHandoffLabel} /> :
                 <Button label={kit.kitId !== recommendedId ? "Prepare recommended kit for a text-only chat" :
                   handoffHasKit ? "Prepare kit for a text-only chat" : "Prepare brief and gaps to copy"}

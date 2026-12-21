@@ -8,7 +8,13 @@
     "license": "CC-BY-SA-2.5 for docs",
     "description": "The authoritative reference for HTML, CSS, JavaScript, and web APIs.",
     "why": "When an agent is unsure about a platform API, this is the source to check.",
-    "tags": ["web", "reference", "html", "css", "javascript"]
+    "tags": [
+      "web",
+      "reference",
+      "html",
+      "css",
+      "javascript"
+    ]
   },
   {
     "id": "web-dev",
@@ -19,7 +25,11 @@
     "license": "CC-BY-4.0",
     "description": "Google's guidance on performance, accessibility, and modern web capabilities.",
     "why": "Practical Core Web Vitals and accessibility material with measurable advice.",
-    "tags": ["performance", "accessibility", "web"]
+    "tags": [
+      "performance",
+      "accessibility",
+      "web"
+    ]
   },
   {
     "id": "javascript-info",
@@ -30,7 +40,11 @@
     "license": "CC-BY-NC-SA",
     "description": "Deep, modern JavaScript tutorial from fundamentals to advanced topics.",
     "why": "A reliable way to close language gaps before editing unfamiliar code.",
-    "tags": ["javascript", "learning", "reference"]
+    "tags": [
+      "javascript",
+      "learning",
+      "reference"
+    ]
   },
   {
     "id": "roadmap-sh",
@@ -41,7 +55,11 @@
     "license": "community resources",
     "description": "Community roadmaps for frontend, backend, DevOps, AI, and more.",
     "why": "Useful for scoping what a developer or agent needs to learn next.",
-    "tags": ["learning", "roadmaps", "career"]
+    "tags": [
+      "learning",
+      "roadmaps",
+      "career"
+    ]
   },
   {
     "id": "freecodecamp",
@@ -52,7 +70,11 @@
     "license": "BSD-3-Clause for curriculum",
     "description": "Free interactive coding curriculum and certifications.",
     "why": "A no-cost path for fundamentals when someone is starting out.",
-    "tags": ["learning", "curriculum", "free"]
+    "tags": [
+      "learning",
+      "curriculum",
+      "free"
+    ]
   },
   {
     "id": "awesome-selfhosted",
@@ -63,6 +85,297 @@
     "license": "CC-BY-SA-3.0",
     "description": "Large curated list of self-hostable software.",
     "why": "A good starting point when a team wants to avoid a hosted dependency.",
-    "tags": ["self-hosted", "awesome-list", "infrastructure"]
+    "tags": [
+      "self-hosted",
+      "awesome-list",
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "purdue-email",
+    "name": "Purdue OWL Email Etiquette",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Guidance on clear, respectful professional email.",
+    "why": "Check the subject line, greeting and tone for the intended recipient.",
+    "tags": [
+      "writing",
+      "email",
+      "communication"
+    ]
+  },
+  {
+    "id": "study-strategies",
+    "name": "The Learning Scientists study materials",
+    "url": "https://www.learningscientists.org/downloadable-materials",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Study techniques with printable practice materials.",
+    "why": "Choose a practice method and structure review sessions.",
+    "tags": [
+      "learning",
+      "education",
+      "study"
+    ]
+  },
+  {
+    "id": "excel-help",
+    "name": "Microsoft Excel Help",
+    "url": "https://support.microsoft.com/en-us/excel/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Official Excel support for workbooks, formulas and charts.",
+    "why": "Check the requested formula or workbook feature against Excel guidance.",
+    "tags": [
+      "excel",
+      "spreadsheet",
+      "office"
+    ]
+  },
+  {
+    "id": "powerpoint-help",
+    "name": "Microsoft PowerPoint Help",
+    "url": "https://support.microsoft.com/en-us/powerpoint/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Official guidance for creating and presenting PowerPoint slides.",
+    "why": "Check slide layout, presentation and file options.",
+    "tags": [
+      "presentation",
+      "slides",
+      "office"
+    ]
+  },
+  {
+    "id": "sba-planning",
+    "name": "SBA Business Planning",
+    "url": "https://www.sba.gov/counseling/plan-your-business/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "US Small Business Administration guidance for planning a business.",
+    "why": "Check a business plan for market, operating and funding assumptions.",
+    "tags": [
+      "business",
+      "planning",
+      "startup"
+    ]
+  },
+  {
+    "id": "pubmed-help",
+    "name": "PubMed User Guide",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Search and citation help for the PubMed literature index.",
+    "why": "Check biomedical search terms and filters before summarizing the results.",
+    "tags": [
+      "research",
+      "literature",
+      "search"
+    ]
+  },
+  {
+    "id": "meal-planning",
+    "name": "Health Canada Meal Planning",
+    "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations/cook-more-often/plan-what-you-eat.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A guide to planning meals and making a grocery list.",
+    "why": "Organize a week of meals around available ingredients and time.",
+    "tags": [
+      "planning",
+      "meals",
+      "household"
+    ]
+  },
+  {
+    "id": "weekly-planner",
+    "name": "Stanford Weekly Planning",
+    "url": "https://ctl.stanford.edu/weekly-planning-time-blocking-method",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A time-blocking guide for a weekly schedule.",
+    "why": "Check that priorities fit around fixed commitments.",
+    "tags": [
+      "time-management",
+      "planning"
+    ]
+  },
+  {
+    "id": "word-help",
+    "name": "Microsoft Word document guide",
+    "url": "https://support.microsoft.com/en-us/word/training/create-a-document-in-word",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Instructions for creating a Word document.",
+    "why": "Check how to turn a draft into an editable document.",
+    "tags": [
+      "word",
+      "documents"
+    ]
+  },
+  {
+    "id": "activity-planner",
+    "name": "Move Your Way Activity Planner",
+    "url": "https://odphp.health.gov/moveyourway/activity-planner",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A public tool for organizing weekly activities.",
+    "why": "Help someone put their chosen activities on a weekly calendar.",
+    "tags": [
+      "activities",
+      "planning"
+    ]
+  },
+  {
+    "id": "business-letter",
+    "name": "Purdue OWL Business Letters",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A guide to the parts and format of a business letter.",
+    "why": "Check the recipient, salutation, request and signature in a draft.",
+    "tags": [
+      "writing",
+      "letters"
+    ]
+  },
+  {
+    "id": "food-guide-recipes",
+    "name": "Health Canada Recipes",
+    "url": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A collection of recipes organized by meal and dish.",
+    "why": "Compare ingredients with the shopping list and dietary restrictions.",
+    "tags": [
+      "cooking",
+      "recipes"
+    ]
+  },
+  {
+    "id": "nhs-strength",
+    "name": "NHS Strength Exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "An illustrated guide to movements that can be done at home.",
+    "why": "Check equipment and movement instructions before including an activity.",
+    "tags": [
+      "activity",
+      "exercise"
+    ]
+  },
+  {
+    "id": "crossref-search",
+    "name": "Crossref Metadata Search",
+    "url": "https://search.crossref.org/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Search registered scholarly works by title, author or citation.",
+    "why": "Check authors, publication dates and DOI records before citing a work.",
+    "tags": [
+      "citations",
+      "research"
+    ]
+  },
+  {
+    "id": "grant-writing",
+    "name": "Purdue OWL Grant Writing",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/grant_writing/index.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A guide to preparing grant applications.",
+    "why": "Match a proposal to the funder’s requirements, audience and purpose.",
+    "tags": [
+      "grants",
+      "writing"
+    ]
+  },
+  {
+    "id": "fitness-basics",
+    "name": "MedlinePlus Exercise and Physical Fitness",
+    "url": "https://medlineplus.gov/exerciseandphysicalfitness.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Overview of aerobic, strength, balance and flexibility activities.",
+    "why": "Compare safe ways to start exercising and choose activities for different goals.",
+    "tags": [
+      "fitness",
+      "activity"
+    ]
+  },
+  {
+    "id": "healthy-recipes",
+    "name": "MedlinePlus Healthy Recipes",
+    "url": "https://medlineplus.gov/recipes/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Recipe collection with nutrition information and preparation instructions.",
+    "why": "Check the recipe and serving size before adapting it to a meal request.",
+    "tags": [
+      "food",
+      "recipes"
+    ]
+  },
+  {
+    "id": "evaluate-sources",
+    "name": "Purdue OWL Evaluating Sources",
+    "url": "https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/index.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Guide to assessing evidence and the reliability of a source.",
+    "why": "Check relevance, credibility and accuracy before using a source in a draft.",
+    "tags": [
+      "writing",
+      "research"
+    ]
+  },
+  {
+    "id": "css-centering",
+    "name": "MDN Center an Element",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Examples of centering a child element inside a parent container.",
+    "why": "Choose and test a centering method that works in the requested browsers.",
+    "tags": [
+      "css",
+      "layout"
+    ]
+  },
+  {
+    "id": "fooddata-central",
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "USDA food composition data for ingredients and branded products.",
+    "why": "Compare nutrients using matching serving sizes, preparation methods and units.",
+    "tags": [
+      "nutrition",
+      "food"
+    ]
   }
 ]

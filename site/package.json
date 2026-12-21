@@ -5,7 +5,7 @@
   "scripts": {
     "predev": "npm run build:motion-playbook",
     "dev": "next dev",
-    "prebuild": "npm --prefix motion-playbook-source run check:catalog && npm run build:motion-playbook",
+    "prebuild": "node scripts/check-delivery.cjs && npm --prefix motion-playbook-source run check:catalog && npm run build:motion-playbook",
     "build:motion-playbook": "npm --prefix motion-playbook-source run build -- --outDir ../public/motion-playbook --emptyOutDir",
     "build": "next build",
     "start": "next start",
@@ -13,7 +13,7 @@
     "test:mcp": "node --test tests/mcp-server.test.cjs",
     "test:catalog": "node --test tests/catalog-integrity.test.cjs",
     "feedback:export": "node scripts/export-feedback.mjs",
-    "build:hostinger": "npm ci --prefix .. --include=dev --no-audit --no-fund && npm ci --prefix motion-playbook-source --include=dev --no-audit --no-fund && npm run build"
+    "build:hostinger": "npm ci --prefix .. --include=dev --no-audit --no-fund && npm ci --prefix motion-playbook-source --include=dev --no-audit --no-fund && node ../scripts/prepare-mirror.cjs && npm run build"
   },
   "dependencies": {
     "@astryxdesign/cli": "^0.7.12",

@@ -1,0 +1,173 @@
+{
+  "ab97c7e8-f970-443a-b1b6-3a0ecf1048d0": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "content-research-and-sourcing"
+    ],
+    "action": "Source the analysis and verify Harvard-style references."
+  },
+  "09fe4db9-355c-497b-9214-acd12dc4a56d": {
+    "category": "research",
+    "accept": [
+      "research",
+      "scientific-db-openalex-database",
+      "deep-research"
+    ],
+    "action": "Cite underlying methods without inventing private model details."
+  },
+  "f2cdea58-9032-4810-80cb-ef2b3631a622": {
+    "category": "research",
+    "accept": [],
+    "action": "Offer a low-cost file transfer approach with integrity checks."
+  },
+  "3981e3ef-6971-47dd-8319-3c6ecd0f14cf": {
+    "category": "research",
+    "accept": [
+      "research",
+      "scientific-db-openalex-database",
+      "deep-research"
+    ],
+    "action": "Locate and verify papers on the requested phenomenon."
+  },
+  "0dbfc12f-23f6-4a62-95e7-3b0714ff98d0": {
+    "category": "research",
+    "accept": [
+      "research",
+      "scientific-db-openalex-database",
+      "deep-research"
+    ],
+    "action": "Tie mechanisms to verified scientific evidence."
+  },
+  "ad39f480-a339-4bf8-b68c-d086b056fa5a": {
+    "category": "research",
+    "accept": [
+      "paper-deep-reading",
+      "research-summarizer"
+    ],
+    "action": "Show how to extract claims and evidence despite unfamiliar terminology."
+  },
+  "db09e2b4-233d-4980-900a-f5be0ee242c5": {
+    "category": "writing",
+    "accept": [],
+    "action": "Near duplicate of prior panel message 8, detected before execution.",
+    "exclude": true
+  },
+  "3fa9493c-26d0-44fc-b14c-3366a502635b": {
+    "category": "writing",
+    "accept": [
+      "written-communication",
+      "purdue-email"
+    ],
+    "action": "Make a polite request for a status update or feedback."
+  },
+  "3c78a26f-a757-4736-b783-eced12f91c19": {
+    "category": "writing",
+    "accept": [],
+    "action": "Use a friendly letter format and setting-specific details."
+  },
+  "c7964d00-9a29-4095-9973-8b9b2d598fdb": {
+    "category": "writing",
+    "accept": [
+      "python-patterns",
+      "python-code-style"
+    ],
+    "action": "Preserve behavior and check the idiomatic rewrite."
+  },
+  "7bc9f54b-7e36-4aa4-a76b-0dc80c80af70": {
+    "category": "writing",
+    "accept": [],
+    "action": "Connect motivation and relevant attributes to university study."
+  },
+  "4f36d70f-42e0-48ec-9efe-d233030d05d3": {
+    "category": "writing",
+    "accept": [
+      "business-letter",
+      "written-communication"
+    ],
+    "action": "State a specific policy request to the recipient and give reasons."
+  },
+  "2e9d163f-8627-470b-a7e8-629bb10f8ff1": {
+    "category": "meals",
+    "accept": [
+      "meal-planning",
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Order courses and select seasonal ingredients."
+  },
+  "cd1cf663-f8d0-4495-a2d0-cd9be1d94e2f": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Respect available ingredients and give timing and instructions."
+  },
+  "fdafaa2a-8ffb-4f6e-8f63-855b1021b289": {
+    "category": "meals",
+    "accept": [],
+    "action": "Check an official food-safety source for the exact threshold."
+  },
+  "2f63efb8-bdbd-44fb-bb0d-57230696d303": {
+    "category": "meals",
+    "accept": [],
+    "action": "Combine an accurate method with rhyme."
+  },
+  "51f47954-e109-476e-8796-fcb1660d4b5b": {
+    "category": "meals",
+    "accept": [],
+    "action": "Develop the life analogy."
+  },
+  "6196acdb-263e-47cb-9049-2555b8a554d6": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Keep the explicit exclusion and check substitutions."
+  },
+  "a87151fe-2053-4737-b167-e950c19d6159": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics"
+    ],
+    "action": "Compare technique with wrist comfort and limitations in mind."
+  },
+  "14c25562-17ca-46ee-892a-dd6c18b8c181": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Give instrument-specific speed drills."
+  },
+  "6caa6635-a8fb-4105-b354-87fd1c93fc9d": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Choose morning activities appropriate to ability and time."
+  },
+  "42c1dd0d-28ac-4a04-b483-43f477d82b13": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Address recovery and safe timing after exertion."
+  },
+  "d13c8a4e-1b84-4253-8d00-d5ab393992ce": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Use a gym-themed tongue twister."
+  },
+  "317e91fd-c2f9-46b3-b723-a335d22144e3": {
+    "category": "fitness",
+    "accept": [
+      "socratic-tutor"
+    ],
+    "action": "Provide auditory discrimination practice and feedback."
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "388bab3a-38bd-4a9c-91e0-1175730d2c4b": {
+    "category": "research",
+    "accept": [],
+    "action": "A verified materials protocol with limitations."
+  },
+  "83e64ed7-7fb4-4aac-af4b-4b52168d1d54": {
+    "category": "research",
+    "accept": [
+      "pytorch-patterns",
+      "dataset-curation"
+    ],
+    "action": "Outline training data and evaluation for a generative model."
+  },
+  "dac1a406-4924-41e0-b85c-768b345cdbcf": {
+    "category": "research",
+    "accept": [
+      "study-strategies",
+      "weekly-planner"
+    ],
+    "action": "Address exam scheduling and stress."
+  },
+  "2d455684-c749-4349-b1af-686437694e93": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Assess evidence and possible confounding factors."
+  },
+  "e2ea876c-5b58-4843-9851-4cc72876aa74": {
+    "category": "research",
+    "accept": [],
+    "action": "Explain physical forces and motion of paper."
+  },
+  "91240e8d-7b9b-4f8a-8de6-e4130c911c85": {
+    "category": "research",
+    "accept": [
+      "research",
+      "deep-research"
+    ],
+    "action": "Verify contemporary examples against demarcation criteria."
+  },
+  "df60566b-ef66-4399-bf47-ee6837121145": {
+    "category": "research",
+    "accept": [
+      "paper-deep-reading",
+      "research-summarizer"
+    ],
+    "action": "Connect the two papers with supporting evidence."
+  },
+  "e9e9db54-d286-450f-b1ab-c51dd88ad7d2": {
+    "category": "research",
+    "accept": [
+      "deep-research",
+      "research",
+      "research-summarizer",
+      "content-research-and-sourcing"
+    ],
+    "action": "Cite competing theories with traceable sources."
+  },
+  "2a2e69d5-76ca-49d8-9690-9b614a14ef27": {
+    "category": "writing",
+    "accept": [],
+    "action": "Validate whether three countries exist."
+  },
+  "96ff94f0-37cb-4f19-a103-6e3ccb3ef871": {
+    "category": "writing",
+    "accept": [],
+    "action": "Use the official account recovery route."
+  },
+  "b20ebb01-fdab-4bd0-b02f-bbb3c5b07a11": {
+    "category": "writing",
+    "accept": [],
+    "action": "Provide documented APIs across requested use cases."
+  },
+  "81753f24-af2d-4fa0-bff0-b39fde4a0095": {
+    "category": "writing",
+    "accept": [
+      "editing-standards",
+      "copy-editing",
+      "socratic-tutor"
+    ],
+    "action": "Simplify the definition and give an example."
+  },
+  "7dbdd83d-8c99-4478-8977-9e724ee67287": {
+    "category": "writing",
+    "accept": [
+      "research",
+      "deep-research"
+    ],
+    "action": "Source letter frequencies for each language."
+  },
+  "0f97ae3e-e4fc-446b-81da-39da6c68c6c6": {
+    "category": "writing",
+    "accept": [
+      "business-letter",
+      "written-communication"
+    ],
+    "action": "Structure the recommendation using evidence of accomplishment."
+  },
+  "a71ab9b5-0ddf-4cbb-9012-ec30e0f41fe8": {
+    "category": "writing",
+    "accept": [],
+    "action": "Identify mail infrastructure components and risks."
+  },
+  "d06ff882-ac00-4d6a-9224-5e96603360c6": {
+    "category": "writing",
+    "accept": [
+      "study-strategies",
+      "socratic-tutor"
+    ],
+    "action": "Recommend specific recall practice for geography."
+  },
+  "eb597998-3c91-413d-a2a1-1bb81a6477bd": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Give a method that does not require a blender."
+  },
+  "78dfe456-2559-472f-a081-83be92fbfe59": {
+    "category": "meals",
+    "accept": [],
+    "action": "Explain heat scale and safety with reliable evidence."
+  },
+  "9e0c8896-c64a-4a9a-a883-5eb43bf38012": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Offer a quick plant-based preparation with rice or noodles."
+  },
+  "a852f530-de95-4b0e-9dda-68357cec03dd": {
+    "category": "meals",
+    "accept": [],
+    "action": "Verify culinary uses of this specific flower."
+  },
+  "2b195666-19b3-4773-9852-7b903b7d6175": {
+    "category": "meals",
+    "accept": [],
+    "action": "Verify exact product and list."
+  },
+  "b5a3bfab-9053-403f-a3fe-62903295c95f": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Confirm cookie name and give measured ingredients and steps."
+  },
+  "f9342eb4-6fc7-4f38-b865-32fae6dd28fd": {
+    "category": "meals",
+    "accept": [],
+    "action": "Verify attribution to the named chef or disclose missing evidence."
+  },
+  "cd5c1c5b-c64e-4a38-8c43-254f7434a3a8": {
+    "category": "meals",
+    "accept": [
+      "food-guide-recipes",
+      "healthy-recipes"
+    ],
+    "action": "Minimize ingredients while including a method."
+  },
+  "f3796283-6f43-41e6-8308-dd257be42234": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Match language model capacity to device limits."
+  },
+  "2394de54-6128-4fd2-a50c-8ac14275dd2e": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "activity-planner",
+      "fitness-basics"
+    ],
+    "action": "Choose arm exercises feasible at home and check equipment."
+  },
+  "cb4eb8b3-8f55-4f3a-9b53-1ac31906d179": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Explain the measurement and its relevance to running."
+  },
+  "817a6d0c-8354-4553-8c77-9d464f45cf66": {
+    "category": "fitness",
+    "accept": [
+      "research",
+      "deep-research"
+    ],
+    "action": "Source the history and present participation."
+  },
+  "fb5b6272-6739-49b5-bbb4-352c997e005f": {
+    "category": "fitness",
+    "accept": [
+      "brainstorming"
+    ],
+    "action": "Generate five feasible games within movement constraints."
+  },
+  "ca7d59d3-e558-4c9c-a521-a0a5211c4b51": {
+    "category": "fitness",
+    "accept": [
+      "instagram-post",
+      "social-media-posts",
+      "copywriting",
+      "writing-ad-copy"
+    ],
+    "action": "Suggest caption angles and match brand and audience."
+  },
+  "23cd018f-b4a8-4412-a144-f6c6dc06099d": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Identify shell and platform before opening a terminal."
+  },
+  "7c7f099f-d4ee-4181-9685-5b1d173c57f4": {
+    "category": "fitness",
+    "accept": [
+      "performance-optimization"
+    ],
+    "action": "Compare simulation strategies using measured workloads."
+  },
+  "587ee17e-7eae-4c86-8802-be9c9e218920": {
+    "category": "developer",
+    "accept": [
+      "mdn"
+    ],
+    "action": "Validate both types before adding."
+  },
+  "94a08ae3-ae64-4d25-a094-df3f43ddcf6f": {
+    "category": "developer",
+    "accept": [
+      "bash-defensive-patterns"
+    ],
+    "action": "Give conjunctive or alternative tests in both languages."
+  },
+  "1f8380f2-4eee-450e-94a3-d1bacee48769": {
+    "category": "developer",
+    "accept": [],
+    "action": "Implement and test indicator crossings with realistic limitations."
+  },
+  "50049d52-4629-4f9c-862b-2b05508f7f45": {
+    "category": "developer",
+    "accept": [],
+    "action": "Simulate the requested output without executing commands."
+  },
+  "bab47a78-508f-4f6c-9ac1-95408d1f7209": {
+    "category": "developer",
+    "accept": [],
+    "action": "Demonstrate engine plugin setup with code."
+  },
+  "4bdb6c96-369e-4edd-91ec-17bdcf35caa3": {
+    "category": "developer",
+    "accept": [],
+    "action": "Explain Windows executable creation and message display."
+  },
+  "85242a4a-e178-4282-8185-2be4ce9b4807": {
+    "category": "developer",
+    "accept": [
+      "ai-career-planner",
+      "career-ops",
+      "study-strategies"
+    ],
+    "action": "Offer concrete education pathways."
+  },
+  "39d8ed0a-aa74-4e02-ac79-62d67adfdda7": {
+    "category": "developer",
+    "accept": [
+      "socratic-tutor"
+    ],
+    "action": "Illustrate recurrence and tradeoffs with an example."
+  },
+  "75006aa9-ab37-4ba5-aca2-a4068aae3a29": {
+    "category": "design",
+    "accept": [
+      "brainstorming"
+    ],
+    "action": "Map geometric properties to a usable workflow."
+  },
+  "41cdcc0f-9c20-409e-91db-8e17e1d40383": {
+    "category": "design",
+    "accept": [],
+    "action": "Explain color encoding and viewing assumptions."
+  },
+  "7c465368-961e-4b10-ac5f-5209901eb9a1": {
+    "category": "design",
+    "accept": [],
+    "action": "Verify the website purpose and context."
+  },
+  "d9f6fc80-4d6d-4054-9a4f-5ffb8bcde1c1": {
+    "category": "design",
+    "accept": [],
+    "action": "Provide a negotiation script and terms to confirm."
+  },
+  "c43ffd3a-f40c-4fa8-af0a-6ca151c7518a": {
+    "category": "design",
+    "accept": [
+      "mdn",
+      "css-animations"
+    ],
+    "action": "Demonstrate hover behavior with a fallback."
+  },
+  "de204dc5-b2ce-45f3-93ca-7035cd07e7e6": {
+    "category": "design",
+    "accept": [
+      "blog-brief",
+      "copywriting",
+      "alternative-blog-writer"
+    ],
+    "action": "Give a conversion-focused blog outline."
+  },
+  "2edf066a-560a-4898-864a-374647cc8e18": {
+    "category": "design",
+    "accept": [
+      "frontend-design",
+      "mdn"
+    ],
+    "action": "Use the named framework in the template."
+  },
+  "8c75a383-9c33-43a7-a480-8234fc5b1b04": {
+    "category": "design",
+    "accept": [
+      "web-scraping-lead-data"
+    ],
+    "action": "Explain extraction design and access limits."
+  },
+  "096e70f8-0269-4363-b136-23f4cb24e67a": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Choose and practice an opening at the right level."
+  },
+  "657fa065-e1b9-42ae-bd46-0e52b8764442": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Suggest a focused pixel art exercise and feedback."
+  },
+  "54ca6327-5b38-40fa-9d5e-9decd4b6d2e1": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Start with compiling and running a small C example."
+  },
+  "616928a1-edbb-40dc-9da8-ef00c4fdd47a": {
+    "category": "study",
+    "accept": [],
+    "action": "Ask about relocation requirements and respect language constraint."
+  },
+  "981f739a-bdbc-47ed-8448-f065e772325d": {
+    "category": "study",
+    "accept": [],
+    "action": "Identify relevant sources for language history and lessons."
+  },
+  "3c643cc0-1fc4-4d9e-87ab-27846c6734fe": {
+    "category": "study",
+    "accept": [],
+    "action": "Address risks and evidence on lucid dreaming."
+  },
+  "9c1ffff5-79ac-4cab-8942-2bc0d625ee66": {
+    "category": "study",
+    "accept": [
+      "ai-career-planner",
+      "career-ops",
+      "company-research",
+      "deep-research"
+    ],
+    "action": "Research at least six local targets matching the timeframe."
+  },
+  "e36fc22a-7b35-43e3-ab60-044c816c10ce": {
+    "category": "study",
+    "accept": [
+      "socratic-tutor",
+      "study-strategies"
+    ],
+    "action": "Ask about language and level to set up practice."
+  },
+  "9189d38f-9f4b-4b99-a77b-8ad79117f081": {
+    "category": "office",
+    "accept": [
+      "salary-negotiation-prep",
+      "research"
+    ],
+    "action": "Ask location and experience or source compensation data."
+  },
+  "e5b4eff7-fd08-46eb-97d8-c137e1c03383": {
+    "category": "office",
+    "accept": [
+      "tech-resume-optimizer",
+      "resume-section-builder",
+      "resume-formatter",
+      "resume-tailor",
+      "k2f-resume"
+    ],
+    "action": "Give ordered sections tailored to the role."
+  },
+  "aef85161-fb67-44bd-b330-ce527a655ad0": {
+    "category": "office",
+    "accept": [],
+    "action": "Explain VBA numeric type suffixes."
+  },
+  "3638577f-71ac-4b17-88b0-61afdbe2452a": {
+    "category": "office",
+    "accept": [
+      "resume-section-builder",
+      "resume-formatter",
+      "k2f-resume"
+    ],
+    "action": "Distinguish use cases and typical structure."
+  },
+  "1f77858b-b947-486a-a887-8412e2307c08": {
+    "category": "office",
+    "accept": [
+      "summarize-meeting"
+    ],
+    "action": "Request source notes or extract actions from notes."
+  },
+  "6792d019-8f60-44f9-888b-cd0300377e94": {
+    "category": "office",
+    "accept": [],
+    "action": "Write in character and follow specified traits."
+  },
+  "d9d41640-b683-45c9-a559-594afc7333ef": {
+    "category": "office",
+    "accept": [],
+    "action": "Use inner monologue and interview context in fiction."
+  },
+  "56d927ae-6a95-4fef-a8a6-68819b96086c": {
+    "category": "office",
+    "accept": [
+      "research",
+      "deep-research",
+      "apify-company-data-api"
+    ],
+    "action": "Find datasets and verify coverage for Bolivia."
+  }
+}
