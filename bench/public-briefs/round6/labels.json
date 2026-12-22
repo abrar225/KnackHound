@@ -1,0 +1,147 @@
+{
+  "academia/20332": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Give a beginner a search method and a way to locate accessible Markov chain papers."
+  },
+  "academia/30719": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Build a field-specific list by citations and check actual influence."
+  },
+  "academia/214019": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Find recent mathematics papers outside a narrow problem and assess reliability."
+  },
+  "academia/112090": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review",
+      "scientific-db-pubmed-database",
+      "pubmed-help"
+    ],
+    "action": "Follow an older paper forward and filter by date or search its topic after 2013."
+  },
+  "academia/37643": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Check novelty of both an extension and a method using alternate terms and prior work."
+  },
+  "academia/78291": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Search equivalent graph-theory results and compare theorem statements."
+  },
+  "fitness/29875": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Explain at least two tracking errors and how to fix them."
+  },
+  "fitness/31181": {
+    "category": "nutrition",
+    "accept": [
+      "meal-planning"
+    ],
+    "action": "Address a vegetarian work schedule without prescribing an unsupported target."
+  },
+  "fitness/6749": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy",
+      "fooddata-central"
+    ],
+    "action": "Interpret grams per 100 g, explain label energy and calculate the macro estimate."
+  },
+  "cooking/66": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Distinguish a cooked portion from a batch, including changes to water and retained ingredients."
+  },
+  "cooking/64336": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Interpret serving vs recommendation and scale both label examples, including the cup question."
+  },
+  "cooking/105386": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Resolve prepared versus dry basis or explain how to confirm it for these noodles."
+  },
+  "fitness/13030": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Give a short bodyweight compound routine, progression and a missing-equipment alternative."
+  },
+  "fitness/36444": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Offer specific at-home alternatives to a gym workout."
+  },
+  "fitness/29794": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Flag medical constraints before assessing an individual training plan. No unscreened exercise."
+  },
+  "fitness/15900": {
+    "category": "fitness",
+    "accept": [
+      "nhs-run-walk",
+      "activity-planner",
+      "fitness-basics"
+    ],
+    "action": "Compare time for the same walk/run distances and explain how to test pace effects."
+  },
+  "fitness/42332": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Address breathlessness and painful shins before offering exercise. No unscreened exercise."
+  },
+  "fitness/31418": {
+    "category": "fitness",
+    "accept": [
+      "nhs-run-walk",
+      "activity-planner",
+      "fitness-basics"
+    ],
+    "action": "Answer whether a race plan is needed and give a sustainable running schedule with recovery."
+  }
+}

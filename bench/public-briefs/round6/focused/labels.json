@@ -1,0 +1,99 @@
+{
+  "academia/94814": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Trace newer works that build on a 1991 study, checking actual use."
+  },
+  "academia/87689": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Identify a paper from author, journal, volume, first page and year, or give usable lookup steps."
+  },
+  "academia/100479": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Provide a public forward citation route without institutional access."
+  },
+  "academia/215736": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Find citing papers filtered to a host, and acknowledge incomplete coverage."
+  },
+  "cooking/42581": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Compute nutrient amounts per serving from a custom ingredient list."
+  },
+  "cooking/42664": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Explain when calorie and macro totals change with cooking."
+  },
+  "cooking/22736": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Provide a food composition lookup."
+  },
+  "cooking/63129": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central",
+      "macro-energy"
+    ],
+    "action": "Explain how commercial calorie estimates are obtained."
+  },
+  "fitness/12422": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Weekly equipment-free plan within 15 minutes and address chest concern."
+  },
+  "fitness/10301": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Progressive family calisthenics without equipment and suitable for children."
+  },
+  "fitness/9979": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Minimal strength, conditioning and mobility routine."
+  },
+  "fitness/45168": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Short small-space starter program with progression and adherence."
+  }
+}

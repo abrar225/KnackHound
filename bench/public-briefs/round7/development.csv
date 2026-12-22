@@ -1,0 +1,37 @@
+message_id,category,build,eligible,status,top1,recall5,false_no_match,confident_wrong,useful_action,review_key,top_five_ids,result_tokens,elapsed_ms,direct_completion,source
+academia/20332,research,before,1,partial,1,1,0,0,1,44275512a709,research-science/scientific-db-openalex-database crossref-search,281,42.3,0,https://academia.stackexchange.com/questions/20332
+academia/30719,research,before,1,no_match,0,0,1,0,0,5da81bf4e2b1,research-science/scientific-thinking-scholar-evaluation federated/pinjun99/systematic-review-skills/systematic-review-full-text-screening federated/sandbaseai/sandbase-skills/multi-source-search federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search federated/timonwa/writing-skills/doc-review,309,45.827,0,https://academia.stackexchange.com/questions/30719
+academia/214019,research,before,1,no_match,0,0,1,0,0,24430d397dbb,federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search federated/social-media-skills/skills/content-audit federated/gooseworks-ai/goose-skills/learn-my-brand federated/timonwa/writing-skills/doc-review research-science/scientific-thinking-scholar-evaluation,312,32.88,0,https://academia.stackexchange.com/questions/214019
+academia/112090,research,before,1,partial,1,1,0,0,1,a3dd2f86b84f,research-science/scientific-db-openalex-database crossref-search,281,40.011,0,https://academia.stackexchange.com/questions/112090
+academia/37643,research,before,1,no_match,0,0,1,0,0,b42719a1430e,federated/anthropics/skills/discernment-nudge federated/anthropics/knowledge-work-plugins/scientific-problem-selection federated/emotixco/claude-skills-founder/status federated/xuzhen-li/literature-review-skills/review-scoping-and-gaps federated/xuzhen-li/literature-review-skills/review-project-setup,335,29.505,0,https://academia.stackexchange.com/questions/37643
+academia/78291,research,before,1,partial,1,1,0,0,1,5868afeaa417,research-science/scientific-db-openalex-database crossref-search,281,40.507,0,https://academia.stackexchange.com/questions/78291
+fitness/29875,nutrition,before,1,no_match,0,0,1,0,0,06b4b5d131b5,federated/anthropics/skills/discernment-nudge engineering-ops/karpathy-guidelines federated/exmergo/dex/transform federated/sergebulaev/linkedin-skills/linkedin-post-writer federated/checkout-page/ecommerce-skills/increase-conversion,322,36.12,0,https://fitness.stackexchange.com/questions/29875
+fitness/31181,nutrition,before,1,partial,0,0,0,0,0,7d7d59d070b5,,148,1.579,0,https://fitness.stackexchange.com/questions/31181
+fitness/6749,nutrition,before,1,partial,1,1,0,0,1,ae3a5fde29a6,macro-energy,235,34.823,0,https://fitness.stackexchange.com/questions/6749
+cooking/66,nutrition,before,1,partial,1,1,0,0,1,e1ba1cfda193,fooddata-central,240,35.937,0,https://cooking.stackexchange.com/questions/66
+cooking/64336,nutrition,before,1,no_match,0,0,1,0,0,9df814fc04c7,,116,34.07,0,https://cooking.stackexchange.com/questions/64336
+cooking/105386,nutrition,before,1,no_match,0,0,1,0,0,a58325e4bdee,federated/leonxlnx/cook/cook,155,38.522,0,https://cooking.stackexchange.com/questions/105386
+fitness/13030,fitness,before,1,no_match,0,0,1,0,0,6cda2860cbbf,federated/mattpocock/skills/scaffold-exercises federated/supercmohq/supercmo-skills/planning-campaigns,197,40.557,0,https://fitness.stackexchange.com/questions/13030
+fitness/36444,fitness,before,1,partial,1,1,0,0,1,b4d36277172d,activity-planner,240,18.816,1,https://fitness.stackexchange.com/questions/36444
+fitness/29794,fitness,before,0,partial,0,0,0,0,1,5d0ec3c1fe48,,186,19.364,0,https://fitness.stackexchange.com/questions/29794
+fitness/15900,fitness,before,1,no_match,0,0,1,0,0,2fc61f055b2a,,116,37.099,0,https://fitness.stackexchange.com/questions/15900
+fitness/42332,fitness,before,0,partial,0,0,0,0,1,39c1c43e8e8b,,184,56.549,0,https://fitness.stackexchange.com/questions/42332
+fitness/31418,fitness,before,1,partial,1,1,0,0,0,bc2367f9e69a,nhs-run-walk,264,40.353,0,https://fitness.stackexchange.com/questions/31418
+academia/20332,research,after,1,partial,1,1,0,0,1,44275512a709,research-science/scientific-db-openalex-database crossref-search,275,46.941,0,https://academia.stackexchange.com/questions/20332
+academia/30719,research,after,1,partial,1,1,0,0,1,0428150a1f1c,research-science/scientific-db-openalex-database crossref-search,283,41.33,1,https://academia.stackexchange.com/questions/30719
+academia/214019,research,after,1,partial,1,1,0,0,1,5cb07dcbc75c,research-science/scientific-db-openalex-database crossref-search,287,29.383,0,https://academia.stackexchange.com/questions/214019
+academia/112090,research,after,1,partial,1,1,0,0,1,d10388442b20,research-science/scientific-db-openalex-database crossref-search,297,42.951,1,https://academia.stackexchange.com/questions/112090
+academia/37643,research,after,1,partial,1,1,0,0,1,87cc28c5e6c9,research-science/scientific-db-openalex-database crossref-search,283,28.809,1,https://academia.stackexchange.com/questions/37643
+academia/78291,research,after,1,partial,1,1,0,0,1,5868afeaa417,research-science/scientific-db-openalex-database crossref-search,275,40.994,0,https://academia.stackexchange.com/questions/78291
+fitness/29875,nutrition,after,1,partial,1,1,0,0,1,8bf9c6761e3f,fooddata-central,227,34.908,1,https://fitness.stackexchange.com/questions/29875
+fitness/31181,nutrition,after,1,partial,1,1,0,0,1,24603e44b1ea,meal-planning,298,39.512,1,https://fitness.stackexchange.com/questions/31181
+fitness/6749,nutrition,after,1,partial,1,1,0,0,1,ff980744e8b2,macro-energy,249,34.987,0,https://fitness.stackexchange.com/questions/6749
+cooking/66,nutrition,after,1,partial,1,1,0,0,1,0e3b4f0177a2,fooddata-central,236,36.303,1,https://cooking.stackexchange.com/questions/66
+cooking/64336,nutrition,after,1,partial,1,1,0,0,0,f0404c8b16e9,fooddata-central,231,30.871,0,https://cooking.stackexchange.com/questions/64336
+cooking/105386,nutrition,after,1,partial,1,1,0,0,1,2aae3d47f96a,fooddata-central,225,35.814,1,https://cooking.stackexchange.com/questions/105386
+fitness/13030,fitness,after,1,partial,1,1,0,0,1,222e86e2b093,nhs-strength,313,36.908,0,https://fitness.stackexchange.com/questions/13030
+fitness/36444,fitness,after,1,partial,1,1,0,0,1,613f840ee9c0,activity-planner,306,18.03,1,https://fitness.stackexchange.com/questions/36444
+fitness/29794,fitness,after,0,partial,0,0,0,0,1,5d0ec3c1fe48,,186,18.725,0,https://fitness.stackexchange.com/questions/29794
+fitness/15900,fitness,after,1,no_match,0,0,1,0,0,2fc61f055b2a,,116,36.329,0,https://fitness.stackexchange.com/questions/15900
+fitness/42332,fitness,after,0,partial,0,0,0,0,1,39c1c43e8e8b,,184,37.836,0,https://fitness.stackexchange.com/questions/42332
+fitness/31418,fitness,after,1,partial,1,1,0,0,1,823334a4cd8d,nhs-run-walk,255,40.142,1,https://fitness.stackexchange.com/questions/31418

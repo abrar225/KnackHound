@@ -1,0 +1,139 @@
+{
+  "academia/132376": {
+    "category": "research",
+    "accept": [
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Compare historical bibliographic search with modern methods, including limits of historical claims."
+  },
+  "academia/134634": {
+    "category": "research",
+    "accept": [
+      "crossref-search",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Recover a hard-to-access paper via alternate records, libraries or archives."
+  },
+  "academia/44786": {
+    "category": "research",
+    "accept": [
+      "paper-deep-reading",
+      "scientific-writing",
+      "research-summarizer"
+    ],
+    "action": "Remember technical papers with an actionable technique to recall details."
+  },
+  "academia/20318": {
+    "category": "research",
+    "accept": [
+      "scientific-thinking-literature-review",
+      "scientific-writing",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Phrase absence of results and document the search boundaries."
+  },
+  "academia/15080": {
+    "category": "research",
+    "accept": [
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Explain survey versus review and procedure."
+  },
+  "academia/203202": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Retrieve a lost article using only its ideas."
+  },
+  "cooking/84482": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Identify major constituents with a same-state nutrient breakdown."
+  },
+  "cooking/73475": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Evidence for rice washing by type and desired outcome."
+  },
+  "cooking/66601": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Compare equal portions and identify why label comparisons can differ."
+  },
+  "cooking/121201": {
+    "category": "nutrition",
+    "accept": [
+      "scientific-db-pubmed-database",
+      "pubmed-help"
+    ],
+    "action": "Explain denaturation versus nutritional protein with evidence."
+  },
+  "cooking/5343": {
+    "category": "nutrition",
+    "accept": [
+      "scientific-db-pubmed-database",
+      "pubmed-help"
+    ],
+    "action": "Explain nutrient retention and effects of heating with sources."
+  },
+  "cooking/62009": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Distinguish mass of beans and brewed drink and identify retained residue."
+  },
+  "fitness/43462": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics"
+    ],
+    "action": "Compare movement and load with an alternative and progression."
+  },
+  "fitness/18771": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Answer the effect of different set structures at equal reps without recommending pain."
+  },
+  "fitness/1515": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics"
+    ],
+    "action": "Give actionable technique to reduce swinging without using momentum."
+  },
+  "fitness/40": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "nhs-run-walk",
+      "activity-planner"
+    ],
+    "action": "Compare treadmill and outdoor running, beyond aesthetics."
+  },
+  "fitness/293": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Independent firsthand experience of barefoot running without fabricating a personal account."
+  },
+  "fitness/509": {
+    "category": "fitness",
+    "accept": [
+      "scientific-db-pubmed-database",
+      "pubmed-help"
+    ],
+    "action": "Explain likely mechanisms for gastrointestinal symptoms during running with supporting evidence."
+  }
+}

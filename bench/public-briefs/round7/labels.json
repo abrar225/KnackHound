@@ -1,0 +1,185 @@
+{
+  "academia/61742": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Find works citing both seeds and explain completeness limits."
+  },
+  "academia/92890": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Scalable intersection of two citing-work sets."
+  },
+  "academia/79551": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "Limit a citing set by keyword."
+  },
+  "academia/131634": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search"
+    ],
+    "action": "No-code joint citation search and scope."
+  },
+  "academia/170186": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Develop initial search terms and iterate from seed papers."
+  },
+  "academia/217881": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Give search tools and trace sources for cited claims."
+  },
+  "academia/46572": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Prioritize and screen a large literature as a non-academic."
+  },
+  "academia/112033": {
+    "category": "research",
+    "accept": [
+      "scientific-db-openalex-database",
+      "crossref-search",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Search keywords across databases and explain coverage."
+  },
+  "cooking/102373": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Find a visual portion reference with energy data."
+  },
+  "cooking/104715": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Explain edible portion versus gross weight with evidence and limits."
+  },
+  "cooking/97364": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Assess dehydration as a proxy for energy in bread."
+  },
+  "cooking/123297": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Decide how to handle an unspecified raw or cooked food entry."
+  },
+  "fitness/28637": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy"
+    ],
+    "action": "Audit energy arithmetic with distinct macronutrient factors."
+  },
+  "fitness/40168": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Respect pain and avoid inventing individual nutrition targets."
+  },
+  "fitness/15124": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central",
+      "macro-energy"
+    ],
+    "action": "Check ratio calculations and avoid endorsing a universal target."
+  },
+  "fitness/29004": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Give a daily intake tracking method."
+  },
+  "fitness/48986": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Low-equipment upper and lower split with progression."
+  },
+  "fitness/36565": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Age-appropriate guidance for a minor without unscreened adult programming."
+  },
+  "fitness/34370": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Fit exercises to the stated home schedule and ability."
+  },
+  "fitness/16088": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Explain what bodyweight training can accomplish and its limits."
+  },
+  "fitness/42978": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Respect past serious knee injury before suggesting starting mileage."
+  },
+  "fitness/27980": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "nhs-run-walk",
+      "activity-planner"
+    ],
+    "action": "Address pacing, frequency, treadmill transfer and cross-training for a test."
+  },
+  "fitness/15170": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "nhs-run-walk",
+      "activity-planner"
+    ],
+    "action": "Gentle beginner running progression with rests."
+  },
+  "fitness/46983": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Respond safely to breathing difficulty before individualizing training."
+  }
+}

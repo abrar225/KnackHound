@@ -2569,6 +2569,14 @@
     "fooddata-central": {
       "sourceUrl": "https://fdc.nal.usda.gov/",
       "siteName": "USDA FoodData Central"
+    },
+    "macro-energy": {
+      "sourceUrl": "https://www.nal.usda.gov/programs/fnic",
+      "siteName": "USDA Food and Nutrition Information Center"
+    },
+    "nhs-run-walk": {
+      "sourceUrl": "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/",
+      "siteName": "NHS Couch to 5K running plan"
     }
   }
 }

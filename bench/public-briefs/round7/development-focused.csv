@@ -1,0 +1,25 @@
+message_id,category,build,eligible,status,top1,recall5,false_no_match,confident_wrong,useful_action,review_key,top_five_ids,result_tokens,elapsed_ms,direct_completion,source
+academia/94814,research,before,1,no_match,0,0,1,0,0,33c68675fce0,federated/karero/croftweaver/website-new-page federated/luynoxrd/lakehouse-agent-skills/chart-type-and-library-selection ui-ux/find-animation-opportunities federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search engineering-ops/incremental-implementation,310,52.362,0,https://academia.stackexchange.com/questions/94814
+academia/87689,research,before,1,no_match,0,0,1,0,0,2b95f14ced24,federated/xuzhen-li/literature-review-skills/exemplar-review-analysis federated/xuzhen-li/literature-review-skills/journal-selection federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search federated/xuzhen-li/literature-review-skills/paper-deep-reading federated/xuzhen-li/literature-review-skills/manuscript-polishing,331,44.626,0,https://academia.stackexchange.com/questions/87689
+academia/100479,research,before,1,partial,1,1,0,0,0,ffa21eaf10bb,research-science/scientific-db-openalex-database crossref-search,292,49.352,0,https://academia.stackexchange.com/questions/100479
+academia/215736,research,before,1,no_match,0,0,1,0,0,a03f01f0eb18,federated/karero/croftweaver/business-listings-setup research-science/scientific-thinking-scholar-evaluation federated/social-media-skills/skills/ai-search-optimization federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search federated/karero/croftweaver/search-console-setup,310,34.726,0,https://academia.stackexchange.com/questions/215736
+cooking/42581,nutrition,before,1,partial,1,1,0,0,1,b6fd3fc2c4dc,fooddata-central,240,37.039,1,https://cooking.stackexchange.com/questions/42581
+cooking/42664,nutrition,before,1,partial,1,1,0,0,1,3963b36c373d,fooddata-central,240,34.833,0,https://cooking.stackexchange.com/questions/42664
+cooking/22736,nutrition,before,1,no_match,0,0,1,0,0,311a2a23fcd7,,116,12.642,0,https://cooking.stackexchange.com/questions/22736
+cooking/63129,nutrition,before,1,partial,1,1,0,0,0,dc5a5cef1d32,fooddata-central,240,16.105,0,https://cooking.stackexchange.com/questions/63129
+fitness/12422,fitness,before,1,partial,1,1,0,0,0,877064253955,nhs-strength,257,37.312,0,https://fitness.stackexchange.com/questions/12422
+fitness/10301,fitness,before,1,partial,1,1,0,0,0,e280f93e8295,nhs-strength,227,37.295,0,https://fitness.stackexchange.com/questions/10301
+fitness/9979,fitness,before,1,partial,1,1,0,0,1,403c927d74af,nhs-strength,249,30.347,0,https://fitness.stackexchange.com/questions/9979
+fitness/45168,fitness,before,1,no_match,0,0,1,0,0,a91695a23d5c,federated/leonxlnx/cook/cook federated/checkout-page/ecommerce-skills/increase-conversion federated/social-media-skills/skills/cross-platform-repurposing planning/meta-plan federated/coupler-io/skills/get-started,306,41.523,0,https://fitness.stackexchange.com/questions/45168
+academia/94814,research,after,1,partial,1,1,0,0,1,9b248a0c154f,research-science/scientific-db-openalex-database crossref-search,297,47.74,1,https://academia.stackexchange.com/questions/94814
+academia/87689,research,after,1,partial,1,1,0,0,1,421c0a8c9339,research-science/scientific-db-openalex-database crossref-search,293,41.301,1,https://academia.stackexchange.com/questions/87689
+academia/100479,research,after,1,partial,1,1,0,0,1,d06325d49ebb,research-science/scientific-db-openalex-database crossref-search,297,46.898,1,https://academia.stackexchange.com/questions/100479
+academia/215736,research,after,1,partial,1,1,0,0,1,0dd666c58234,research-science/scientific-db-openalex-database crossref-search,312,34.621,1,https://academia.stackexchange.com/questions/215736
+cooking/42581,nutrition,after,1,partial,1,1,0,0,1,b6fd3fc2c4dc,fooddata-central,240,37.037,1,https://cooking.stackexchange.com/questions/42581
+cooking/42664,nutrition,after,1,partial,1,1,0,0,1,8f34b8c496b2,fooddata-central,236,35.975,1,https://cooking.stackexchange.com/questions/42664
+cooking/22736,nutrition,after,1,partial,1,1,0,0,1,c721a58041b6,fooddata-central,213,10.901,1,https://cooking.stackexchange.com/questions/22736
+cooking/63129,nutrition,after,1,partial,1,1,0,0,0,dc5a5cef1d32,fooddata-central,240,16.586,0,https://cooking.stackexchange.com/questions/63129
+fitness/12422,fitness,after,1,partial,1,1,0,0,1,0045e9e960c1,nhs-strength,351,38.757,0,https://fitness.stackexchange.com/questions/12422
+fitness/10301,fitness,after,1,partial,0,0,0,0,1,abfe8ae4de62,,184,36.979,0,https://fitness.stackexchange.com/questions/10301
+fitness/9979,fitness,after,1,partial,1,1,0,0,1,130630088dbf,nhs-strength,309,31.938,1,https://fitness.stackexchange.com/questions/9979
+fitness/45168,fitness,after,1,no_match,0,0,1,0,0,a91695a23d5c,federated/leonxlnx/cook/cook federated/checkout-page/ecommerce-skills/increase-conversion federated/social-media-skills/skills/cross-platform-repurposing planning/meta-plan federated/coupler-io/skills/get-started,306,40.076,0,https://fitness.stackexchange.com/questions/45168

@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
     ...(process.env.KNACKHOUND_HOSTINGER_RUNTIME === "1" ? { KNACKHOUND_HOSTINGER_RUNTIME: "1" } : {}),
     KNACKHOUND_RELEASE: createHash("sha256")
     .update(readFileSync("../lib/task-kit.js")).update(readFileSync("../catalog/search-index/index.json"))
+    .update(readFileSync("../lib/nutrition.js"))
     .update(readFileSync("../lib/everyday.js")).update(readFileSync("../lib/kit-cards.js"))
     .update(readFileSync("../lib/upstream-search.js")).update(readFileSync("../lib/intent-contract.js")).digest("hex").slice(0, 10) },
   reactStrictMode: true,

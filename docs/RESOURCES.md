@@ -2,7 +2,7 @@
 
 Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run `npm run build:registry && npm run docs`.
 
-206 developer resources across 12 categories. These are links and references, not vendored code.
+208 developer resources across 12 categories. These are links and references, not vendored code.
 
 | Category | Entries |
 | :--- | ---: |
@@ -13,7 +13,7 @@ Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run
 | [Backend, Databases & Data](#backend-data) `backend-data` | 18 |
 | [Design, UI & Motion](#design-ui) `design-ui` | 36 |
 | [Frontend Platform & Performance](#frontend) `frontend` | 20 |
-| [Learning & Reference](#learning-reference) `learning-reference` | 26 |
+| [Learning & Reference](#learning-reference) `learning-reference` | 28 |
 | [Media, Video & Generative Art](#media-video) `media-video` | 12 |
 | [Mobile Platforms](#mobile) `mobile` | 8 |
 | [Planning, Specs & Documentation](#planning-docs) `planning-docs` | 9 |
@@ -250,6 +250,8 @@ Source file: `resources/learning-reference.json`
 | [Purdue OWL Evaluating Sources](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/index.html) | reference | free | Link only, see publisher terms | Guide to assessing evidence and the reliability of a source. |
 | [MDN Center an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element) | reference | free | Link only, see publisher terms | Examples of centering a child element inside a parent container. |
 | [USDA FoodData Central](https://fdc.nal.usda.gov/) | reference | free | Link only, see publisher terms | USDA food composition data for ingredients and branded products. |
+| [USDA Food and Nutrition Information Center](https://www.nal.usda.gov/programs/fnic) | reference | free | Link only, see publisher terms | USDA guidance on food energy per gram of carbohydrate, protein and fat. |
+| [NHS Couch to 5K running plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) | reference | free | Link only, see publisher terms | A progressive beginner running plan alternating walking with running. |
 
 <a id="media-video"></a>
 
