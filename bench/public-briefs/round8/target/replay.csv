@@ -1,0 +1,37 @@
+message_id,category,build,eligible,status,top1,recall5,false_no_match,confident_wrong,useful_action,review_key,top_five_ids,result_tokens,elapsed_ms,direct_completion,source
+academia/86686,research,before,0,ready,0,0,0,1,0,1e825d6c929f,social-media/writing-beats,193,21.698,0,https://academia.stackexchange.com/questions/86686
+academia/133855,research,before,1,no_match,0,0,1,0,0,48bad71686a0,federated/social-media-skills/skills/content-research-and-sourcing research-science/deep-research federated/timonwa/writing-skills/cross-posting federated/coupler-io/skills/google-ads-custom-gaql federated/aperivue/medsci-skills/manage-refs,313,30.868,0,https://academia.stackexchange.com/questions/133855
+academia/60887,research,before,1,no_match,0,0,1,0,0,f3bfb18fbf87,research-science/scientific-thinking-scholar-evaluation federated/xuzhen-li/literature-review-skills/reviewer-response federated/timonwa/writing-skills/interviews engineering-ops/anthropic-code-review federated/timonwa/writing-skills/article-standards,293,47.032,0,https://academia.stackexchange.com/questions/60887
+academia/211479,research,before,0,ready,0,0,0,1,0,feafc51340c3,social-media/writing-shape careers-writing/article-writing,251,10.082,0,https://academia.stackexchange.com/questions/211479
+academia/93341,research,before,1,no_match,0,0,1,0,0,b63030727b5f,federated/checkout-page/ecommerce-skills/price-research federated/checkout-page/ecommerce-skills/pricing federated/anthropics/skills/discernment-nudge federated/luynoxrd/lakehouse-agent-skills/safe-live-database-access federated/timonwa/writing-skills/review,311,81.601,0,https://academia.stackexchange.com/questions/93341
+academia/217595,research,before,1,partial,1,1,0,0,1,7135725b9ec5,research-science/scientific-db-openalex-database crossref-search,297,38.244,0,https://academia.stackexchange.com/questions/217595
+academia/133502,research,before,1,no_match,0,0,1,0,0,63fa6d11f630,federated/k-dense-ai/scientific-agent-skills/peer-review federated/xuzhen-li/literature-review-skills/journal-selection federated/xuzhen-li/literature-review-skills/manuscript-polishing federated/xuzhen-li/literature-review-skills/reviewer-response federated/timonwa/writing-skills/review,326,41.034,0,https://academia.stackexchange.com/questions/133502
+academia/147153,research,before,0,no_match,0,0,0,0,0,b35e92b49669,federated/k-dense-ai/scientific-agent-skills/experimental-design federated/suzheng/k2f/k2f-academic-paper federated/k-dense-ai/scientific-agent-skills/bgpt-paper-search federated/suzheng/k2f/k2f-case-study federated/suzheng/k2f/k2f-research-deck,374,11.645,0,https://academia.stackexchange.com/questions/147153
+cooking/92953,nutrition,before,1,no_match,0,0,1,0,0,105dca37c67f,federated/leonxlnx/cook/cook,155,39.027,0,https://cooking.stackexchange.com/questions/92953
+cooking/12992,nutrition,before,0,no_match,0,0,0,0,0,47286cb3e7e3,,116,35.644,0,https://cooking.stackexchange.com/questions/12992
+cooking/25041,nutrition,before,0,no_match,0,0,0,0,0,94a229fb9fe5,,116,39.923,0,https://cooking.stackexchange.com/questions/25041
+fitness/24531,nutrition,before,1,partial,1,1,0,0,0,d4767e5ab3de,macro-energy,235,36.97,0,https://fitness.stackexchange.com/questions/24531
+fitness/3167,nutrition,before,1,partial,0,0,0,0,0,d87541372ef8,fooddata-central,231,40.815,0,https://fitness.stackexchange.com/questions/3167
+fitness/5025,fitness,before,0,no_match,0,0,0,0,0,572a85df1340,engineering-ops/anthropic-verify federated/johnnyfekete/resolve-video-skills/video-tighten federated/gooseworks-ai/goose-skills/analyze-performance federated/supercmohq/supercmo-skills/analyzing-own-ads federated/gooseworks-ai/goose-skills/honest-review,315,48.752,0,https://fitness.stackexchange.com/questions/5025
+fitness/1711,fitness,before,1,no_match,0,0,1,0,0,de2f907c22b0,federated/huggingface/skills/huggingface-best federated/airsuphq/machine-skill/machine planning/constraint-driven-development engineering-ops/doubt-driven-development federated/luynoxrd/lakehouse-agent-skills/insight-narrative-integrity,319,49.041,0,https://fitness.stackexchange.com/questions/1711
+fitness/3447,fitness,before,1,partial,1,1,0,0,0,b81ca8205717,nhs-strength,233,38.436,0,https://fitness.stackexchange.com/questions/3447
+fitness/10065,fitness,before,0,partial,0,0,0,0,0,757b688a4d60,nhs-strength,221,27.234,0,https://fitness.stackexchange.com/questions/10065
+fitness/23662,fitness,before,0,partial,0,0,0,0,1,17c33a9aeeef,,186,49.429,0,https://fitness.stackexchange.com/questions/23662
+academia/86686,research,after,0,ready,0,0,0,1,0,1e825d6c929f,social-media/writing-beats,193,14.637,0,https://academia.stackexchange.com/questions/86686
+academia/133855,research,after,1,no_match,0,0,1,0,0,a555539ba255,,80,27.359,0,https://academia.stackexchange.com/questions/133855
+academia/60887,research,after,1,no_match,0,0,1,0,0,fe0ec9ebf18b,,80,42.613,0,https://academia.stackexchange.com/questions/60887
+academia/211479,research,after,0,no_match,0,0,0,0,0,ebc69a30a4bf,,80,2.111,0,https://academia.stackexchange.com/questions/211479
+academia/93341,research,after,1,no_match,0,0,1,0,0,b63030727b5f,federated/checkout-page/ecommerce-skills/price-research federated/checkout-page/ecommerce-skills/pricing federated/anthropics/skills/discernment-nudge federated/luynoxrd/lakehouse-agent-skills/safe-live-database-access federated/timonwa/writing-skills/review,311,50.646,0,https://academia.stackexchange.com/questions/93341
+academia/217595,research,after,1,partial,1,1,0,0,1,7135725b9ec5,research-science/scientific-db-openalex-database crossref-search,297,38.535,0,https://academia.stackexchange.com/questions/217595
+academia/133502,research,after,1,partial,1,1,0,0,1,5c1f0a7debe3,preprint-versions,233,2.765,0,https://academia.stackexchange.com/questions/133502
+academia/147153,research,after,0,no_match,0,0,0,0,0,f622372b125f,,80,2.573,0,https://academia.stackexchange.com/questions/147153
+cooking/92953,nutrition,after,1,partial,1,1,0,0,0,eb7e3058ff8c,vegetable-vitamins,216,1.798,0,https://cooking.stackexchange.com/questions/92953
+cooking/12992,nutrition,after,0,no_match,0,0,0,0,0,28d6fa1b4741,,80,61.758,0,https://cooking.stackexchange.com/questions/12992
+cooking/25041,nutrition,after,0,no_match,0,0,0,0,0,94a229fb9fe5,,116,40.905,0,https://cooking.stackexchange.com/questions/25041
+fitness/24531,nutrition,after,1,partial,1,1,0,0,0,d4767e5ab3de,macro-energy,229,37.679,0,https://fitness.stackexchange.com/questions/24531
+fitness/3167,nutrition,after,1,partial,0,0,0,0,0,d87541372ef8,fooddata-central,225,40.203,0,https://fitness.stackexchange.com/questions/3167
+fitness/5025,fitness,after,0,no_match,0,0,0,0,0,5757f174081a,,80,41.568,0,https://fitness.stackexchange.com/questions/5025
+fitness/1711,fitness,after,1,partial,1,1,0,0,1,729a3d697007,machine-training,217,1.268,1,https://fitness.stackexchange.com/questions/1711
+fitness/3447,fitness,after,1,partial,1,1,0,0,1,dfab92c6aa54,press-comparison,234,0.784,0,https://fitness.stackexchange.com/questions/3447
+fitness/10065,fitness,after,0,partial,0,0,0,0,0,757b688a4d60,nhs-strength,213,28.153,0,https://fitness.stackexchange.com/questions/10065
+fitness/23662,fitness,after,0,partial,0,0,0,0,1,17c33a9aeeef,,186,47.667,0,https://fitness.stackexchange.com/questions/23662

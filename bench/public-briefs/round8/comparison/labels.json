@@ -1,0 +1,80 @@
+{
+  "academia/80595": {
+    "category": "research",
+    "accept": [],
+    "action": "Handle the review conflict with the editor and preserve confidentiality."
+  },
+  "academia/16832": {
+    "category": "research",
+    "accept": [
+      "preprint-versions"
+    ],
+    "action": "Explain why authors use a preprint server, including timing and review status."
+  },
+  "academia/93764": {
+    "category": "research",
+    "accept": [
+      "scholar-help"
+    ],
+    "action": "Give a grounded expectation for indexing delays and checks for missing articles."
+  },
+  "academia/24127": {
+    "category": "research",
+    "accept": [],
+    "action": "Discuss responsible ways to correct a profile or search result and avoid unwarranted legal advice."
+  },
+  "cooking/112343": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain how to shape, cook and freeze patties safely under the stated constraints."
+  },
+  "fitness/1840": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy",
+      "serving-basis"
+    ],
+    "action": "Check all three macro gram calculations and explain why their sum is not food mass."
+  },
+  "fitness/41518": {
+    "category": "nutrition",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Explain the evidence on energy availability and muscle breakdown at equal protein."
+  },
+  "fitness/13381": {
+    "category": "fitness",
+    "accept": [
+      "running-comparison"
+    ],
+    "action": "Address whether a universal treadmill to outdoor time conversion is supported and explain limiting variables."
+  },
+  "fitness/29903": {
+    "category": "fitness",
+    "accept": [
+      "activity-planner",
+      "nhs-run-walk"
+    ],
+    "action": "Compare simultaneous ramps against single-variable intervals for the goals."
+  },
+  "fitness/22364": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "activity-planner"
+    ],
+    "action": "Give a quiet, balanced ten-minute session and set realistic expectations."
+  },
+  "fitness/27707": {
+    "category": "fitness",
+    "accept": [
+      "training-load",
+      "fitness-basics",
+      "pubmed-help"
+    ],
+    "action": "Address frequency, volume and effort required for maintenance and limits of bodyweight substitution."
+  }
+}

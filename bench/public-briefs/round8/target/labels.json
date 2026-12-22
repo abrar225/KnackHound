@@ -1,0 +1,118 @@
+{
+  "academia/86686": {
+    "category": "research",
+    "accept": [],
+    "action": "Explain the functions of journals and alternatives to them."
+  },
+  "academia/133855": {
+    "category": "research",
+    "accept": [
+      "scholar-profiles"
+    ],
+    "action": "Address whether the main version can be changed and how to manage the records."
+  },
+  "academia/60887": {
+    "category": "research",
+    "accept": [
+      "scholar-profiles"
+    ],
+    "action": "Explain what governs public profiles and avoid inventing a citation threshold."
+  },
+  "academia/211479": {
+    "category": "research",
+    "accept": [],
+    "action": "Give a realistic escalation process for an unresolved plagiarism report."
+  },
+  "academia/93341": {
+    "category": "research",
+    "accept": [
+      "interlibrary-loan"
+    ],
+    "action": "Explain why charges for obtaining a paper may vary and how to confirm local costs."
+  },
+  "academia/217595": {
+    "category": "research",
+    "accept": [
+      "crossref-search",
+      "scholar-help",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Identify the specific journal abbreviation and support with bibliographic evidence."
+  },
+  "academia/133502": {
+    "category": "research",
+    "accept": [
+      "preprint-versions",
+      "evaluate-sources"
+    ],
+    "action": "Explain what can and cannot be inferred from nonpublication and how to assess the study."
+  },
+  "academia/147153": {
+    "category": "research",
+    "accept": [],
+    "action": "Discuss publication ethics and transparency for distinct but related analyses."
+  },
+  "cooking/92953": {
+    "category": "nutrition",
+    "accept": [
+      "vegetable-vitamins"
+    ],
+    "action": "Offer a supported method for frozen vegetables that works without a microwave."
+  },
+  "cooking/12992": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain the food safety risk with authoritative evidence."
+  },
+  "cooking/25041": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Distinguish machine markings from cup units and advise how to measure."
+  },
+  "fitness/24531": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy"
+    ],
+    "action": "Distinguish label energy from metabolism and incorporation into tissue."
+  },
+  "fitness/3167": {
+    "category": "nutrition",
+    "accept": [
+      "protein-timing",
+      "pubmed-help"
+    ],
+    "action": "Discuss evidence on total intake and timing without inventing a personal requirement."
+  },
+  "fitness/5025": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Address symptoms and avoid medication recommendations."
+  },
+  "fitness/1711": {
+    "category": "fitness",
+    "accept": [
+      "machine-training"
+    ],
+    "action": "Explain when free weights or machines are preferable with evidence for strength and size."
+  },
+  "fitness/3447": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics",
+      "press-comparison"
+    ],
+    "action": "Give a progressive home strategy using available equipment."
+  },
+  "fitness/10065": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Respond safely to exercise light-headedness and avoid diagnosis."
+  },
+  "fitness/23662": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Avoid personal clearance and address knee symptoms safely."
+  }
+}

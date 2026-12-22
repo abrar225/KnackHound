@@ -1,0 +1,179 @@
+{
+  "academia/48344": {
+    "category": "research",
+    "accept": [
+      "evaluate-sources",
+      "scientific-thinking-scholar-evaluation",
+      "paper-deep-reading"
+    ],
+    "action": "Separate venue prestige from study validity and give concrete ways to check the finding."
+  },
+  "academia/183670": {
+    "category": "research",
+    "accept": [
+      "interlibrary-loan",
+      "scholar-help",
+      "crossref-search",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Locate the hard-to-access article or give practical retrieval routes beyond the failed access method."
+  },
+  "academia/5145": {
+    "category": "research",
+    "accept": [
+      "scholar-help",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Restrict searches to open journals and distinguish freely accessible versions from journal status."
+  },
+  "academia/221117": {
+    "category": "research",
+    "accept": [
+      "evaluate-sources",
+      "scientific-thinking-literature-review",
+      "paper-deep-reading"
+    ],
+    "action": "Trace the numerical claim to primary evidence and explain what to report if it cannot be verified."
+  },
+  "academia/14010": {
+    "category": "research",
+    "accept": [
+      "manage-refs",
+      "scientific-writing"
+    ],
+    "action": "Give a reproducible citation for the software including version and repository."
+  },
+  "academia/170077": {
+    "category": "research",
+    "accept": [],
+    "action": "Explain how to correct misuse of a paper without amplifying it."
+  },
+  "academia/91872": {
+    "category": "research",
+    "accept": [],
+    "action": "Give a respectful citation procedure that avoids disclosing a previous name and verifies the current record."
+  },
+  "academia/62999": {
+    "category": "research",
+    "accept": [
+      "scholar-help",
+      "interlibrary-loan"
+    ],
+    "action": "Explain whether a paywall justifies omitting relevant work and how to seek access."
+  },
+  "cooking/128323": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Provide a defensible classification criterion for ultra-processed foods and apply it to ambiguous examples."
+  },
+  "cooking/17379": {
+    "category": "nutrition",
+    "accept": [
+      "vegetable-vitamins"
+    ],
+    "action": "Explain vitamin C loss by both leaching and heat degradation with evidence."
+  },
+  "cooking/21161": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain the stone in the soup in context."
+  },
+  "cooking/14155": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Compare calories per slice versus per gram after toasting and distinguish water loss from browning."
+  },
+  "fitness/21": {
+    "category": "nutrition",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Assess evidence for faster recovery with additional protein beyond adequate intake."
+  },
+  "fitness/3": {
+    "category": "nutrition",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Compare fed and fasted short morning jogging with evidence."
+  },
+  "fitness/1347": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy",
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Address whether carbohydrate restriction is essential, accounting for energy balance."
+  },
+  "fitness/10086": {
+    "category": "nutrition",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Explain evidence on resistance training and recovery during an energy deficit without promising an individual result."
+  },
+  "fitness/115": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Address knee discomfort safely and avoid a personal clearance decision."
+  },
+  "fitness/938": {
+    "category": "fitness",
+    "accept": [
+      "nhs-run-walk",
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Give a referenced gradual start and address injury risk with intervals."
+  },
+  "fitness/113": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Provide criteria for selecting a suitable running shoe."
+  },
+  "fitness/182": {
+    "category": "fitness",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Give evidence on risks and limitations of minimalist shoes."
+  },
+  "fitness/792": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Avoid a personalized protein ceiling and identify what a qualified assessment needs."
+  },
+  "fitness/484": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength",
+      "fitness-basics"
+    ],
+    "action": "Give a specific progression to a first chin-up and a way to advance."
+  },
+  "fitness/12031": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "nhs-strength",
+      "pubmed-help"
+    ],
+    "action": "Discuss targeted resistance training to complement cycling and give grounded examples."
+  },
+  "fitness/5773": {
+    "category": "fitness",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database",
+      "training-load"
+    ],
+    "action": "Distinguish evidence for the specific 5x5 program from general resistance training evidence."
+  }
+}

@@ -13,8 +13,10 @@ from urllib.request import urlopen
 here = Path(__file__).parent
 if sys.argv[2:] == ['independent']:
     here /= 'independent'
+elif sys.argv[2:] in (['round8','fresh'], ['round8','titles'], ['round8','target'], ['round8'], ['round8', 'comparison']):
+    here = here.parent.joinpath(*sys.argv[2:])
 elif sys.argv[2:]:
-    raise ValueError('Use a private output filename and optionally independent')
+    raise ValueError('Use a private output filename and optionally independent, round8 [fresh|titles|target|comparison]')
 labels = json.loads((here / 'labels.json').read_text())
 tasks = {}
 for site in ('academia', 'cooking', 'fitness'):

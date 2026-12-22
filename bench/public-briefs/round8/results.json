@@ -1,0 +1,426 @@
+{
+  "fresh": {
+    "before": {
+      "overall": {
+        "n": 24,
+        "eligible": 16,
+        "top1": 3,
+        "recall5": 5,
+        "falseNoMatch": 7,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 4451,
+        "response": 5631,
+        "resultBytes": 22718,
+        "p50": 39.04,
+        "p95": 45.69,
+        "complete": 0
+      },
+      "categories": {
+        "research": {
+          "n": 8,
+          "eligible": 6,
+          "top1": 1,
+          "recall5": 3,
+          "falseNoMatch": 3,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1196,
+          "response": 2476,
+          "resultBytes": 10134,
+          "p50": 39.51,
+          "p95": 57.68,
+          "complete": 0
+        },
+        "nutrition": {
+          "n": 8,
+          "eligible": 4,
+          "top1": 1,
+          "recall5": 1,
+          "falseNoMatch": 2,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1973,
+          "response": 1535,
+          "resultBytes": 6160,
+          "p50": 36.17,
+          "p95": 42.92,
+          "complete": 0
+        },
+        "fitness": {
+          "n": 8,
+          "eligible": 6,
+          "top1": 1,
+          "recall5": 1,
+          "falseNoMatch": 2,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 1,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1282,
+          "response": 1620,
+          "resultBytes": 6424,
+          "p50": 38.72,
+          "p95": 44.81,
+          "complete": 0
+        }
+      },
+      "simulatedProviderAttempts": 4,
+      "offline": {
+        "get_kit": {
+          "attempts": 10,
+          "successes": 10
+        },
+        "get_skill": {
+          "attempts": 12,
+          "successes": 10
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      },
+      "online": {
+        "get_kit": {
+          "attempts": 10,
+          "successes": 10
+        },
+        "get_skill": {
+          "attempts": 12,
+          "successes": 12
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      }
+    },
+    "after": {
+      "overall": {
+        "n": 24,
+        "eligible": 16,
+        "top1": 3,
+        "recall5": 4,
+        "falseNoMatch": 8,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 4451,
+        "response": 4581,
+        "resultBytes": 18379,
+        "p50": 37.49,
+        "p95": 45.07,
+        "complete": 0
+      },
+      "categories": {
+        "research": {
+          "n": 8,
+          "eligible": 6,
+          "top1": 1,
+          "recall5": 2,
+          "falseNoMatch": 4,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1196,
+          "response": 1797,
+          "resultBytes": 7303,
+          "p50": 37.78,
+          "p95": 66.33,
+          "complete": 0
+        },
+        "nutrition": {
+          "n": 8,
+          "eligible": 4,
+          "top1": 1,
+          "recall5": 1,
+          "falseNoMatch": 2,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1973,
+          "response": 1249,
+          "resultBytes": 5007,
+          "p50": 35.5,
+          "p95": 42.35,
+          "complete": 0
+        },
+        "fitness": {
+          "n": 8,
+          "eligible": 6,
+          "top1": 1,
+          "recall5": 1,
+          "falseNoMatch": 2,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 1,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1282,
+          "response": 1535,
+          "resultBytes": 6069,
+          "p50": 37.49,
+          "p95": 39.06,
+          "complete": 0
+        }
+      },
+      "simulatedProviderAttempts": 4,
+      "offline": {
+        "get_kit": {
+          "attempts": 10,
+          "successes": 10
+        },
+        "get_skill": {
+          "attempts": 8,
+          "successes": 7
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      },
+      "online": {
+        "get_kit": {
+          "attempts": 10,
+          "successes": 10
+        },
+        "get_skill": {
+          "attempts": 8,
+          "successes": 8
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      }
+    }
+  },
+  "titles": {
+    "before": {
+      "overall": {
+        "n": 18,
+        "eligible": 14,
+        "top1": 0,
+        "recall5": 0,
+        "falseNoMatch": 12,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 1,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 2922,
+        "response": 4256,
+        "resultBytes": 16924,
+        "p50": 41.32,
+        "p95": 91.16,
+        "complete": 0
+      },
+      "categories": {
+        "research": {
+          "n": 6,
+          "eligible": 4,
+          "top1": 0,
+          "recall5": 0,
+          "falseNoMatch": 3,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 952,
+          "response": 1787,
+          "resultBytes": 7145,
+          "p50": 43.47,
+          "p95": 61.58,
+          "complete": 0
+        },
+        "nutrition": {
+          "n": 6,
+          "eligible": 5,
+          "top1": 0,
+          "recall5": 0,
+          "falseNoMatch": 5,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1244,
+          "response": 1221,
+          "resultBytes": 4769,
+          "p50": 48.31,
+          "p95": 91.16,
+          "complete": 0
+        },
+        "fitness": {
+          "n": 6,
+          "eligible": 5,
+          "top1": 0,
+          "recall5": 0,
+          "falseNoMatch": 4,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 1,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 726,
+          "response": 1248,
+          "resultBytes": 5010,
+          "p50": 37.58,
+          "p95": 42.12,
+          "complete": 0
+        }
+      },
+      "simulatedProviderAttempts": 1,
+      "offline": {
+        "get_kit": {
+          "attempts": 4,
+          "successes": 4
+        },
+        "get_skill": {
+          "attempts": 10,
+          "successes": 7
+        },
+        "get_resource": {
+          "attempts": 2,
+          "successes": 2
+        }
+      },
+      "online": {
+        "get_kit": {
+          "attempts": 4,
+          "successes": 4
+        },
+        "get_skill": {
+          "attempts": 10,
+          "successes": 10
+        },
+        "get_resource": {
+          "attempts": 2,
+          "successes": 2
+        }
+      }
+    },
+    "after": {
+      "overall": {
+        "n": 18,
+        "eligible": 14,
+        "top1": 2,
+        "recall5": 2,
+        "falseNoMatch": 10,
+        "confidentWrong": 0,
+        "ready": 0,
+        "useful": 2,
+        "conflict": 0,
+        "error": 0,
+        "arguments": 2922,
+        "response": 2607,
+        "resultBytes": 10515,
+        "p50": 42.01,
+        "p95": 91.67,
+        "complete": 0
+      },
+      "categories": {
+        "research": {
+          "n": 6,
+          "eligible": 4,
+          "top1": 0,
+          "recall5": 0,
+          "falseNoMatch": 3,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 952,
+          "response": 821,
+          "resultBytes": 3281,
+          "p50": 42.01,
+          "p95": 46.11,
+          "complete": 0
+        },
+        "nutrition": {
+          "n": 6,
+          "eligible": 5,
+          "top1": 0,
+          "recall5": 0,
+          "falseNoMatch": 5,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 0,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 1244,
+          "response": 746,
+          "resultBytes": 3031,
+          "p50": 42.48,
+          "p95": 91.67,
+          "complete": 0
+        },
+        "fitness": {
+          "n": 6,
+          "eligible": 5,
+          "top1": 2,
+          "recall5": 2,
+          "falseNoMatch": 2,
+          "confidentWrong": 0,
+          "ready": 0,
+          "useful": 2,
+          "conflict": 0,
+          "error": 0,
+          "arguments": 726,
+          "response": 1040,
+          "resultBytes": 4203,
+          "p50": 30.92,
+          "p95": 47.89,
+          "complete": 0
+        }
+      },
+      "simulatedProviderAttempts": 0,
+      "offline": {
+        "get_kit": {
+          "attempts": 6,
+          "successes": 6
+        },
+        "get_skill": {
+          "attempts": 2,
+          "successes": 1
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      },
+      "online": {
+        "get_kit": {
+          "attempts": 6,
+          "successes": 6
+        },
+        "get_skill": {
+          "attempts": 2,
+          "successes": 2
+        },
+        "get_resource": {
+          "attempts": 5,
+          "successes": 5
+        }
+      }
+    }
+  }
+}

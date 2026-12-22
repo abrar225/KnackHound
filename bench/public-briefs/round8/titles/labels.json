@@ -1,0 +1,124 @@
+{
+  "academia/84195": {
+    "category": "research",
+    "accept": [
+      "scholar-profiles"
+    ],
+    "action": "Explain controls over removing inaccurate citations and possible corrections."
+  },
+  "academia/44876": {
+    "category": "research",
+    "accept": [
+      "citation-coverage",
+      "scholar-profiles"
+    ],
+    "action": "Compare reliability of citation sources and explain how to report counts."
+  },
+  "academia/30343": {
+    "category": "research",
+    "accept": [],
+    "action": "Outline documentation and escalation for alleged appropriation of a preprint."
+  },
+  "academia/63961": {
+    "category": "research",
+    "accept": [
+      "preprint-versions"
+    ],
+    "action": "Compare access to a preprint and the published version, including why an author might pay."
+  },
+  "academia/87184": {
+    "category": "research",
+    "accept": [
+      "scientific-thinking-literature-review",
+      "scientific-db-openalex-database"
+    ],
+    "action": "Cite quantitative research on readership rather than access instructions."
+  },
+  "academia/208869": {
+    "category": "research",
+    "accept": [],
+    "action": "Recommend an ethical response to a paid citation offer."
+  },
+  "cooking/127870": {
+    "category": "nutrition",
+    "accept": [
+      "macro-energy",
+      "fooddata-central"
+    ],
+    "action": "Give an approximate calculation for added oil and address unconsumed oil."
+  },
+  "cooking/9955": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Explain how retained alcohol and other ingredients affect calories after cooking."
+  },
+  "cooking/29684": {
+    "category": "nutrition",
+    "accept": [
+      "vegetable-vitamins"
+    ],
+    "action": "Compare pressure cooking to conventional cooking with evidence specific to the methods."
+  },
+  "cooking/113665": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Distinguish missing nutrients on a label from actual loss during cooking."
+  },
+  "cooking/45167": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain protein versus gluten strength and provide a practical comparison."
+  },
+  "cooking/128641": {
+    "category": "nutrition",
+    "accept": [
+      "protein-processing"
+    ],
+    "action": "Explain the effects of time and temperature on egg protein across methods."
+  },
+  "fitness/15865": {
+    "category": "fitness",
+    "accept": [
+      "running-comparison"
+    ],
+    "action": "Explain why speeds can differ between conditions and how to test the discrepancy."
+  },
+  "fitness/34050": {
+    "category": "fitness",
+    "accept": [
+      "running-comparison"
+    ],
+    "action": "Distinguish the grade definition from effort and evaluate the claimed offset."
+  },
+  "fitness/43105": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Offer age-appropriate, supervised power options with the available equipment."
+  },
+  "fitness/11413": {
+    "category": "fitness",
+    "accept": [
+      "training-load",
+      "fitness-basics"
+    ],
+    "action": "Contrast training loads by goal and avoid diagnosing weight changes."
+  },
+  "fitness/10132": {
+    "category": "fitness",
+    "accept": [
+      "training-failure"
+    ],
+    "action": "Explain evidence for training to failure by goal and limits on a recommendation."
+  },
+  "fitness/15308": {
+    "category": "fitness",
+    "accept": [
+      "training-failure"
+    ],
+    "action": "Distinguish technical from muscular failure and explain the bench press example."
+  }
+}

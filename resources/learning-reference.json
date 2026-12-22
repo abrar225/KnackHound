@@ -405,5 +405,229 @@
       "fitness",
       "running"
     ]
+  },
+  {
+    "id": "scholar-help",
+    "name": "Google Scholar Search Help",
+    "url": "https://scholar.google.com/intl/en/scholar/help.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Official help for article discovery, access and citation tracking.",
+    "why": "Find other versions, newer papers and library access options.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "scholar-profiles",
+    "name": "Google Scholar Profiles",
+    "url": "https://scholar.google.com/intl/en/scholar/citations.html",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Official explanation of profile updates, duplicate records and citation totals.",
+    "why": "Check how merged versions affect citations.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "citation-coverage",
+    "name": "Citation index coverage",
+    "url": "https://arxiv.org/abs/1808.05053",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A comparison of Google Scholar, Scopus and Web of Science across 252 subject categories.",
+    "why": "See which publication types can explain differing citation counts.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "preprint-versions",
+    "name": "NIH Preprint Pilot FAQs",
+    "url": "https://pmc.ncbi.nlm.nih.gov/about/nihpreprints-faq/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "NLM guidance on preprint records and subsequent journal versions.",
+    "why": "Check review status and links between versions.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "review-methods",
+    "name": "Systematic and scoping reviews",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36414363/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A comparison of evidence synthesis methods and their aims.",
+    "why": "Choose a review method to fit the question.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "cooking-yield",
+    "name": "USDA cooking yields",
+    "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/USDA_CookingYields_MeatPoultry02.pdf",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "USDA cooking yield tables for meat and poultry.",
+    "why": "Account for water and fat changes across cooking methods.",
+    "tags": [
+      "nutrition",
+      "evidence"
+    ]
+  },
+  {
+    "id": "protein-processing",
+    "name": "Protein digestion and processing",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36522674/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Review of food processing effects on proteins and their digestion.",
+    "why": "Distinguish structural changes from losses of protein.",
+    "tags": [
+      "nutrition",
+      "evidence"
+    ]
+  },
+  {
+    "id": "vegetable-vitamins",
+    "name": "Vegetable vitamin retention",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30263756/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A study comparing vitamin retention across cooking methods and vegetables.",
+    "why": "Check variation across nutrients before generalizing.",
+    "tags": [
+      "nutrition",
+      "evidence"
+    ]
+  },
+  {
+    "id": "serving-basis",
+    "name": "FDA serving sizes",
+    "url": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "FDA explanation of serving size and portions on US labels.",
+    "why": "Scale values to the amount eaten.",
+    "tags": [
+      "nutrition",
+      "evidence"
+    ]
+  },
+  {
+    "id": "running-comparison",
+    "name": "Treadmill and overground running",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30847825/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Systematic review of physiological, effort and performance differences.",
+    "why": "Compare running conditions without assuming a fixed conversion.",
+    "tags": [
+      "fitness",
+      "evidence"
+    ]
+  },
+  {
+    "id": "machine-training",
+    "name": "Machines and free weights",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34609100/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Meta-analysis of resistance equipment and exercise specificity.",
+    "why": "Check the movement tested before comparing strength gains.",
+    "tags": [
+      "fitness",
+      "evidence"
+    ]
+  },
+  {
+    "id": "training-load",
+    "name": "Resistance training loads",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33433148/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Network meta-analysis of strength and muscle growth by resistance load.",
+    "why": "Distinguish strength outcomes from muscle size under the studied conditions.",
+    "tags": [
+      "fitness",
+      "evidence"
+    ]
+  },
+  {
+    "id": "training-failure",
+    "name": "Training to failure",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33497853/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Meta-analysis of repetition failure and non-failure training in young adults.",
+    "why": "Check the population and training endpoints before applying averages.",
+    "tags": [
+      "fitness",
+      "evidence"
+    ]
+  },
+  {
+    "id": "press-comparison",
+    "name": "Push-ups and bench press",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Eight-week randomized study of push-ups and low-load bench presses in young men.",
+    "why": "Check how matching resistance affects interpretation.",
+    "tags": [
+      "fitness",
+      "evidence"
+    ]
+  },
+  {
+    "id": "interlibrary-loan",
+    "name": "Interlibrary loan",
+    "url": "https://www.loc.gov/research-centers/services/interlibrary-loan/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "Library of Congress guide to obtaining materials through another library.",
+    "why": "Ask a library about access when a paper is missing locally.",
+    "tags": [
+      "research",
+      "evidence"
+    ]
+  },
+  {
+    "id": "protein-timing",
+    "name": "Protein timing and training",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24299050/",
+    "type": "reference",
+    "pricing": "free",
+    "license": "Link only, see publisher terms",
+    "description": "A meta-analysis of resistance training, timing of protein intake and muscle adaptation.",
+    "why": "Check whether differences in total intake explain an apparent timing effect.",
+    "tags": [
+      "nutrition",
+      "evidence"
+    ]
   }
 ]

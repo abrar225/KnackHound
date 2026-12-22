@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "lib/everyday.js": "c89d7724dcaf60ea1871ce7f8fa3a344c72b62218190b74125428b9ee0dcee64",
+    "lib/nutrition.js": "eef1ab941bed687c25a6784b1361fa234a8f56404df3b21275f06c75b978c7bd",
+    "lib/task-kit.js": "b4502da95a7830d231f11d50c3c8789479782e7e8732aec1d133467ca36081c2",
+    "lib/kit-cards.js": "e44c657941cbf0091f9a4c4b73728fc0781c0ed0abb5dcaa2cce1f8338adcbb1",
+    "lib/upstream-search.js": "b30cad56cd997d0c3edbb8fc0973d54a14b9c3ed8ccec0c09d98ef0c81f063b1",
+    "lib/intent-contract.js": "fa2cc7d17e6ef1ef0a0ae928f236afc78da6dea0272e0e2ed3d9d0047eda54ba",
+    "registry/resources.json": "f733f9a514bc8034f3f302abd2d317c86aca6d5e853fbfac6aa150cd700e51bd"
+  },
+  "initial": {
+    "lib/factual.js": "e2bb19bc31f68174733a01e6c5205711cc6b575bf72e007d9e49b11ba0ac3c47",
+    "lib/everyday.js": "f5bd785a878de80db32fd8960c8e748eab95aaf44f4592cfc1df4f41437c50db",
+    "lib/nutrition.js": "eef1ab941bed687c25a6784b1361fa234a8f56404df3b21275f06c75b978c7bd",
+    "lib/kit-cards.js": "67a8fd445bb56d2dd507f4885b2558ee379bcf1eccb9d0f733cc137affadb4ad",
+    "lib/task-kit.js": "938abadf78895c27a8c4c81846a99c09215e83259bd9c60e535dff05c82bd147",
+    "lib/upstream-search.js": "b92e814d9b17fda8634381b05762c8fb8d34848c51064771844c343261841e13",
+    "lib/intent-contract.js": "fa2cc7d17e6ef1ef0a0ae928f236afc78da6dea0272e0e2ed3d9d0047eda54ba",
+    "registry/resources.json": "aaf82bb810af79ae82a5878be51c755d71df76b6cb9cdb75a8bae577201bb08c"
+  },
+  "final": {
+    "lib/factual.js": "56313d08409f50392418167d36910eb45e39f92eebfafccfd1c1e8dbeb897a11",
+    "lib/everyday.js": "f5bd785a878de80db32fd8960c8e748eab95aaf44f4592cfc1df4f41437c50db",
+    "lib/nutrition.js": "eef1ab941bed687c25a6784b1361fa234a8f56404df3b21275f06c75b978c7bd",
+    "lib/kit-cards.js": "95129551bcc4ded7f0f2b5b4332786cd7f12abf06bdac9d4406e8e205bd1328f",
+    "lib/task-kit.js": "82ce55b38417ef574771a97f339a1072e9a2793b023718098b6949a264bb06e2",
+    "lib/upstream-search.js": "b92e814d9b17fda8634381b05762c8fb8d34848c51064771844c343261841e13",
+    "lib/intent-contract.js": "fa2cc7d17e6ef1ef0a0ae928f236afc78da6dea0272e0e2ed3d9d0047eda54ba",
+    "registry/resources.json": "aaf82bb810af79ae82a5878be51c755d71df76b6cb9cdb75a8bae577201bb08c"
+  }
+}

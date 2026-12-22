@@ -20,6 +20,11 @@ const panels = new Map([
   ['f94186eca195aa316c71a96317199d52bc29e1dd52b4313c825394a2dea8ec3f', 'round6/focused'],
   ['f60c294f6b3041533123b63d92013ce2f41660491816e585c96d1fa0395f5c66', 'round7'],
   ['783dc3e10d846e7606c1c9c2f4c4232de4748b0baeaf6c51319b599a3003fed0', 'round7/independent'],
+  ['182a065c5d670577442413fd15fd10b02113776e1658e60eea943cb13e79be3e', 'round8'],
+  ['dd69c91e884fefbfaec9b268b77a19e44901e8b4488e6cac41896a8eaba1d81b', 'round8/comparison'],
+  ['88f8806149eb2db870cf1f53aecc51b37ed9e20fb1eeaed45ae80d7f59663080', 'round8/target'],
+  ['b3006d5a88c2bb534575d9cd5c25f5af5e6e49cd9636c0d062fdf44086ba6909', 'round8/fresh'],
+  ['b50f6fceb2d6eb1000bf52cb9c39a8fded8480e939ddd1444b15eef0b0876104', 'round8/titles'],
 ]);
 const folder = panels.get(hash(raw));
 assert.ok(folder, 'Unknown panel checksum');

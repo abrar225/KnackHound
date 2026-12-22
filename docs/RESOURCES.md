@@ -2,7 +2,7 @@
 
 Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run `npm run build:registry && npm run docs`.
 
-208 developer resources across 12 categories. These are links and references, not vendored code.
+224 developer resources across 12 categories. These are links and references, not vendored code.
 
 | Category | Entries |
 | :--- | ---: |
@@ -13,7 +13,7 @@ Generated from `registry/resources.json` on 2026-11-17. Do not edit by hand: run
 | [Backend, Databases & Data](#backend-data) `backend-data` | 18 |
 | [Design, UI & Motion](#design-ui) `design-ui` | 36 |
 | [Frontend Platform & Performance](#frontend) `frontend` | 20 |
-| [Learning & Reference](#learning-reference) `learning-reference` | 28 |
+| [Learning & Reference](#learning-reference) `learning-reference` | 44 |
 | [Media, Video & Generative Art](#media-video) `media-video` | 12 |
 | [Mobile Platforms](#mobile) `mobile` | 8 |
 | [Planning, Specs & Documentation](#planning-docs) `planning-docs` | 9 |
@@ -252,6 +252,22 @@ Source file: `resources/learning-reference.json`
 | [USDA FoodData Central](https://fdc.nal.usda.gov/) | reference | free | Link only, see publisher terms | USDA food composition data for ingredients and branded products. |
 | [USDA Food and Nutrition Information Center](https://www.nal.usda.gov/programs/fnic) | reference | free | Link only, see publisher terms | USDA guidance on food energy per gram of carbohydrate, protein and fat. |
 | [NHS Couch to 5K running plan](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/) | reference | free | Link only, see publisher terms | A progressive beginner running plan alternating walking with running. |
+| [Google Scholar Search Help](https://scholar.google.com/intl/en/scholar/help.html) | reference | free | Link only, see publisher terms | Official help for article discovery, access and citation tracking. |
+| [Google Scholar Profiles](https://scholar.google.com/intl/en/scholar/citations.html) | reference | free | Link only, see publisher terms | Official explanation of profile updates, duplicate records and citation totals. |
+| [Citation index coverage](https://arxiv.org/abs/1808.05053) | reference | free | Link only, see publisher terms | A comparison of Google Scholar, Scopus and Web of Science across 252 subject categories. |
+| [NIH Preprint Pilot FAQs](https://pmc.ncbi.nlm.nih.gov/about/nihpreprints-faq/) | reference | free | Link only, see publisher terms | NLM guidance on preprint records and subsequent journal versions. |
+| [Systematic and scoping reviews](https://pubmed.ncbi.nlm.nih.gov/36414363/) | reference | free | Link only, see publisher terms | A comparison of evidence synthesis methods and their aims. |
+| [USDA cooking yields](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/USDA_CookingYields_MeatPoultry02.pdf) | reference | free | Link only, see publisher terms | USDA cooking yield tables for meat and poultry. |
+| [Protein digestion and processing](https://pubmed.ncbi.nlm.nih.gov/36522674/) | reference | free | Link only, see publisher terms | Review of food processing effects on proteins and their digestion. |
+| [Vegetable vitamin retention](https://pubmed.ncbi.nlm.nih.gov/30263756/) | reference | free | Link only, see publisher terms | A study comparing vitamin retention across cooking methods and vegetables. |
+| [FDA serving sizes](https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label) | reference | free | Link only, see publisher terms | FDA explanation of serving size and portions on US labels. |
+| [Treadmill and overground running](https://pubmed.ncbi.nlm.nih.gov/30847825/) | reference | free | Link only, see publisher terms | Systematic review of physiological, effort and performance differences. |
+| [Machines and free weights](https://pubmed.ncbi.nlm.nih.gov/34609100/) | reference | free | Link only, see publisher terms | Meta-analysis of resistance equipment and exercise specificity. |
+| [Resistance training loads](https://pubmed.ncbi.nlm.nih.gov/33433148/) | reference | free | Link only, see publisher terms | Network meta-analysis of strength and muscle growth by resistance load. |
+| [Training to failure](https://pubmed.ncbi.nlm.nih.gov/33497853/) | reference | free | Link only, see publisher terms | Meta-analysis of repetition failure and non-failure training in young adults. |
+| [Push-ups and bench press](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/) | reference | free | Link only, see publisher terms | Eight-week randomized study of push-ups and low-load bench presses in young men. |
+| [Interlibrary loan](https://www.loc.gov/research-centers/services/interlibrary-loan/) | reference | free | Link only, see publisher terms | Library of Congress guide to obtaining materials through another library. |
+| [Protein timing and training](https://pubmed.ncbi.nlm.nih.gov/24299050/) | reference | free | Link only, see publisher terms | A meta-analysis of resistance training, timing of protein intake and muscle adaptation. |
 
 <a id="media-video"></a>
 

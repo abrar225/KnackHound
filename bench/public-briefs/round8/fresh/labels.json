@@ -1,0 +1,167 @@
+{
+  "academia/9276": {
+    "category": "research",
+    "accept": [
+      "citation-coverage",
+      "scholar-help",
+      "scientific-thinking-literature-review"
+    ],
+    "action": "Compare search coverage by field and explain risks of relying on a single index."
+  },
+  "academia/48821": {
+    "category": "research",
+    "accept": [],
+    "action": "Discuss supervisor and student roles without inventing firsthand reports."
+  },
+  "academia/29892": {
+    "category": "research",
+    "accept": [
+      "evaluate-sources",
+      "scientific-thinking-scholar-evaluation"
+    ],
+    "action": "Explain how to assess publications individually beyond the publisher."
+  },
+  "academia/18431": {
+    "category": "research",
+    "accept": [
+      "scientific-thinking-literature-review",
+      "scholar-help"
+    ],
+    "action": "Give a reasoned cross-language prior-work search process and limitations."
+  },
+  "academia/5482": {
+    "category": "research",
+    "accept": [
+      "manage-refs",
+      "scientific-writing"
+    ],
+    "action": "Provide a defensible Python citation including version and an appropriate reference."
+  },
+  "academia/116489": {
+    "category": "research",
+    "accept": [],
+    "action": "Give proportionate steps for reporting citation manipulation without retaliation."
+  },
+  "academia/32700": {
+    "category": "research",
+    "accept": [
+      "evaluate-sources"
+    ],
+    "action": "Explain concerns about Wikipedia and how to use it for orientation."
+  },
+  "academia/4971": {
+    "category": "research",
+    "accept": [
+      "scientific-writing"
+    ],
+    "action": "Distinguish venue requirements from style and explain when an abstract needs a citation."
+  },
+  "cooking/99902": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain ash content in wheat and distinguish it from rinse residue."
+  },
+  "cooking/12601": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain whether cholesterol alone establishes vegan status and what to check."
+  },
+  "cooking/11271": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Explain effects of cooking on fat types with evidence and examples."
+  },
+  "cooking/6776": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Explain the US ingredient threshold rule with an authoritative reference."
+  },
+  "fitness/418": {
+    "category": "nutrition",
+    "accept": [],
+    "action": "Address cardiovascular risk safely without prescribing exercise clearance."
+  },
+  "fitness/13502": {
+    "category": "nutrition",
+    "accept": [
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Respond specifically to the current habits and goals with a realistic training strategy."
+  },
+  "fitness/425": {
+    "category": "nutrition",
+    "accept": [
+      "fooddata-central"
+    ],
+    "action": "Give practical alternatives for fueling a race and address fiber and salt."
+  },
+  "fitness/3718": {
+    "category": "nutrition",
+    "accept": [
+      "protein-timing",
+      "pubmed-help"
+    ],
+    "action": "Address protein types and timing and avoid an unsupported personal meal replacement plan."
+  },
+  "fitness/4655": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Provide conditions and precautions for cold weather running without guaranteeing safety."
+  },
+  "fitness/13": {
+    "category": "fitness",
+    "accept": [],
+    "action": "Identify a suitable mobile monitoring option covering requested measurements."
+  },
+  "fitness/313": {
+    "category": "fitness",
+    "accept": [
+      "pubmed-help",
+      "scientific-db-pubmed-database"
+    ],
+    "action": "Explain the sensation with evidence and distinguish findings from speculation about inducing it."
+  },
+  "fitness/38349": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "pubmed-help"
+    ],
+    "action": "Explain differences in endurance and the role of training, muscle and oxygen transport."
+  },
+  "fitness/48601": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "activity-planner",
+      "nhs-strength"
+    ],
+    "action": "Explain how walking compares with broader adult guidelines including strength."
+  },
+  "fitness/13425": {
+    "category": "fitness",
+    "accept": [
+      "fitness-basics",
+      "nhs-strength"
+    ],
+    "action": "Give a practical novice program with limited equipment."
+  },
+  "fitness/11510": {
+    "category": "fitness",
+    "accept": [
+      "nhs-strength"
+    ],
+    "action": "Give a specific opposing pulling movement with setup and sensible balance."
+  },
+  "fitness/42320": {
+    "category": "fitness",
+    "accept": [
+      "fooddata-central",
+      "pubmed-help"
+    ],
+    "action": "Assess evidence for tomato-specific effects without speculating about athletes."
+  }
+}

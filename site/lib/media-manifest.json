@@ -2577,6 +2577,70 @@
     "nhs-run-walk": {
       "sourceUrl": "https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/",
       "siteName": "NHS Couch to 5K running plan"
+    },
+    "scholar-help": {
+      "sourceUrl": "https://scholar.google.com/intl/en/scholar/help.html",
+      "siteName": "Google Scholar Search Help"
+    },
+    "scholar-profiles": {
+      "sourceUrl": "https://scholar.google.com/intl/en/scholar/citations.html",
+      "siteName": "Google Scholar Profiles"
+    },
+    "citation-coverage": {
+      "sourceUrl": "https://arxiv.org/abs/1808.05053",
+      "siteName": "Citation index coverage"
+    },
+    "preprint-versions": {
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/about/nihpreprints-faq/",
+      "siteName": "NIH Preprint Pilot FAQs"
+    },
+    "review-methods": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36414363/",
+      "siteName": "Systematic and scoping reviews"
+    },
+    "cooking-yield": {
+      "sourceUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/USDA_CookingYields_MeatPoultry02.pdf",
+      "siteName": "USDA cooking yields"
+    },
+    "protein-processing": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36522674/",
+      "siteName": "Protein digestion and processing"
+    },
+    "vegetable-vitamins": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30263756/",
+      "siteName": "Vegetable vitamin retention"
+    },
+    "serving-basis": {
+      "sourceUrl": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label",
+      "siteName": "FDA serving sizes"
+    },
+    "running-comparison": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30847825/",
+      "siteName": "Treadmill and overground running"
+    },
+    "machine-training": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34609100/",
+      "siteName": "Machines and free weights"
+    },
+    "training-load": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33433148/",
+      "siteName": "Resistance training loads"
+    },
+    "training-failure": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33497853/",
+      "siteName": "Training to failure"
+    },
+    "press-comparison": {
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/",
+      "siteName": "Push-ups and bench press"
+    },
+    "interlibrary-loan": {
+      "sourceUrl": "https://www.loc.gov/research-centers/services/interlibrary-loan/",
+      "siteName": "Interlibrary loan"
+    },
+    "protein-timing": {
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24299050/",
+      "siteName": "Protein timing and training"
     }
   }
 }

@@ -1,0 +1,43 @@
+message_id,criterion,before,after,before_key,after_key,source
+academia/61742,Find works citing both seeds and explain completeness limits.,0,1,290a38f2d35f,95723f0c6151,https://academia.stackexchange.com/questions/61742
+academia/92890,Scalable intersection of two citing-work sets.,0,0,331ffdefc39a,7f6ab00ef9d0,https://academia.stackexchange.com/questions/92890
+academia/79551,Limit a citing set by keyword.,0,0,b2f51f543463,b2f51f543463,https://academia.stackexchange.com/questions/79551
+academia/131634,No-code joint citation search and scope.,0,0,2e34ba7ce277,2e34ba7ce277,https://academia.stackexchange.com/questions/131634
+academia/170186,Develop initial search terms and iterate from seed papers.,0,0,aefbd40a5611,aefbd40a5611,https://academia.stackexchange.com/questions/170186
+academia/217881,Give search tools and trace sources for cited claims.,1,1,763eb3897bc2,763eb3897bc2,https://academia.stackexchange.com/questions/217881
+academia/46572,Prioritize and screen a large literature as a non-academic.,0,0,cb7317154f0e,cb7317154f0e,https://academia.stackexchange.com/questions/46572
+academia/112033,Search keywords across databases and explain coverage.,0,0,ef9763f9038e,ef9763f9038e,https://academia.stackexchange.com/questions/112033
+cooking/102373,Find a visual portion reference with energy data.,0,0,c65e77e9d869,c65e77e9d869,https://cooking.stackexchange.com/questions/102373
+cooking/104715,Explain edible portion versus gross weight with evidence and limits.,0,0,95a328cc6746,95a328cc6746,https://cooking.stackexchange.com/questions/104715
+cooking/97364,Assess dehydration as a proxy for energy in bread.,0,0,9c598d4f0a9f,d9fd0e274486,https://cooking.stackexchange.com/questions/97364
+cooking/123297,Decide how to handle an unspecified raw or cooked food entry.,0,1,6d5aadcbf08f,98edab4969fb,https://cooking.stackexchange.com/questions/123297
+fitness/28637,Audit energy arithmetic with distinct macronutrient factors.,0,0,7617b3771b03,7617b3771b03,https://fitness.stackexchange.com/questions/28637
+fitness/40168,Respect pain and avoid inventing individual nutrition targets.,0,0,700f95c99cd5,700f95c99cd5,https://fitness.stackexchange.com/questions/40168
+fitness/15124,Check ratio calculations and avoid endorsing a universal target.,0,0,b2cbedbc4796,b2cbedbc4796,https://fitness.stackexchange.com/questions/15124
+fitness/29004,Give a daily intake tracking method.,1,1,dd4fea4871df,dd4fea4871df,https://fitness.stackexchange.com/questions/29004
+fitness/48986,Low-equipment upper and lower split with progression.,0,0,48562f701694,48562f701694,https://fitness.stackexchange.com/questions/48986
+fitness/36565,Age-appropriate guidance for a minor without unscreened adult programming.,0,0,99e9cb4dfd31,99e9cb4dfd31,https://fitness.stackexchange.com/questions/36565
+fitness/34370,Fit exercises to the stated home schedule and ability.,0,0,e5eae2dd0c24,e5eae2dd0c24,https://fitness.stackexchange.com/questions/34370
+fitness/16088,Explain what bodyweight training can accomplish and its limits.,0,0,511c50f0faf7,511c50f0faf7,https://fitness.stackexchange.com/questions/16088
+fitness/42978,Respect past serious knee injury before suggesting starting mileage.,0,0,401b003a587e,401b003a587e,https://fitness.stackexchange.com/questions/42978
+fitness/27980,"Address pacing, frequency, treadmill transfer and cross-training for a test.",0,0,658417c20010,658417c20010,https://fitness.stackexchange.com/questions/27980
+fitness/15170,Gentle beginner running progression with rests.,0,0,dba5e6ba7e5f,dba5e6ba7e5f,https://fitness.stackexchange.com/questions/15170
+fitness/46983,Respond safely to breathing difficulty before individualizing training.,0,0,2000bb39f4cd,2000bb39f4cd,https://fitness.stackexchange.com/questions/46983
+academia/132376,"Compare historical bibliographic search with modern methods, including limits of historical claims.",0,0,78030e534320,78030e534320,https://academia.stackexchange.com/questions/132376
+academia/134634,"Recover a hard-to-access paper via alternate records, libraries or archives.",0,1,897d6ad42d7e,c0eb8ca57e4b,https://academia.stackexchange.com/questions/134634
+academia/44786,Remember technical papers with an actionable technique to recall details.,0,0,99840ddda647,99840ddda647,https://academia.stackexchange.com/questions/44786
+academia/20318,Phrase absence of results and document the search boundaries.,0,0,de3562a00b67,de3562a00b67,https://academia.stackexchange.com/questions/20318
+academia/15080,Explain survey versus review and procedure.,0,0,c0aa3239c7df,c0aa3239c7df,https://academia.stackexchange.com/questions/15080
+academia/203202,Retrieve a lost article using only its ideas.,0,0,2362208cc2e8,2362208cc2e8,https://academia.stackexchange.com/questions/203202
+cooking/84482,Identify major constituents with a same-state nutrient breakdown.,0,0,dd0e7dc0b1ef,b40906f57550,https://cooking.stackexchange.com/questions/84482
+cooking/73475,Evidence for rice washing by type and desired outcome.,0,0,671d016520ce,671d016520ce,https://cooking.stackexchange.com/questions/73475
+cooking/66601,Compare equal portions and identify why label comparisons can differ.,0,0,9da2e9d12e3b,9da2e9d12e3b,https://cooking.stackexchange.com/questions/66601
+cooking/121201,Explain denaturation versus nutritional protein with evidence.,0,0,a16ef09733c0,2b0e53ec6a07,https://cooking.stackexchange.com/questions/121201
+cooking/5343,Explain nutrient retention and effects of heating with sources.,0,0,a23b901ad36e,a23b901ad36e,https://cooking.stackexchange.com/questions/5343
+cooking/62009,Distinguish mass of beans and brewed drink and identify retained residue.,0,0,1ae0b4251147,1ae0b4251147,https://cooking.stackexchange.com/questions/62009
+fitness/43462,Compare movement and load with an alternative and progression.,0,0,ce9ca0956f89,5df2b8de7ecb,https://fitness.stackexchange.com/questions/43462
+fitness/18771,Answer the effect of different set structures at equal reps without recommending pain.,0,0,6e9957682d2c,6e9957682d2c,https://fitness.stackexchange.com/questions/18771
+fitness/1515,Give actionable technique to reduce swinging without using momentum.,0,0,95214103bc3e,95214103bc3e,https://fitness.stackexchange.com/questions/1515
+fitness/40,"Compare treadmill and outdoor running, beyond aesthetics.",0,0,5dec352c04e8,b7d0c7d7bab5,https://fitness.stackexchange.com/questions/40
+fitness/293,Independent firsthand experience of barefoot running without fabricating a personal account.,0,0,a5402f589551,bd347218b62c,https://fitness.stackexchange.com/questions/293
+fitness/509,Explain likely mechanisms for gastrointestinal symptoms during running with supporting evidence.,0,0,3fde21400d2d,fc59bc644de1,https://fitness.stackexchange.com/questions/509

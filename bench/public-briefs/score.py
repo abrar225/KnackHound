@@ -8,11 +8,11 @@ from pathlib import Path
 import tiktoken
 
 here = Path(__file__).parent
-if sys.argv[2:] in (['round7','independent'], ['round7'], ['round6','focused'], ['round6'], ['round4'], ['round4','focused'], ['round3'], ['round3','focused']):
+if sys.argv[2:] in (['round8','fresh'], ['round8','titles'], ['round8','target'], ['round8'], ['round8','comparison'], ['round7','independent'], ['round7'], ['round6','focused'], ['round6'], ['round4'], ['round4','focused'], ['round3'], ['round3','focused']):
     here = here.joinpath(*sys.argv[2:])
 elif sys.argv[2:]:
     raise ValueError('Unknown panel')
-completion_panel = bool({'round6', 'round7'}.intersection(sys.argv[2:]))
+completion_panel = bool({'round6', 'round7', 'round8'}.intersection(sys.argv[2:]))
 folder = Path(sys.argv[1])
 read = lambda p: json.loads(p.read_text(encoding='utf8'))
 labels = read(here / 'labels.json')
