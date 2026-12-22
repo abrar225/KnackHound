@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "predev": "npm run build:motion-playbook",
+    "predev": "node scripts/check-delivery.cjs && npm run build:motion-playbook",
     "dev": "next dev",
     "prebuild": "node scripts/check-delivery.cjs && npm --prefix motion-playbook-source run check:catalog && npm run build:motion-playbook",
     "build:motion-playbook": "npm --prefix motion-playbook-source run build -- --outDir ../public/motion-playbook --emptyOutDir",

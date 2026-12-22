@@ -4,6 +4,9 @@ import { after } from "next/server";
 import { feedbackDatabase } from "./feedback-db";
 import { siteOrigin } from "./seo";
 
+// Embed approved bytes in the server chunk independently of runtime file tracing.
+require("../../lib/curated-assets").useNoticeBundle(require("../.work/notices.json"));
+
 // Shared with the public repository's standalone server and CLI.
 const { handleRequest } = require("../../lib/kit-http") as {
   handleRequest(request: Request, catalogRoot: string, options: { website: boolean }): Promise<Response>;

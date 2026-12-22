@@ -107,6 +107,13 @@ test('incomplete installations omit unavailable skills and restore only matching
   assert.ok(!card.skills.some(s => s.id === id));
   assert.doesNotMatch(await (await request()).text(), /knackhound fetch/);
   const { sha256 } = JSON.parse(fs.readFileSync(path.join(dir, 'SOURCE.json'))).licenseFiles[0];
+  const { useNoticeBundle } = require('../lib/curated-assets');
+  t.after(() => useNoticeBundle(undefined));
+  useNoticeBundle({ [sha256]: Buffer.from('wrong').toString('base64') });
+  assert.equal((await request()).status, 400);
+  useNoticeBundle({ [sha256]: bytes.toString('base64') });
+  assert.equal((await (await request()).json()).notices[0].content, bytes.toString());
+  useNoticeBundle(undefined);
   const bundle = path.join(root, 'site/.work/notices.json');
   fs.mkdirSync(path.dirname(bundle), { recursive: true });
   fs.writeFileSync(bundle, JSON.stringify({ [sha256]: bytes.toString('base64') }));
