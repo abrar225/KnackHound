@@ -1,8 +1,6 @@
-<img src=".github/project-cover.svg" width="100%" alt="KnackHound · Find the right skill for the next step of an agent task.">
-
-[Find a skill](https://knackhound.online/) · [Benchmarks](docs/BENCHMARKS.md) · [Catalog](catalog/) · [CLI](bin/)
-
-<h3 align="center">Your agent’s nose for the right skill.</h3>
+<h1 align="center">
+<a href="https://knackhound.online"><picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-still.webp"><img src=".github/readme/hero.webp" width="100%" alt="KnackHound, typing a task and finding the right skill for it"></picture></a>
+</h1>
 
 <p align="center">
   Describe the task. KnackHound tracks down the instructions, references and checks your AI agent needs,<br>
@@ -10,10 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://knackhound.vercel.app"><b>Website</b></a> ·
-  <a href="#connect-your-agent"><b>Connect</b></a> ·
-  <a href="https://knackhound.vercel.app/playbook"><b>Motion Playbook</b></a> ·
+  <a href="https://knackhound.online"><b>Website</b></a> ·
+  <a href="#connect-your-agent"><b>Connect your agent</b></a> ·
+  <a href="https://knackhound.online/playbook"><b>Motion Playbook</b></a> ·
   <a href="docs/BENCHMARKS.md"><b>Benchmarks</b></a> ·
+  <a href="docs/GETTING-STARTED.md"><b>CLI guide</b></a> ·
   <a href="llms.txt"><b>llms.txt</b></a>
 </p>
 
@@ -27,10 +26,6 @@
   <img alt="237 Motion Playbook" src="https://img.shields.io/badge/Motion%20Playbook-237-14130F?style=flat-square">
 <!--/counts:badges-->
   <img alt="Node 18+" src="https://img.shields.io/badge/node-%E2%89%A518-14130F?style=flat-square">
-</p>
-
-<p align="center">
-  <img src="docs/assets/screenshots/home.jpg" alt="The KnackHound website: the headline “Your agent’s nose for the right skill” beside a live find_kit result for a React portfolio redesign" width="100%">
 </p>
 
 ## What it is
@@ -85,21 +80,21 @@ Candidates (read one only if it fits the brief)
 One endpoint for every client that speaks remote MCP, one pasted prompt for browser chats, and a local stdio server for everything else.
 
 ```text
-https://knackhound.vercel.app/api/mcp
+https://knackhound.online/api/mcp
 ```
 
 | Platform | How it connects | Setup |
 | :--- | :--- | :--- |
 | <img src="https://cdn.simpleicons.org/claude/D97757" width="16"> [**Claude**](https://claude.ai) (web and desktop) | Remote MCP connector | Settings → Connectors → *Add custom connector* → paste the endpoint. |
-| <img src="https://cdn.simpleicons.org/claude/D97757" width="16"> [**Claude Code**](https://claude.com/product/claude-code) | Remote MCP | `claude mcp add --transport http knackhound https://knackhound.vercel.app/api/mcp` |
+| <img src="https://cdn.simpleicons.org/claude/D97757" width="16"> [**Claude Code**](https://claude.com/product/claude-code) | Remote MCP | `claude mcp add --transport http knackhound https://knackhound.online/api/mcp` |
 | [**ChatGPT**](https://chatgpt.com) | Connector where your plan allows it, or the task prompt | Add the endpoint as a custom connector, or paste the [task prompt](#browser-chats). |
 | [**Codex**](https://developers.openai.com/codex) | Local MCP (TOML) | `node bin/knackhound.js mcp-config --target codex` and merge into your Codex config. |
 | <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16"> [**Gemini**](https://gemini.google.com) | Task prompt | Paste the [task prompt](#browser-chats); Gemini reads `llms.txt` and the selected skill. |
-| <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16"> [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | Remote MCP | `~/.gemini/settings.json` → `{"mcpServers":{"knackhound":{"httpUrl":"https://knackhound.vercel.app/api/mcp"}}}` |
+| <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16"> [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | Remote MCP | `~/.gemini/settings.json` → `{"mcpServers":{"knackhound":{"httpUrl":"https://knackhound.online/api/mcp"}}}` |
 | [**Antigravity**](https://antigravity.google) | Local MCP (JSON) | `node bin/knackhound.js mcp-config --target antigravity` and add it to MCP settings. |
-| <img src="https://cdn.simpleicons.org/cursor/000000" width="16"> [**Cursor**](https://cursor.com) | Remote MCP | `.cursor/mcp.json` → `{"mcpServers":{"knackhound":{"url":"https://knackhound.vercel.app/api/mcp"}}}` |
-| <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="16"> [**GitHub Copilot**](https://github.com/features/copilot) (VS Code) | Remote MCP | `.vscode/mcp.json` → `{"servers":{"knackhound":{"type":"http","url":"https://knackhound.vercel.app/api/mcp"}}}` |
-| <img src="https://cdn.simpleicons.org/windsurf/0B100F" width="16"> [**Windsurf**](https://windsurf.com) | Remote MCP | `mcp_config.json` → `{"mcpServers":{"knackhound":{"serverUrl":"https://knackhound.vercel.app/api/mcp"}}}` |
+| <img src="https://cdn.simpleicons.org/cursor/000000" width="16"> [**Cursor**](https://cursor.com) | Remote MCP | `.cursor/mcp.json` → `{"mcpServers":{"knackhound":{"url":"https://knackhound.online/api/mcp"}}}` |
+| <img src="https://cdn.simpleicons.org/githubcopilot/000000" width="16"> [**GitHub Copilot**](https://github.com/features/copilot) (VS Code) | Remote MCP | `.vscode/mcp.json` → `{"servers":{"knackhound":{"type":"http","url":"https://knackhound.online/api/mcp"}}}` |
+| <img src="https://cdn.simpleicons.org/windsurf/0B100F" width="16"> [**Windsurf**](https://windsurf.com) | Remote MCP | `mcp_config.json` → `{"mcpServers":{"knackhound":{"serverUrl":"https://knackhound.online/api/mcp"}}}` |
 | <img src="https://cdn.simpleicons.org/cline/18181B" width="16"> [**Cline**](https://cline.bot), <img src="https://cdn.simpleicons.org/zedindustries/084CCF" width="16"> [**Zed**](https://zed.dev) and any MCP client | Remote or local MCP | Use the endpoint, or `node bin/knackhound.js mcp-config` for a stdio entry. |
 
 Then ask your agent to call `find_kit` with your task. To make it automatic, add the agent rule to your project’s `AGENTS.md`, `CLAUDE.md` or Cursor rules:
@@ -111,7 +106,7 @@ node bin/knackhound.js agent-rule
 <a id="browser-chats"></a>
 **Browser chats** (ChatGPT, Gemini, Claude.ai without a connector) only need this prompt in front of your task:
 
-> Use KnackHound (https://github.com/abrar225/KnackHound). Read its task map at https://knackhound.vercel.app/llms.txt, pick the route for my task, and read only the skill for the current stage. My task: *redesign my existing portfolio website.*
+> Use KnackHound (https://github.com/abrar225/KnackHound). Read its task map at https://knackhound.online/llms.txt, pick the route for my task, and read only the skill for the current stage. My task: *redesign my existing portfolio website.*
 
 <p align="center">
   <img src="docs/assets/screenshots/connect.jpg" alt="The connect section: the MCP endpoint, a tab per client with its exact configuration, and a list of supported platforms" width="100%">
